@@ -70,24 +70,24 @@ cd minze-pm-web
 npm run dev
 ```
 
-打开 [http://localhost:5173/](http://localhost:5173/) 浏览网站。项目页为 [http://localhost:5173/projects](http://localhost:5173/projects)。
+打开 [http://localhost:5317/](http://localhost:5317/) 浏览网站。项目页为 [http://localhost:5317/projects](http://localhost:5317/projects)。
 
 | 命令 | 用途 |
 | --- | --- |
-| `npm run dev` | 启动源码预览，默认端口 `5173` |
+| `npm run dev` | 启动源码预览，默认端口 `5317` |
 | `npm run check` | 校验路由、页面结构、本地资源引用和 JavaScript 模块语法 |
 | `npm test` | 校验原生导航行为，以及所有页面不再加载模板路由运行时 |
 | `npm run build` | 将页面与静态资源构建到 `dist/` |
-| `npm run preview -- --port 4173` | 在 `4173` 端口预览构建结果，需先执行构建 |
+| `npm run preview` | 在 `5317` 端口预览构建结果，需先执行构建并停止本项目的源码预览 |
 
-开发端口可通过 `npm run dev -- --port 5174` 指定，也可设置 `PORT` 环境变量。
+本项目默认使用 `5317`，避开常见的开发预览端口。端口被占用时会报错退出，保留已运行的服务。需要同时运行源码与构建预览时，可通过 `--port` 指定另一个已确认空闲的端口，也可设置 `PORT` 环境变量。
 
 ## 构建与部署
 
 ```sh
 npm run check
 npm run build
-npm run preview -- --port 4173
+npm run preview
 ```
 
 构建会为每条路由生成独立的 `index.html`，并复制样式、脚本与本地资源；原模板的 `assets/runtime/` 和 CMS `assets/data/` 仅保留在源码归档中，不进入发布产物。将 **`dist/` 的内容作为站点根目录**部署到静态托管服务即可，无需应用后端或数据库。

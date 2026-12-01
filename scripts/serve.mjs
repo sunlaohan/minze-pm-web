@@ -7,7 +7,7 @@ import { brotliCompressSync, gzipSync, constants as zlibConstants } from 'node:z
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const production = process.argv.includes('--dist');
 const portFlag = process.argv.indexOf('--port');
-const port = Number(portFlag === -1 ? process.env.PORT || 5173 : process.argv[portFlag + 1]);
+const port = Number(portFlag === -1 ? process.env.PORT || 5317 : process.argv[portFlag + 1]);
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.woff': 'font/woff', '.mp4': 'video/mp4', '.webm': 'video/webm' };
 
 const server = http.createServer(async (request, response) => {
@@ -100,6 +100,12 @@ const server = http.createServer(async (request, response) => {
     console.error(error.message);
     response.writeHead(500).end('Unable to load the local page');
   }
+});
+server.on('error', (error) => {
+  console.error(error.code === 'EADDRINUSE'
+    ? `Port ${port} is already in use. Choose a free port with --port <port>; the existing service has been left running.`
+    : error.message);
+  process.exitCode = 1;
 });
 server.listen(port, '0.0.0.0', () => {
   const actualPort = server.address().port;

@@ -2,7 +2,7 @@
 window.PORTAVIA_PROFILE_COPY = Object.freeze({
   "entries": {
     "I'm an AI product manager.": {
-      "zh": "把复杂业务，做成好用的 AI 产品。",
+      "zh": "我是AI产品经理孙铭泽，致力于把复杂业务做成好用的AI产品",
       "en": "I turn complex workflows into practical AI products.",
       "localizeInHero": true
     },

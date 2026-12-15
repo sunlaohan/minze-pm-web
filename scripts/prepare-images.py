@@ -78,9 +78,9 @@ def make_variants(path):
                     width=width, height=height, frames=getattr(image, 'n_frames', 1), variants=variants)
 
 
-def image_attrs(asset, sizes):
+def image_attrs(asset, sizes, default_width=960):
     variants = asset['variants']
-    default = min(variants, key=lambda v: abs(v['width'] - 960))
+    default = min(variants, key=lambda v: abs(v['width'] - default_width))
     return dict(src=default['src'], srcset=', '.join(f"{v['src']} {v['width']}w" for v in variants),
                 sizes=sizes, width=str(asset['width']), height=str(asset['height']))
 
@@ -128,6 +128,7 @@ class PageImages(HTMLParser):
             source = original
             case_image = 'data-case-image' in attributes
             cover_image = 'data-project-cover-image' in attributes
+            practice_cover = 'data-practice-cover' in attributes
             card_route = next((item['href'].split('#')[0] for _, item in reversed(context[:-1])
                                if item.get('href', '').split('#')[0] in ROUTES), None)
             photo = None if cover_image else ROUTES.get(card_route)
@@ -156,7 +157,9 @@ class PageImages(HTMLParser):
                 nav = 'site-navigation' in ids
                 featured = any('Featured Project' in name for name in names)
                 sizes = '40px' if nav else '(max-width: 809px) calc(100vw - 40px), 600px' if card_route and not featured else '(max-width: 809px) 80vw, 34vw' if any('Avatar Card' in n for n in names) else '(max-width: 809px) calc(100vw - 40px), (max-width: 1199px) 90vw, 1200px'
-                changes.update(image_attrs(asset, sizes))
+                if case_image or cover_image or practice_cover:
+                    sizes = attributes['sizes']
+                changes.update(image_attrs(asset, sizes, default_width=96 if practice_cover else 960))
                 if nav:
                     # A 40px avatar doesn't need a 1254px image or a large slot.
                     changes.update(width='40', height='40')
@@ -164,8 +167,6 @@ class PageImages(HTMLParser):
                 eager = nav or cover_image and not project_card
                 changes.update({'data-image-original': original, 'decoding': 'async',
                                 'loading': 'eager' if eager else 'lazy', 'data-media-image': ''})
-                if case_image or cover_image:
-                    changes['sizes'] = attributes['sizes']
                 if eager or current and in_content and not case_image and not any(re.match(r'Image - \d+', n) for n in names):
                     changes['fetchpriority'] = 'high'
                 else:

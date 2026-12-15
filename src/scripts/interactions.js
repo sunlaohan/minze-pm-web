@@ -104,8 +104,9 @@
   }
 
   function scrollEffects() {
+    const projectWrap = '[data-framer-name="Featured Project Wrap"]';
     const portraits = [...document.querySelectorAll('.framer-OzlK9 [data-framer-name="Avatar Wrap"]')];
-    const projects = [...document.querySelectorAll('.framer-OzlK9 [data-framer-name^="Featured Project -"]')];
+    const projects = [...document.querySelectorAll(`${projectWrap} [data-framer-name^="Featured Project -"]`)];
     if (!portraits.length && !projects.length) return;
     let frame = 0, dirty = true, height = 0, desktop = false, mobile = false;
     let portraitEffects = [], projectEffects = [];
@@ -132,7 +133,7 @@
       });
       const groups = new Map();
       projects.filter(el => el.offsetWidth).forEach(el => {
-        const container = el.closest('.framer-lyues5');
+        const container = el.closest(projectWrap);
         if (!groups.has(container)) groups.set(container, []);
         groups.get(container).push(el);
       });
@@ -187,7 +188,7 @@
     const observer = new ResizeObserver(invalidate);
     // Disclosure and font/language changes can move the sections without a
     // window resize. Transforms do not change these observed layout sizes.
-    [document.body, ...document.querySelectorAll('.framer-OzlK9 #service, .framer-OzlK9 #about, .framer-lyues5')]
+    [document.body, ...document.querySelectorAll(`.framer-OzlK9 #service, .framer-OzlK9 #about, ${projectWrap}`)]
       .forEach(el => observer.observe(el));
     document.fonts?.ready.then(invalidate);
     schedule();

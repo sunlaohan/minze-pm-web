@@ -42,6 +42,22 @@
       "source": "src/pages/blogs/the-role-of-color-psychology-in-branding.html"
     },
     {
+      "path": "/other",
+      "source": "src/pages/other.html"
+    },
+    {
+      "path": "/other/housely",
+      "source": "src/pages/other/housely.html"
+    },
+    {
+      "path": "/other/mixology-lab",
+      "source": "src/pages/other/mixology-lab.html"
+    },
+    {
+      "path": "/other/niuma-test",
+      "source": "src/pages/other/niuma-test.html"
+    },
+    {
       "path": "/projects",
       "source": "src/pages/projects.html"
     },
@@ -58,8 +74,8 @@
       "source": "src/pages/projects/innovatetech-identity-rollout.html"
     },
     {
-      "path": "/projects/intenza-brand-boutique-e-gift-card-design",
-      "source": "src/pages/projects/intenza-brand-boutique-e-gift-card-design.html"
+      "path": "/projects/meos-ai-risk-disposal",
+      "source": "src/pages/projects/meos-ai-risk-disposal.html"
     },
     {
       "path": "/projects/pantone-very-peri-poster-design",
@@ -1493,14 +1509,14 @@
     {
       "reference": "https://framerusercontent.com/sites/6sq2txEVLtl3aI5BEOutNn/searchIndex-7jXslhjMfwL3.json",
       "local": "/assets/media/searchIndex-7jXslhjMfwL3.json",
-      "bytes": 60951,
-      "sha256": "475e2a5c455667a1c95f7bd6c385e2a69c058f2e24ce1483cda3c61642261ad0"
+      "bytes": 57071,
+      "sha256": "72c68553a6ab9aca2ad50833d2cad1541f6607441d4b54f21ba8350ca97309ee"
     },
     {
       "reference": "https://framerusercontent.com/sites/6sq2txEVLtl3aI5BEOutNn/searchIndex-JbRGQYAzmBtE.json",
       "local": "/assets/media/searchIndex-JbRGQYAzmBtE.json",
-      "bytes": 60951,
-      "sha256": "6bcda03e9550b707134b32f02ffb481a1434f87968fe8cb63333eb34418c0a4b"
+      "bytes": 57071,
+      "sha256": "3f9c1f23a10465d8588ef509986b2a9fe6f8523fd32578ae29dec2c9c05d03f7"
     },
     {
       "reference": "https://framerusercontent.com/sites/6sq2txEVLtl3aI5BEOutNn/shared-lib.BCNmTOY1.mjs",

@@ -3931,11 +3931,914 @@
           "bytes": 101828
         }
       ]
+    },
+    "assets-source/projects/compose-editor.jpg": {
+      "source": "assets-source/projects/compose-editor.jpg",
+      "originalBytes": 33318,
+      "width": 546,
+      "height": 398,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-editor.69c10d0655-96.webp",
+          "width": 96,
+          "height": 70,
+          "bytes": 730
+        },
+        {
+          "src": "/assets/images/compose-editor.69c10d0655-320.webp",
+          "width": 320,
+          "height": 233,
+          "bytes": 3108
+        },
+        {
+          "src": "/assets/images/compose-editor.69c10d0655-546.webp",
+          "width": 546,
+          "height": 398,
+          "bytes": 7428
+        }
+      ]
+    },
+    "assets-source/projects/housely-editor.png": {
+      "source": "assets-source/projects/housely-editor.png",
+      "originalBytes": 54229,
+      "width": 476,
+      "height": 1030,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/housely-editor.f6bdc78d83-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 950
+        },
+        {
+          "src": "/assets/images/housely-editor.f6bdc78d83-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 5728
+        },
+        {
+          "src": "/assets/images/housely-editor.f6bdc78d83-476.webp",
+          "width": 476,
+          "height": 1030,
+          "bytes": 9962
+        }
+      ]
+    },
+    "assets-source/projects/housely-home.png": {
+      "source": "assets-source/projects/housely-home.png",
+      "originalBytes": 253910,
+      "width": 476,
+      "height": 1030,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/housely-home.98876be3c4-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 3008
+        },
+        {
+          "src": "/assets/images/housely-home.98876be3c4-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 16830
+        },
+        {
+          "src": "/assets/images/housely-home.98876be3c4-476.webp",
+          "width": 476,
+          "height": 1030,
+          "bytes": 28952
+        }
+      ]
+    },
+    "assets-source/projects/meos-field-feedback.png": {
+      "source": "assets-source/projects/meos-field-feedback.png",
+      "originalBytes": 145337,
+      "width": 431,
+      "height": 924,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-field-feedback.c2fdd8dbd0-96.webp",
+          "width": 96,
+          "height": 206,
+          "bytes": 1978
+        },
+        {
+          "src": "/assets/images/meos-field-feedback.c2fdd8dbd0-320.webp",
+          "width": 320,
+          "height": 686,
+          "bytes": 13714
+        },
+        {
+          "src": "/assets/images/meos-field-feedback.c2fdd8dbd0-431.webp",
+          "width": 431,
+          "height": 924,
+          "bytes": 21350
+        }
+      ]
+    },
+    "assets-source/projects/meos-field-task.png": {
+      "source": "assets-source/projects/meos-field-task.png",
+      "originalBytes": 126660,
+      "width": 390,
+      "height": 812,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-field-task.5cf8e03818-96.webp",
+          "width": 96,
+          "height": 200,
+          "bytes": 1838
+        },
+        {
+          "src": "/assets/images/meos-field-task.5cf8e03818-320.webp",
+          "width": 320,
+          "height": 666,
+          "bytes": 12820
+        },
+        {
+          "src": "/assets/images/meos-field-task.5cf8e03818-390.webp",
+          "width": 390,
+          "height": 812,
+          "bytes": 17368
+        }
+      ]
+    },
+    "assets-source/projects/meri-library.jpg": {
+      "source": "assets-source/projects/meri-library.jpg",
+      "originalBytes": 87170,
+      "width": 1280,
+      "height": 720,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-library.691f596fe3-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 768
+        },
+        {
+          "src": "/assets/images/meri-library.691f596fe3-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3808
+        },
+        {
+          "src": "/assets/images/meri-library.691f596fe3-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 12358
+        },
+        {
+          "src": "/assets/images/meri-library.691f596fe3-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 22580
+        },
+        {
+          "src": "/assets/images/meri-library.691f596fe3-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 34878
+        }
+      ]
+    },
+    "assets-source/projects/mixology-home.png": {
+      "source": "assets-source/projects/mixology-home.png",
+      "originalBytes": 456124,
+      "width": 476,
+      "height": 1030,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/mixology-home.51df598625-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2932
+        },
+        {
+          "src": "/assets/images/mixology-home.51df598625-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 16210
+        },
+        {
+          "src": "/assets/images/mixology-home.51df598625-476.webp",
+          "width": 476,
+          "height": 1030,
+          "bytes": 26996
+        }
+      ]
+    },
+    "assets-source/projects/mixology-recipe.png": {
+      "source": "assets-source/projects/mixology-recipe.png",
+      "originalBytes": 271579,
+      "width": 476,
+      "height": 1030,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/mixology-recipe.a65ce15534-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 3338
+        },
+        {
+          "src": "/assets/images/mixology-recipe.a65ce15534-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 17520
+        },
+        {
+          "src": "/assets/images/mixology-recipe.a65ce15534-476.webp",
+          "width": 476,
+          "height": 1030,
+          "bytes": 29156
+        }
+      ]
+    },
+    "assets-source/projects/niuma-home.png": {
+      "source": "assets-source/projects/niuma-home.png",
+      "originalBytes": 96643,
+      "width": 452,
+      "height": 979,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/niuma-home.2611f66695-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 3366
+        },
+        {
+          "src": "/assets/images/niuma-home.2611f66695-320.webp",
+          "width": 320,
+          "height": 693,
+          "bytes": 17474
+        },
+        {
+          "src": "/assets/images/niuma-home.2611f66695-452.webp",
+          "width": 452,
+          "height": 979,
+          "bytes": 28156
+        }
+      ]
+    },
+    "assets-source/projects/niuma-work.png": {
+      "source": "assets-source/projects/niuma-work.png",
+      "originalBytes": 63495,
+      "width": 452,
+      "height": 979,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/niuma-work.28b0a95ac1-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2182
+        },
+        {
+          "src": "/assets/images/niuma-work.28b0a95ac1-320.webp",
+          "width": 320,
+          "height": 693,
+          "bytes": 10598
+        },
+        {
+          "src": "/assets/images/niuma-work.28b0a95ac1-452.webp",
+          "width": 452,
+          "height": 979,
+          "bytes": 15816
+        }
+      ]
+    },
+    "assets-source/projects/report-confirm.png": {
+      "source": "assets-source/projects/report-confirm.png",
+      "originalBytes": 134639,
+      "width": 890,
+      "height": 1926,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-confirm.b5f53e18c0-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 1894
+        },
+        {
+          "src": "/assets/images/report-confirm.b5f53e18c0-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 10860
+        },
+        {
+          "src": "/assets/images/report-confirm.b5f53e18c0-640.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 28274
+        },
+        {
+          "src": "/assets/images/report-confirm.b5f53e18c0-890.webp",
+          "width": 890,
+          "height": 1926,
+          "bytes": 42230
+        }
+      ]
+    },
+    "assets-source/projects/report-review.png": {
+      "source": "assets-source/projects/report-review.png",
+      "originalBytes": 155090,
+      "width": 890,
+      "height": 1926,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-review.5d968ba573-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 1774
+        },
+        {
+          "src": "/assets/images/report-review.5d968ba573-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 9466
+        },
+        {
+          "src": "/assets/images/report-review.5d968ba573-640.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 22490
+        },
+        {
+          "src": "/assets/images/report-review.5d968ba573-890.webp",
+          "width": 890,
+          "height": 1926,
+          "bytes": 31968
+        }
+      ]
+    },
+    "assets-source/projects/report-submitted.png": {
+      "source": "assets-source/projects/report-submitted.png",
+      "originalBytes": 163757,
+      "width": 890,
+      "height": 1926,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-submitted.7031b55419-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2016
+        },
+        {
+          "src": "/assets/images/report-submitted.7031b55419-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 13308
+        },
+        {
+          "src": "/assets/images/report-submitted.7031b55419-640.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 34730
+        },
+        {
+          "src": "/assets/images/report-submitted.7031b55419-890.webp",
+          "width": 890,
+          "height": 1926,
+          "bytes": 51816
+        }
+      ]
+    },
+    "assets-source/projects/risk-guidance.png": {
+      "source": "assets-source/projects/risk-guidance.png",
+      "originalBytes": 44662,
+      "width": 562,
+      "height": 507,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/risk-guidance.87754bb131-96.webp",
+          "width": 96,
+          "height": 87,
+          "bytes": 966
+        },
+        {
+          "src": "/assets/images/risk-guidance.87754bb131-320.webp",
+          "width": 320,
+          "height": 289,
+          "bytes": 5794
+        },
+        {
+          "src": "/assets/images/risk-guidance.87754bb131-562.webp",
+          "width": 562,
+          "height": 507,
+          "bytes": 13660
+        }
+      ]
+    },
+    "assets-source/project-covers/ai-reporting.png": {
+      "source": "assets-source/project-covers/ai-reporting.png",
+      "originalBytes": 1479528,
+      "width": 1670,
+      "height": 942,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 578
+        },
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-320.webp",
+          "width": 320,
+          "height": 181,
+          "bytes": 2634
+        },
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 6580
+        },
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-960.webp",
+          "width": 960,
+          "height": 542,
+          "bytes": 12250
+        },
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 17166
+        },
+        {
+          "src": "/assets/images/ai-reporting.d86f030e0f-1600.webp",
+          "width": 1600,
+          "height": 903,
+          "bytes": 23524
+        }
+      ]
+    },
+    "assets-source/project-covers/components-skill.png": {
+      "source": "assets-source/project-covers/components-skill.png",
+      "originalBytes": 1425928,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/components-skill.976a205a3a-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 714
+        },
+        {
+          "src": "/assets/images/components-skill.976a205a3a-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3256
+        },
+        {
+          "src": "/assets/images/components-skill.976a205a3a-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 8788
+        },
+        {
+          "src": "/assets/images/components-skill.976a205a3a-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 14718
+        },
+        {
+          "src": "/assets/images/components-skill.976a205a3a-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 20938
+        },
+        {
+          "src": "/assets/images/components-skill.976a205a3a-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 28002
+        }
+      ]
+    },
+    "assets-source/project-covers/compose-ai.png": {
+      "source": "assets-source/project-covers/compose-ai.png",
+      "originalBytes": 1491159,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 836
+        },
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 4116
+        },
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 10476
+        },
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 18764
+        },
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 26458
+        },
+        {
+          "src": "/assets/images/compose-ai.2911c09e6a-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 35372
+        }
+      ]
+    },
+    "assets-source/project-covers/eapil-panorama.png": {
+      "source": "assets-source/project-covers/eapil-panorama.png",
+      "originalBytes": 1561078,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 648
+        },
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 2876
+        },
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 7432
+        },
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 12932
+        },
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 19316
+        },
+        {
+          "src": "/assets/images/eapil-panorama.457bc4ed90-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 26020
+        }
+      ]
+    },
+    "assets-source/project-covers/field-operations.png": {
+      "source": "assets-source/project-covers/field-operations.png",
+      "originalBytes": 1848769,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 726
+        },
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3294
+        },
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 8322
+        },
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 14798
+        },
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 24060
+        },
+        {
+          "src": "/assets/images/field-operations.3c81a126b3-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 35486
+        }
+      ]
+    },
+    "assets-source/project-covers/housely.png": {
+      "source": "assets-source/project-covers/housely.png",
+      "originalBytes": 1554109,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/housely.d901a20c96-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 582
+        },
+        {
+          "src": "/assets/images/housely.d901a20c96-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 2466
+        },
+        {
+          "src": "/assets/images/housely.d901a20c96-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 6084
+        },
+        {
+          "src": "/assets/images/housely.d901a20c96-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 10112
+        },
+        {
+          "src": "/assets/images/housely.d901a20c96-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 14668
+        },
+        {
+          "src": "/assets/images/housely.d901a20c96-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 19912
+        }
+      ]
+    },
+    "assets-source/project-covers/m5-collaboration.png": {
+      "source": "assets-source/project-covers/m5-collaboration.png",
+      "originalBytes": 1541183,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 530
+        },
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 2132
+        },
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 4904
+        },
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 8320
+        },
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 12014
+        },
+        {
+          "src": "/assets/images/m5-collaboration.ef157b87a6-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 16326
+        }
+      ]
+    },
+    "assets-source/project-covers/maintenance-agent.png": {
+      "source": "assets-source/project-covers/maintenance-agent.png",
+      "originalBytes": 1447220,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 752
+        },
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3458
+        },
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 8466
+        },
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 14480
+        },
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 21340
+        },
+        {
+          "src": "/assets/images/maintenance-agent.083a2bbab0-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 28678
+        }
+      ]
+    },
+    "assets-source/project-covers/mixology-lab.png": {
+      "source": "assets-source/project-covers/mixology-lab.png",
+      "originalBytes": 1680307,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 762
+        },
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3980
+        },
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 11190
+        },
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 20282
+        },
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 31418
+        },
+        {
+          "src": "/assets/images/mixology-lab.adcdb58760-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 43788
+        }
+      ]
+    },
+    "assets-source/project-covers/niuma-test.png": {
+      "source": "assets-source/project-covers/niuma-test.png",
+      "originalBytes": 1557370,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 564
+        },
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 2422
+        },
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 6072
+        },
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 10498
+        },
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 15510
+        },
+        {
+          "src": "/assets/images/niuma-test.54938d73b7-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 21016
+        }
+      ]
+    },
+    "assets-source/project-covers/risk-response.png": {
+      "source": "assets-source/project-covers/risk-response.png",
+      "originalBytes": 1569203,
+      "width": 1672,
+      "height": 941,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/risk-response.79170b10ca-96.webp",
+          "width": 96,
+          "height": 54,
+          "bytes": 822
+        },
+        {
+          "src": "/assets/images/risk-response.79170b10ca-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 3640
+        },
+        {
+          "src": "/assets/images/risk-response.79170b10ca-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 9014
+        },
+        {
+          "src": "/assets/images/risk-response.79170b10ca-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 15106
+        },
+        {
+          "src": "/assets/images/risk-response.79170b10ca-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 21384
+        },
+        {
+          "src": "/assets/images/risk-response.79170b10ca-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 28262
+        }
+      ]
     }
   },
   "totals": {
-    "originalBytes": 20792766,
-    "optimizedLargestBytes": 7628224,
-    "reduction": 0.6331
+    "originalBytes": 40035233,
+    "optimizedLargestBytes": 8294346,
+    "reduction": 0.7928
   }
 }

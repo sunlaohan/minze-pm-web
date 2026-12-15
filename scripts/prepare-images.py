@@ -22,7 +22,7 @@ WIDTHS = (96, 320, 640, 960, 1280, 1600)
 ENCODING_SIGNATURE = b'webp-q78-method6-small-lossless-native-webp-v2'
 CREDITS = json.loads((ROOT / 'assets-source/unsplash/credits.json').read_text())
 PHOTOS = {entry['key']: entry for entry in CREDITS['entries']}
-ROUTES = {entry['route']: entry for entry in CREDITS['entries']}
+ROUTES = {entry['route']: entry for entry in CREDITS['entries'] if 'route' in entry}
 PRACTICE_IMAGES = {
     '/assets/media/xPotMb4VrNT5rTGtXQvpYqXunU.jpg': 'ai-service-reporting',
     '/assets/media/hleE21gbHw2Y29KULoer3tF8.jpg': 'maintenance-agent',
@@ -126,16 +126,17 @@ class PageImages(HTMLParser):
         if tag == 'img':
             original = attributes.get('data-image-original', attributes.get('src', ''))
             source = original
+            case_image = 'data-case-image' in attributes
+            cover_image = 'data-project-cover-image' in attributes
             card_route = next((item['href'].split('#')[0] for _, item in reversed(context[:-1])
                                if item.get('href', '').split('#')[0] in ROUTES), None)
-            photo = ROUTES.get(card_route)
+            photo = None if cover_image else ROUTES.get(card_route)
             if self.route == '/' and 'Testimonials' in names and original in PRACTICE_IMAGES:
                 photo = PHOTOS[PRACTICE_IMAGES[original]]
             in_content = 'Project Content' in names or 'Blog Content' in names
             current = ROUTES.get(self.route)
-            if not photo and current and in_content:
-                # A detail route uses a matching cover and related business scenes
-                # for its existing editorial image slots, without changing geometry.
+            if not (case_image or cover_image) and not photo and current and in_content:
+                # Keep the matching cover and related photos on editorial detail routes.
                 slot = next((name for name in reversed(names) if re.match(r'Image - \d+', name)), '')
                 number = int(slot.rsplit(' ', 1)[1]) if slot else 0
                 photo = PHOTOS[current['bodyImages'][(number - 1) % len(current['bodyImages'])]] if number else current
@@ -159,9 +160,13 @@ class PageImages(HTMLParser):
                 if nav:
                     # A 40px avatar doesn't need a 1254px image or a large slot.
                     changes.update(width='40', height='40')
+                project_card = any('data-project-card' in item for _, item in context[:-1])
+                eager = nav or cover_image and not project_card
                 changes.update({'data-image-original': original, 'decoding': 'async',
-                                'loading': 'eager' if nav else 'lazy', 'data-media-image': ''})
-                if nav or current and in_content and not any(re.match(r'Image - \d+', n) for n in names):
+                                'loading': 'eager' if eager else 'lazy', 'data-media-image': ''})
+                if case_image or cover_image:
+                    changes['sizes'] = attributes['sizes']
+                if eager or current and in_content and not case_image and not any(re.match(r'Image - \d+', n) for n in names):
                     changes['fetchpriority'] = 'high'
                 else:
                     changes['fetchpriority'] = 'auto'
@@ -178,11 +183,14 @@ class PageImages(HTMLParser):
                     item['data-image-original'] = original
             changes['data-gallery'] = json.dumps(gallery, ensure_ascii=False, separators=(',', ':'))
         if tag == 'meta' and (attributes.get('property') == 'og:image' or attributes.get('name') == 'twitter:image'):
-            source = ROUTES[self.route]['source'] if self.route in ROUTES else '/assets/media/office-shiba.png'
+            fallback = ROUTES[self.route]['source'] if self.route in ROUTES else '/assets/media/office-shiba.png'
+            source = attributes.get('data-image-original', fallback)
             changes['content'] = self.assets[source]['variants'][-1]['src']
         # Mark text blocks only within page content, excluding navigation/footer.
         # This prevents a flash of untranslated copy while localization initializes.
-        if tag in {'h1', 'h2', 'h3', 'h4', 'p'} and 'body' in [t for t, _ in context] and not any(t in {'nav', 'footer'} for t, _ in context):
+        if tag in {'h1', 'h2', 'h3', 'h4', 'p'} and 'body' in [t for t, _ in context] and not any(
+            t in {'nav', 'footer'} or 'data-case-study' in item for t, item in context
+        ):
             changes['data-content-placeholder'] = ''
         if changes:
             self.replace(raw, updated_tag(raw, changes))
@@ -220,6 +228,8 @@ def main():
             previous_files.update(variant['src'] for variant in asset['variants'])
     sources = sorted(path for path in (ROOT / 'public/assets/media').rglob('*') if path.suffix.lower() in RASTER)
     sources += sorted((ROOT / 'assets-source/unsplash').glob('*.jpg'))
+    sources += sorted(path for path in (ROOT / 'assets-source/projects').glob('*') if path.suffix.lower() in RASTER)
+    sources += sorted((ROOT / 'assets-source/project-covers').glob('*.png'))
     assets = {}
     for path in sources:
         # Favicon remains PNG for broad browser compatibility (already only 9KB).

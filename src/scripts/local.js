@@ -21,7 +21,6 @@
     ['the role of color psychology in branding', '色彩心理学\n在品牌中的作用'],
     ['mastering ui/ux design: key principles for success', '掌握 UI/UX：\n优秀设计的关键原则'],
     ['balancing creativity and functionality in design', '在设计中平衡\n创意与功能'],
-    ['intenza brand boutique e-gift card design', 'Intenza 精品品牌\n电子礼卡'],
     ['innovatetech identity rollout', 'InnovateTech\n品牌形象焕新'],
   ]);
   const englishCorrection = new Map([[
@@ -48,14 +47,10 @@
   function profileEntry(value, element) {
     const key = normalize(value);
     if (element) {
+      const summary = profile.projects[element.dataset.projectSummary];
+      if (summary) return summary;
       for (const scope of profileScopes) {
         if ((!scope.route || scope.route === location.pathname) && scope.entries.has(key) && element.closest(scope.selector)) return scope.entries.get(key);
-      }
-      // Related-project cards in the captured template reuse a blog excerpt.
-      if (key === normalize('Explore the top design trends for 2024 that will influence web, UI/UX, and branding projects, helping you stay ahead of the curve.')) {
-        const href = element.closest('a[href]')?.getAttribute('href');
-        const slug = href && new URL(href, location.href).pathname.match(/^\/projects\/([^/]+)/)?.[1];
-        if (profile.projects[slug]) return profile.projects[slug];
       }
     }
     return profileEntries.get(key);
@@ -96,14 +91,14 @@
     return Boolean(region);
   }
   function localizeText(node) {
-    if (!node.parentElement || node.parentElement.closest('script,style,noscript,#site-navigation,svg')) return;
+    if (!node.parentElement || node.parentElement.closest('script,style,noscript,#site-navigation,svg,[data-case-study]')) return;
     const current = node.nodeValue;
     if (!current.trim()) return;
     const previous = textSources.get(node);
     const source = previous && previous.rendered === current ? previous.source : current;
     const personal = profileEntry(source, node.parentElement);
     const englishHero = isEnglishHero(node.parentElement) && !personal?.localizeInHero;
-    const heading = node.parentElement.closest('h1');
+    const heading = node.parentElement.closest('h1,[data-project-card-title]');
     const rendered = englishHero ? source : personal ? withSpacing(source, locale === 'zh' && heading ? personal.headingZh || personal.zh : personal[locale]) : locale === 'zh' && heading && headingLines.has(normalize(source)) ? headingLines.get(normalize(source)) : translate(source, node.parentElement);
     textSources.set(node, { source, rendered });
     if (current !== rendered) node.nodeValue = rendered;
@@ -224,5 +219,14 @@
     renderNavigation();
     html.dataset.localReady = 'true';
 
+    if (pathname.startsWith('/other/') && new URLSearchParams(location.search).get('from') === 'home') {
+      document.querySelector('[data-explore-back]')?.setAttribute('href', '/#explore');
+    }
+    if (pathname === '/' && location.hash === '#explore') {
+      // Each homepage layout has its own copy. Scroll to the one on screen.
+      const heading = [...document.querySelectorAll('.other-home .other-section-header')]
+        .find(element => element.getClientRects().length);
+      heading?.scrollIntoView();
+    }
   });
 })();

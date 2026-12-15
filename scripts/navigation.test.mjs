@@ -29,7 +29,7 @@ function fixture(path = '/') {
   }
   const location = new URL(path, 'http://localhost:5173');
   const nav = new Element();
-  const links = ['/', '/about', '/projects', '/blogs'].map(href => new Element({ href }, nav));
+  const links = ['/', '/about', '/projects', '/other'].map(href => new Element({ href }, nav));
   const menu = new Element();
   const language = new Element();
   language.querySelector = () => new Element();
@@ -43,19 +43,26 @@ function fixture(path = '/') {
   const documentListeners = new Map();
   const windowListeners = new Map();
   const html = { dataset: {} };
+  const exploreBack = new Element({ href: '/other' });
+  const scrolledTo = [];
   const document = {
     documentElement: html, body: {}, head: {}, getElementById: () => nav,
+    querySelector: selector => selector === '[data-explore-back]' ? exploreBack : null,
+    querySelectorAll: selector => selector === '.other-home .other-section-header' ? [
+      { getClientRects: () => [], scrollIntoView: () => scrolledTo.push('hidden') },
+      { getClientRects: () => [{}], scrollIntoView: () => scrolledTo.push('visible') },
+    ] : [],
     addEventListener(type, callback) { documentListeners.set(type, callback); },
   };
   const window = { addEventListener(type, callback) { windowListeners.set(type, callback); } };
-  runInNewContext(source, { window, document, location, Element, URL, Node: { TEXT_NODE: 3, ELEMENT_NODE: 1 } });
+  runInNewContext(source, { window, document, location, Element, URL, URLSearchParams, Node: { TEXT_NODE: 3, ELEMENT_NODE: 1 } });
   documentListeners.get('DOMContentLoaded')();
   function click(link, properties = {}) {
     const event = { target: link, button: 0, defaultPrevented: false, preventDefault() { this.defaultPrevented = true; }, ...properties };
     nav.listeners.get('click')(event);
     return event;
   }
-  return { links, nav, menu, click, windowListeners, documentListeners, location };
+  return { links, nav, menu, click, windowListeners, documentListeners, location, exploreBack, scrolledTo };
 }
 
 test('first click after scrolling remains a native anchor activation', () => {
@@ -90,7 +97,14 @@ test('navigation does not install global input, scroll, or history interception'
   }
 });
 
-test('all nineteen routes ship without the former template router', () => {
+test('Explore details route back to the visible homepage section when opened from home', () => {
+  assert.equal(fixture('/other/housely?from=home').exploreBack.getAttribute('href'), '/#explore');
+  assert.equal(fixture('/other/housely').exploreBack.getAttribute('href'), '/other');
+  assert.deepEqual(fixture('/#explore').scrolledTo, ['visible']);
+  assert.deepEqual(fixture('/').scrolledTo, []);
+});
+
+test('all listed routes ship without the former template router', () => {
   const manifest = JSON.parse(readFileSync(new URL('../reference-manifest.json', import.meta.url), 'utf8'));
   for (const route of manifest.routes) {
     const html = readFileSync(new URL('../' + route.source, import.meta.url), 'utf8');

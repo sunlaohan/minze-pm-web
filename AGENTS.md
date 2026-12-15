@@ -17,7 +17,7 @@
 
 ## 目录结构
 
-- `src/pages`：页面源码，共 19 条路由；路由清单以 `reference-manifest.json` 为准
+- `src/pages`：页面源码；路由清单以 `reference-manifest.json` 为准
 - `src/partials`：页面共用片段；`src/styles`：样式；`src/scripts`：页面交互
 - `assets-source/`：原始素材；`public/`：随站点发布的静态资源
 - `dist/`：构建产物，不手动修改

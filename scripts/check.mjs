@@ -64,5 +64,7 @@ for (const name of ['local.js', 'translations.js', 'profile-copy.js', 'interacti
   const result = spawnSync(process.execPath, ['--check', resolve(root, 'src/scripts', name)], { encoding: 'utf8' });
   assert.equal(result.status, 0, `Invalid local script ${name}: ${result.stderr}`);
 }
-assert(routes.has('/projects') && routes.has('/about') && routes.has('/blogs') && routes.has('/'), 'Main routes missing');
+for (const path of ['/', '/about', '/projects', '/other']) {
+  assert(routes.has(path), `Main route missing: ${path}`);
+}
 console.log(`Verified ${routes.size} routes, ${manifest.assets.length} assets, ${refs} local references, and all runtime module syntax.`);

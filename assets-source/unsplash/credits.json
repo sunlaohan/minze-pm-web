@@ -161,8 +161,7 @@
     },
     {
       "key": "seeyon-design-system",
-      "route": "/projects/intenza-brand-boutique-e-gift-card-design",
-      "title": "SeeyonDesign Mobile 设计系统",
+      "title": "工程团队围绕电脑协作",
       "photoId": "FXgbqr-t7uw",
       "photoPage": "https://unsplash.com/photos/group-of-people-sitting-on-chair-in-front-of-table-with-laptop-computers-FXgbqr-t7uw",
       "author": "ThisisEngineering",
@@ -181,12 +180,6 @@
       "sha256": "a51fc92b0f73b4313baad61f11102e122fdf025cebf81136d5f9b7388badcf59",
       "recommendedObjectPosition": "50% 70%",
       "source": "assets-source/unsplash/seeyon-design-system.jpg",
-      "bodyImages": [
-        "compose-ai",
-        "design-system-ai-development",
-        "m5-collaboration",
-        "component-skill-toolkit"
-      ],
       "altZh": "工程团队围绕电脑协作",
       "altEn": "Engineering team collaborating around a laptop",
       "credit": "© This is Engineering"
@@ -446,6 +439,38 @@
       ],
       "altZh": "复杂屏幕前的工程协作",
       "altEn": "Engineer working at a technical workstation",
+      "credit": "© This is Engineering"
+    },
+    {
+      "key": "risk-disposal",
+      "route": "/projects/meos-ai-risk-disposal",
+      "title": "MEOS.AI 风险处置服务",
+      "photoId": "cdSKgXv2Vz4",
+      "photoPage": "https://unsplash.com/photos/man-in-white-cap-and-yellow-vest-cdSKgXv2Vz4",
+      "author": "ThisisEngineering",
+      "authorUrl": "https://unsplash.com/@thisisengineering",
+      "originalImageUrl": "https://images.unsplash.com/photo-1581092570490-cc40829efaae",
+      "downloadUrl": "https://images.unsplash.com/photo-1581092570490-cc40829efaae?auto=format&fit=max&w=1600&q=85&fm=jpg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "freePhotoVerified": true,
+      "usage": "Editorial illustrative image; not a project screenshot or customer site",
+      "purpose": "现场工程师穿戴防护装备，关联设施运维中的现场风险处置",
+      "width": 1600,
+      "height": 1067,
+      "format": "JPEG",
+      "bytes": 142331,
+      "sha256": "51f2859cd94e854e7395a2c883162f7aef6d01817687337ea10b49ca33fd8269",
+      "recommendedObjectPosition": "50% 45%",
+      "source": "assets-source/unsplash/frontline-product-ux.jpg",
+      "bodyImages": [
+        "business-guardrails",
+        "meos-field-operations",
+        "eapil-production",
+        "ai-delivery-workflow"
+      ],
+      "altZh": "穿反光背心与安全帽的现场工程师",
+      "altEn": "Field engineer wearing a hard hat and high visibility vest",
       "credit": "© This is Engineering"
     }
   ]

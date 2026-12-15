@@ -10,6 +10,22 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "孙铭泽｜AI 产品经理",
       "en": "Sun Mingze | AI Product Manager"
     },
+    "Explore": {
+      "zh": "探索 · 孙铭泽",
+      "en": "Explore | Sun Mingze"
+    },
+    "Housely": {
+      "zh": "家物小记",
+      "en": "Housely"
+    },
+    "Mixology Lab": {
+      "zh": "调酒实验室",
+      "en": "Mixology Lab"
+    },
+    "Niuma Check-in": {
+      "zh": "牛马状态测试",
+      "en": "Niuma Check-in"
+    },
     "Duncan Robert": {
       "zh": "孙铭泽",
       "en": "Sun Mingze"
@@ -151,12 +167,24 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Selected Projects"
     },
     "These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful storytelling.": {
-      "zh": "从多渠道 AI 报事到设备计划 Agent，再到 AI 页面设计平台，围绕真实业务完成产品规划、开发验证与上线交付。",
-      "en": "Selected work across AI service reporting, maintenance planning Agents, and AI-assisted UI authoring, from product definition to implementation and delivery."
+      "zh": "从多渠道 AI 报事到计划配置服务，再到 AI 页面设计平台，围绕真实业务完成产品规划、开发验证与上线交付。",
+      "en": "Selected work across AI service reporting, plan configuration, and AI-assisted UI authoring, from product definition to implementation and delivery."
     },
     "Graphic Design": {
       "zh": "AI 产品",
       "en": "AI Products"
+    },
+    "AI Design Platform": {
+      "zh": "AI 设计平台",
+      "en": "AI Design Platform"
+    },
+    "AI Reporting App": {
+      "zh": "Agent 产品",
+      "en": "Agent Products"
+    },
+    "AI Development Tools": {
+      "zh": "AI 开发工具",
+      "en": "AI Development Tools"
     },
     "Branding": {
       "zh": "企业应用",
@@ -195,12 +223,12 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "90s → 10s"
     },
     "He took the time to understand our goals and delivered a design that resonated perfectly with our audience.": {
-      "zh": "设备计划 Agent 已覆盖 500+ 台设备，累计辅助创建及调整 300+ 条计划，让批量配置更高效、更可控。",
-      "en": "The planning Agent covers 500+ devices and has assisted with 300+ maintenance plans, making batch configuration faster and more controllable."
+      "zh": "计划配置服务已覆盖 500+ 台设备，累计辅助创建及调整 300+ 条计划，让批量配置更高效、更可控。",
+      "en": "The plan configuration service covers 500+ devices and has assisted with 300+ maintenance plans, making batch configuration faster and more controllable."
     },
     "Michael Lee": {
-      "zh": "设备计划 Agent",
-      "en": "Maintenance Planning Agent"
+      "zh": "计划配置服务",
+      "en": "Plan Configuration Service"
     },
     "Product Manager": {
       "zh": "500+ 台设备",
@@ -535,6 +563,30 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "将 AI 生成、可视化校准、交互预览与代码导出串成工作流，让产品经理自主完善移动端页面。",
       "en": "An AI-assisted workflow for generating, visually calibrating, previewing, and exporting mobile UI code."
     },
+    "Project link": {
+      "zh": "项目链接",
+      "en": "Project link"
+    },
+    "Open MEOS QA": {
+      "zh": "打开 MEOS QA",
+      "en": "Open MEOS QA"
+    },
+    "Visit Eapil": {
+      "zh": "访问易瞳全景",
+      "en": "Visit Eapil"
+    },
+    "Some projects may involve confidential business information. Use the contact options at the bottom of the page to arrange an in-person or remote product demo.": {
+      "zh": "部分项目可能涉及商业保密问题，可通过底部不同方式联系我进行现场或远程进行产品演示",
+      "en": "Some projects may involve confidential business information. Use the contact options at the bottom of the page to arrange an in-person or remote product demo."
+    },
+    "Open Compose-AI": {
+      "zh": "体验 Compose-AI",
+      "en": "Open Compose-AI"
+    },
+    "Try the product via the project link. Enter an email address that can receive the activation link, then use any one of these activation codes to complete registration: MEOS-AFD11649-5E0CB70F, MEOS-EB6390D3-593A9C31, or MEOS-84F89A5B-2569F039.": {
+      "zh": "可通过项目链接体验产品，填入可接受激活链接的邮箱，任选一个激活码：MEOS-AFD11649-5E0CB70F、MEOS-EB6390D3-593A9C31、MEOS-84F89A5B-2569F039，即可完成注册～",
+      "en": "Try the product via the project link. Enter an email address that can receive the activation link, then use any one of these activation codes to complete registration: MEOS-AFD11649-5E0CB70F, MEOS-EB6390D3-593A9C31, or MEOS-84F89A5B-2569F039."
+    },
     "Promoting summer festivals in a saturated market is a significant challenge, as audiences are constantly bombarded with event advertisements across multiple channels. Many festival campaigns struggle to capture attention or convey a unique, memorable atmosphere, resulting in low engagement and ticket sales.": {
       "zh": "Vibe Coding 之后，页面仍需要反复人工审核与细节微调，产品经理难以独立完成设计校准。",
       "en": "After Vibe Coding, pages still required repeated review and manual refinement, limiting product managers’ independence."
@@ -572,6 +624,14 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Multi-Channel AI Reporting",
       "headingZh": "多渠道 AI\n智能报事"
     },
+    "Open the link below to try the product. Tell the bot about a problem you encountered at the mall, such as “The toilet in the men’s restroom on the fifth floor is clogged.”": {
+      "zh": "可通过下方链接体验产品，告诉机器人你在商场遇到的问题，如“5 楼男卫生间马桶堵塞了”",
+      "en": "Open the link below to try the product. Tell the bot about a problem you encountered at the mall, such as “The toilet in the men’s restroom on the fifth floor is clogged.”"
+    },
+    "Try AI Reporting": {
+      "zh": "体验智能报事",
+      "en": "Try AI Reporting"
+    },
     "Description: A visually striking 3D abstract artwork featuring a coral-colored spiral form with smooth, flowing curves and a soft pink gradient background, emphasizing modern digital aesthetics and organic geometry.": {
       "zh": "面向商业物业，在微信小程序、飞书、钉钉三渠道上线 AI 报事，建单由约 90 秒缩短至 10 秒。",
       "en": "AI service reporting for commercial property operations, live on WeChat Mini Program, Feishu, and DingTalk, reducing ticket creation from about 90 to 10 seconds."
@@ -605,9 +665,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "The product supported over RMB 600,000 in procurement contracts: Tongzhou Wanda Plaza was delivered, with Zhengxiang Group projects in delivery."
     },
     "ShopEase Redesign Sprint": {
-      "zh": "MEOS.AI 设备计划 Agent",
-      "en": "MEOS.AI Planning Agent",
-      "headingZh": "MEOS.AI\n计划 Agent"
+      "zh": "MEOS.AI 计划配置服务",
+      "en": "MEOS.AI Plan Configuration Service",
+      "headingZh": "MEOS.AI\n计划配置服务"
     },
     "Redesigned the \"ShopEase\" e-commerce app to enhance user experience. Focused on simplifying navigation, optimizing the checkout process, and incorporating a sleek.": {
       "zh": "结合企业策略知识库与业务接口，通过 AI Bot 对话完成计划创建、批量调整、发布与启停。",
@@ -640,6 +700,43 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     "This redesign demonstrates the power of thoughtful UX/UI improvements in driving business success and enhancing the overall customer experience.": {
       "zh": "新增设备入库后 7 日内有效计划覆盖率由 0% 提升至 95%，更快进入规范化运维。",
       "en": "Valid plan coverage within seven days of equipment entry rose from 0% to 95%."
+    },
+    "MEOS.AI Risk Response Service": {
+      "zh": "MEOS.AI 风险处置服务",
+      "en": "MEOS.AI Risk Response Service",
+      "headingZh": "MEOS.AI\n风险处置服务"
+    },
+    "The AI Bot helps field teams match reported risks to registered assets, create risk records, and find risk control and service restoration guidance.": {
+      "zh": "面向现场运维，通过 AI Bot 对话匹配风险事件与台账对象、创建风险记录，并提供风险控制和供给恢复指引。",
+      "en": "The AI Bot helps field teams match reported risks to registered assets, create risk records, and find risk control and service restoration guidance."
+    },
+    "Field staff report equipment or site problems in everyday language. The Bot needs to distinguish routine repair requests, incidents that have already occurred, and questions about how to respond.": {
+      "zh": "现场人员通常用口语描述设备或空间异常，Bot 需要区分普通报修、已经发生的风险和处置办法咨询。",
+      "en": "Field staff report equipment or site problems in everyday language. The Bot needs to distinguish routine repair requests, incidents that have already occurred, and questions about how to respond."
+    },
+    "A risk can affect several assets across different floors. Recording it requires checking the actual asset register and finding emergency guidance that applies to both the incident and the asset.": {
+      "zh": "同类风险可能对应多个楼层和对象。登记前需要核对项目台账，准备处置时需要找到与事件和对象都匹配的应急知识。",
+      "en": "A risk can affect several assets across different floors. Recording it requires checking the actual asset register and finding emergency guidance that applies to both the incident and the asset."
+    },
+    "I designed and developed the risk response service, connecting the emergency knowledge base, project asset register, and core risk record API.": {
+      "zh": "我负责风险处置服务的设计与开发，将企业应急知识库、项目对象台账和风险记录接口接入 Bot 对话。",
+      "en": "I designed and developed the risk response service, connecting the emergency knowledge base, project asset register, and core risk record API."
+    },
+    "Staff can request guidance before responding or record an incident after handling it. Both paths create a risk record, and the guidance path also shows the applicable risk control and service restoration plans.": {
+      "zh": "现场人员可选择「获取处置方法」或「已处置完成，记录风险」。两条路径都可创建风险记录，准备处置时还会展示适用的风险控制与供给恢复方案。",
+      "en": "Staff can request guidance before responding or record an incident after handling it. Both paths create a risk record, and the guidance path also shows the applicable risk control and service restoration plans."
+    },
+    "The Bot checks both the reported problem and the asset before matching a risk. Questions use read-only knowledge, while reporting supports floor filtering and asset selection. Record status follows the business API response. When the result is uncertain, the session can resume without submitting again.": {
+      "zh": "风险匹配同时核对对象与问题语义。纯咨询只查知识，现场记录支持按楼层筛选并选择对象。提交状态以业务接口回执为准，结果未确认时保留会话并提示核对，避免重复创建。",
+      "en": "The Bot checks both the reported problem and the asset before matching a risk. Questions use read-only knowledge, while reporting supports floor filtering and asset selection. Record status follows the business API response. When the result is uncertain, the session can resume without submitting again."
+    },
+    "Integration testing in Dev verified the workflow from a field description to risk and asset confirmation, record creation, and verification in the risk register. It also checked that the Bot displayed guidance for the matching event.": {
+      "zh": "在 Dev 环境完成联调，验证了从现场描述、风险与对象确认，到风险记录创建及后台清单回查的流程，并核对了对应事件的处置指引。",
+      "en": "Integration testing in Dev verified the workflow from a field description to risk and asset confirmation, record creation, and verification in the risk register. It also checked that the Bot displayed guidance for the matching event."
+    },
+    "December development verification passed 127 functional cases, including seven Dev PC browser checks and back-office verifications.": {
+      "zh": "12 月研发自测通过 127 项功能用例，其中 7 项为 Dev PC 浏览器实测及后台回查。",
+      "en": "December development verification passed 127 functional cases, including seven Dev PC browser checks and back-office verifications."
     },
     "Black Geometric Prisms": {
       "zh": "MEOS 工程事务管理平台",
@@ -676,8 +773,15 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     },
     "Pantone Very Peri Poster Design": {
       "zh": "组件库＋Skill 工具体系",
-      "en": "Components + Skills Toolkit",
-      "headingZh": "组件库＋Skill\nAI 开发工具"
+      "en": "Components + Skills Toolkit"
+    },
+    "Use the link below to access the mobile component library built and launched with Codex and see how to use it in development.": {
+      "zh": "可通过下方链接查看通过 Codex 搭建并完成上线的移动端组件库开发调用地址。",
+      "en": "Use the link below to access the mobile component library built and launched with Codex and see how to use it in development."
+    },
+    "View the component library": {
+      "zh": "查看组件库",
+      "en": "View the component library"
     },
     "A minimalist poster design inspired by Pantone’s Color of the Year 2022, Very Peri, combining clean typography, a soft periwinkle background, and a delicate blue branch illustration for a fresh, contemporary look.": {
       "zh": "将组件、规范和交付自查串联起来，推动典型页面交付由 3 天缩短至半天。",
@@ -714,47 +818,6 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     "This design exemplifies how thoughtful restraint and attention to detail can create a modern visual statement that is both memorable and versatile.": {
       "zh": "设计规范首次验收通过率由 50% 提升至 90%，提升交付一致性与可控性。",
       "en": "First-pass design-standard acceptance improved from 50% to 90%."
-    },
-    "Intenza Brand Boutique E-Gift Card Design": {
-      "zh": "SeeyonDesign Mobile 设计系统",
-      "en": "SeeyonDesign Mobile",
-      "headingZh": "SeeyonDesign\n移动设计系统"
-    },
-    "Created a modern and elegant e-gift card for Intenza Brand Boutique. Emphasized minimalism and premium aesthetics with a sleek black holder and a dynamic, fitness-inspired card image to reflect the brand’s active lifestyle identity.": {
-      "zh": "从 0 到 1 建设移动端设计系统与 Motion 动效规范，让设计和开发围绕统一标准协作。",
-      "en": "A mobile design system and motion standards built from zero to one for consistent design and development."
-    },
-    "In the competitive fitness and lifestyle market, brands often struggle to create e-gift cards that not only look premium but also resonate with their target audience’s aspirations.": {
-      "zh": "企业移动端产品需要统一的设计语言和交互规范，降低重复设计与开发成本。",
-      "en": "Enterprise mobile products needed a consistent design language and interaction standards to reduce repeated work."
-    },
-    "Many digital gift cards lack a distinctive identity, appearing generic or uninspired, which can undermine the perception of quality and brand value. Intenza Brand Boutique needed an e-gift card that would convey both elegance and the dynamic, active spirit of their brand.": {
-      "zh": "交互与动效如果缺少共同标准，会增加跨团队协作和产品落地的成本。",
-      "en": "Without shared interaction and motion standards, collaboration and implementation become more costly."
-    },
-    "The project focused on designing a modern and elegant e-gift card featuring a sleek black card holder to evoke a sense of luxury and exclusivity. The card itself incorporates dynamic, fitness-inspired imagery and minimalist design elements, reflecting the active lifestyle that defines the Intenza brand.": {
-      "zh": "主导 SeeyonDesign Mobile 设计系统及 Motion 动效设计规范从 0 到 1 搭建。",
-      "en": "I led SeeyonDesign Mobile and its motion standards from zero to one."
-    },
-    "The use of clean lines, refined typography, and a restrained color palette ensures that the card feels both contemporary and premium, making it an appealing gift choice for fitness enthusiasts.": {
-      "zh": "围绕组件、交互和动效形成标准，并在产品开发中完成走查、问题提报与迭代跟进。",
-      "en": "Components, interactions, and motion were standardized and supported through design reviews, issue reporting, and iteration."
-    },
-    "One of the primary challenges was achieving a balance between minimalism and brand storytelling. The design needed to remain uncluttered and sophisticated while still communicating the energy and movement associated with an active lifestyle. Integrating fitness-inspired visuals without overwhelming the card’s elegant aesthetic required careful composition and attention to detail.": {
-      "zh": "规范要覆盖实际产品场景，也需要让设计与开发能够共同理解、持续使用。",
-      "en": "Standards had to cover real scenarios and remain understandable and usable for designers and developers."
-    },
-    "Additionally, the e-gift card had to be versatile enough to look impressive across various digital platforms and screen sizes.": {
-      "zh": "通过统一动效和交互模式，兼顾产品流畅性、体验一致性与实施成本。",
-      "en": "Shared motion and interaction patterns balanced fluidity, consistency, and implementation cost."
-    },
-    "The \"Intenza Brand Boutique E-Gift Card Design\" project successfully delivers a digital gift card that embodies both modern minimalism and the premium, active spirit of the brand. By combining a sleek black holder with a dynamic, fitness-inspired card image, the design stands out as both elegant and energetic.": {
-      "zh": "设计与开发效率提升 50% 以上，并降低移动端开发成本。",
-      "en": "Design and development efficiency improved by more than 50%, with lower mobile development costs."
-    },
-    "This project demonstrates how thoughtful design can elevate a simple product into a powerful brand statement, enhancing the gifting experience for both giver and recipient.": {
-      "zh": "将规范建设与产品交付连接起来，为持续迭代建立可复用的基础。",
-      "en": "Connecting standards with delivery established a reusable foundation for ongoing product iteration."
     },
     "VistaHaven": {
       "zh": "M5 协同办公产品",
@@ -832,7 +895,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "headingZh": "企业级 Agent\n落地五要素"
     },
     "Explore the top design trends for 2024 that will influence web, UI/UX, and branding projects, helping you stay ahead of the curve.": {
-      "zh": "从设备计划 Agent 的实践出发，梳理场景、知识、对话、工具与人工确认如何共同支撑可靠执行。",
+      "zh": "从计划配置服务的实践出发，梳理场景、知识、对话、工具与人工确认如何共同支撑可靠执行。",
       "en": "Five practical foundations for dependable Agents, drawn from equipment maintenance planning."
     },
     "Apr 30, 2025": {
@@ -876,8 +939,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "5. Measure Results in Use"
     },
     "Design in 2024 highlights \"structural clarity,\" using visible grids, clear sections, and rich details instead of excessive whitespace. This composition-driven approach not only adds informational depth but also encourages viewers to linger and engage more deeply.": {
-      "zh": "设备计划 Agent 已覆盖 500+ 台设备，辅助创建及调整 300+ 条计划，典型批次配置由 60 分钟降至 12 分钟。衡量标准来自真实任务，而不是对话是否流畅。",
-      "en": "The planning Agent covers 500+ devices and has assisted with 300+ plans, reducing typical batch setup from 60 to 12 minutes. Real task outcomes are the measure of value."
+      "zh": "计划配置服务已覆盖 500+ 台设备，辅助创建及调整 300+ 条计划，典型批次配置由 60 分钟降至 12 分钟。衡量标准来自真实任务，而不是对话是否流畅。",
+      "en": "The plan configuration service covers 500+ devices and has assisted with 300+ plans, reducing typical batch setup from 60 to 12 minutes. Real task outcomes are the measure of value."
     },
     "How to Streamline Your Design Workflow": {
       "zh": "从生成到交付的 AI 工作流",
@@ -1007,8 +1070,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "headingZh": "把业务规则\n变成执行护栏"
     },
     "Understand how colors evoke emotions and influence brand perception to create designs that connect with your audience.": {
-      "zh": "围绕设备计划 Agent，讨论批量任务中的规则校验、一致性与人工确认。",
-      "en": "Guardrails for batch operations, based on the maintenance planning Agent."
+      "zh": "围绕计划配置服务，讨论批量任务中的规则校验、一致性与人工确认。",
+      "en": "Guardrails for batch operations, based on the plan configuration service."
     },
     "Apr 22, 2025": {
       "zh": "实践笔记",
@@ -1055,8 +1118,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Use real data to iterate prompts and rules across normal tasks and exception paths rather than relying only on ideal examples."
     },
     "By selecting colors that align with their desired brand personality and audience expectations, companies can evoke specific emotions, encourage certain behaviors, and ultimately drive consumer loyalty.": {
-      "zh": "设备计划 Agent 已上线多个项目，覆盖 500+ 台设备，业务结果是检验护栏有效性的依据。",
-      "en": "The Agent is used across multiple projects and covers 500+ devices; outcomes in use test whether the guardrails work."
+      "zh": "计划配置服务已上线多个项目，覆盖 500+ 台设备，业务结果是检验护栏有效性的依据。",
+      "en": "The service is used across multiple projects and covers 500+ devices. Outcomes in use test whether the guardrails work."
     },
     "Testing and refining color choices—such as through A/B testing in marketing campaigns—can further optimize their impact and ensure the brand remains relevant and appealing over time.": {
       "zh": "效率与可控性需要共同设计。典型批次从 60 分钟到 12 分钟的改进，建立在自动补参、批量编排与人工确认的协同之上。",
@@ -1199,6 +1262,28 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
   },
   "scopes": [
     {
+      "selector": "[data-framer-name=\"Project Meta Grid\"]",
+      "entries": {
+        "Nov 2026–Dec 2026": {
+          "zh": "2026.11—2026.12",
+          "en": "Nov 2026–Dec 2026"
+        },
+        "Facilities Risk Response": {
+          "zh": "设施运维与风险处置",
+          "en": "Facilities Risk Response"
+        },
+        "Persagy": {
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
+        },
+        "AI Product Manager": {
+          "zh": "AI 产品经理",
+          "en": "AI Product Manager"
+        }
+      },
+      "route": "/projects/meos-ai-risk-disposal"
+    },
+    {
       "selector": "[data-framer-name=\"Tech Stack Card\"]",
       "entries": {
         "Framer": {
@@ -1267,8 +1352,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
       "entries": {
         "FestivalWorks": {
-          "zh": "博锐尚格科技",
-          "en": "Persagy"
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
         }
       },
       "route": "/projects/summer-vibes-festival-campaign"
@@ -1307,8 +1392,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
       "entries": {
         "VisualForms Studio": {
-          "zh": "博锐尚格科技",
-          "en": "Persagy"
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
         }
       },
       "route": "/projects/coral-spiral-abstract"
@@ -1347,8 +1432,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
       "entries": {
         "ShopEase": {
-          "zh": "博锐尚格科技",
-          "en": "Persagy"
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
         }
       },
       "route": "/projects/shopease-redesign-sprint"
@@ -1374,6 +1459,16 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "route": "/projects/black-geometric-prisms"
     },
     {
+      "selector": "h1",
+      "entries": {
+        "Pantone Very Peri Poster Design": {
+          "zh": "移动端组件库＋Skill\nAI 开发工具",
+          "en": "Mobile Components + Skills Toolkit"
+        }
+      },
+      "route": "/projects/pantone-very-peri-poster-design"
+    },
+    {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Industry\"]",
       "entries": {
         "Tech": {
@@ -1387,8 +1482,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
       "entries": {
         "Studio Prism": {
-          "zh": "博锐尚格科技",
-          "en": "Persagy"
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
         }
       },
       "route": "/projects/black-geometric-prisms"
@@ -1427,8 +1522,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
       "entries": {
         "ColorTrend Agency": {
-          "zh": "博锐尚格科技",
-          "en": "Persagy"
+          "zh": "博锐尚格-人工智能V组",
+          "en": "Persagy – AI Group V"
         }
       },
       "route": "/projects/pantone-very-peri-poster-design"
@@ -1442,46 +1537,6 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
         }
       },
       "route": "/projects/pantone-very-peri-poster-design"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Year\"]",
-      "entries": {
-        "2023": {
-          "zh": "2019.09—2022.10",
-          "en": "Sep 2019–Oct 2022"
-        }
-      },
-      "route": "/projects/intenza-brand-boutique-e-gift-card-design"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Industry\"]",
-      "entries": {
-        "Retail": {
-          "zh": "企业级设计系统",
-          "en": "Enterprise Design Systems"
-        }
-      },
-      "route": "/projects/intenza-brand-boutique-e-gift-card-design"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
-      "entries": {
-        "Intenza Boutique": {
-          "zh": "北京致远互联",
-          "en": "Seeyon"
-        }
-      },
-      "route": "/projects/intenza-brand-boutique-e-gift-card-design"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Project Duration\"]",
-      "entries": {
-        "5 weeks": {
-          "zh": "UX / 交互设计师",
-          "en": "UX / Interaction Designer"
-        }
-      },
-      "route": "/projects/intenza-brand-boutique-e-gift-card-design"
     },
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Year\"]",
@@ -1571,36 +1626,36 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
   "source": "孙铭泽-AI产品经理.pdf",
   "projects": {
     "summer-vibes-festival-campaign": {
-      "zh": "将 AI 生成、可视化校准、交互预览与代码导出串成工作流，让产品经理自主完善移动端页面。",
-      "en": "An AI-assisted workflow for generating, visually calibrating, previewing, and exporting mobile UI code."
+      "zh": "用 AI 生成、编辑和导出移动页面。",
+      "en": "Generate, edit, and export mobile screens with AI."
     },
     "coral-spiral-abstract": {
-      "zh": "面向商业物业，在微信小程序、飞书、钉钉三渠道上线 AI 报事，建单由约 90 秒缩短至 10 秒。",
-      "en": "AI service reporting for commercial property operations, live on WeChat Mini Program, Feishu, and DingTalk, reducing ticket creation from about 90 to 10 seconds."
+      "zh": "三渠道对话报事，约 10 秒建单。",
+      "en": "Report across three channels and create a ticket in about 10 seconds."
     },
     "shopease-redesign-sprint": {
-      "zh": "结合企业策略知识库与业务接口，通过 AI Bot 对话完成计划创建、批量调整、发布与启停。",
-      "en": "An AI Bot and planning Skill connecting enterprise strategy knowledge with APIs for plan creation, batch changes, publishing, and activation."
+      "zh": "用对话创建和批量调整设备计划。",
+      "en": "Create and update maintenance plans in chat."
     },
     "black-geometric-prisms": {
-      "zh": "围绕巡检、工单流转与设备运维，优化多角色、多终端及弱网场景中的企业产品体验。",
-      "en": "Product design for inspections, work orders, and maintenance across roles, devices, and weak-network conditions."
+      "zh": "让巡检、工单与设备运维协同。",
+      "en": "Connect inspections, work orders, and maintenance."
+    },
+    "meos-ai-risk-disposal": {
+      "zh": "识别现场风险，提供处置指引。",
+      "en": "Identify field risks and surface response guidance."
     },
     "pantone-very-peri-poster-design": {
-      "zh": "将组件、规范和交付自查串联起来，推动典型页面交付由 3 天缩短至半天。",
-      "en": "A reusable component-and-Skill toolkit connecting requirements, component choices, implementation, and delivery checks."
-    },
-    "intenza-brand-boutique-e-gift-card-design": {
-      "zh": "从 0 到 1 建设移动端设计系统与 Motion 动效规范，让设计和开发围绕统一标准协作。",
-      "en": "A mobile design system and motion standards built from zero to one for consistent design and development."
+      "zh": "用组件和 Skill 加快移动端交付。",
+      "en": "Ship mobile screens faster with components and Skills."
     },
     "vistahaven-stunning-real-estate-template": {
-      "zh": "负责 M5 移动端与桌面端交互体验，将协同办公场景、设计系统与产品交付衔接起来。",
-      "en": "Interaction design across M5 mobile and desktop collaboration software, supported by a shared design system."
+      "zh": "打通移动端与桌面端办公流程。",
+      "en": "Connect mobile and desktop office workflows."
     },
     "innovatetech-identity-rollout": {
-      "zh": "围绕全景应用、开放平台与产线工具，完成移动端、PC 端产品交互设计及持续迭代。",
-      "en": "Interaction design across panorama applications, the Camtells developer platform, and production-line tools."
+      "zh": "全景播放、API 接入与产线工具。",
+      "en": "Panorama viewing, API integration, and production tools."
     }
   }
 });

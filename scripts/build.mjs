@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -12,6 +12,12 @@ for (const route of manifest.routes) {
     // All rendered rasters now live under images/; only SVGs/favicon stay in media/.
     if (match[0].startsWith('/assets/images/') || /\.(?:svg|ico)$/.test(match[0]) || match[0].endsWith('favicon.png')) imageReferences.add(match[0]);
   }
+}
+const scripts = resolve(root, 'src/scripts');
+for (const name of await readdir(scripts)) {
+  if (!name.endsWith('.js')) continue;
+  const source = await readFile(resolve(scripts, name), 'utf8');
+  for (const [url] of source.matchAll(/\/assets\/images\/[^\s"'`]+\.webp/g)) imageReferences.add(url);
 }
 await rm(resolve(root, 'dist'), { recursive: true, force: true });
 await mkdir(resolve(root, 'dist'), { recursive: true });
@@ -30,7 +36,7 @@ await cp(resolve(root, 'public'), resolve(root, 'dist'), {
   },
 });
 await cp(resolve(root, 'src/styles'), resolve(root, 'dist/styles'), { recursive: true });
-await cp(resolve(root, 'src/scripts'), resolve(root, 'dist/scripts'), { recursive: true });
+await cp(scripts, resolve(root, 'dist/scripts'), { recursive: true });
 for (const route of manifest.routes) {
   const directory = resolve(root, 'dist', '.' + route.path);
   await mkdir(directory, { recursive: true });

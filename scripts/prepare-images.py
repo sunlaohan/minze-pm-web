@@ -36,27 +36,28 @@ def url(path):
     return '/' + str(path.relative_to(ROOT / 'public'))
 
 
-def make_variants(path):
+def make_variants(path, *, preserve_pixels=False):
     raw = path.read_bytes()
-    digest = sha256(raw + ENCODING_SIGNATURE).hexdigest()[:10]
+    signature = b'webp-lossless-original-size-v1' if preserve_pixels else ENCODING_SIGNATURE
+    digest = sha256(raw + signature).hexdigest()[:10]
     with Image.open(path) as image:
         animated = getattr(image, 'n_frames', 1) > 1
         base = ImageOps.exif_transpose(image).copy()
         width, height = base.size
         maximum = min(width, 1600, round(2400 * width / height))
         widths = sorted({value for value in WIDTHS if value < maximum} | {maximum})
-        if width <= 128:
+        if width <= 128 or preserve_pixels:
             widths = [width]
         variants = []
         for target in widths:
             output = OUT / f'{path.stem}.{digest}-{target}.webp'
             size = (target, max(1, round(height * target / width)))
             if not output.exists():
-                frame = base.resize(size, Image.Resampling.LANCZOS)
+                frame = base if preserve_pixels else base.resize(size, Image.Resampling.LANCZOS)
                 if frame.mode not in ('RGB', 'RGBA'):
                     frame = frame.convert('RGBA' if 'transparency' in image.info else 'RGB')
                 options = dict(format='WEBP', quality=78, method=6)
-                if width <= 256 and not animated:
+                if (width <= 256 or preserve_pixels) and not animated:
                     options = dict(format='WEBP', lossless=True, method=6)
                 if animated:
                     frames, durations = [], []
@@ -231,13 +232,14 @@ def main():
     sources += sorted((ROOT / 'assets-source/unsplash').glob('*.jpg'))
     sources += sorted(path for path in (ROOT / 'assets-source/projects').glob('*') if path.suffix.lower() in RASTER)
     sources += sorted((ROOT / 'assets-source/project-covers').glob('*.png'))
+    qr_sources = sorted((ROOT / 'assets-source/social').glob('*.jpg'))
     assets = {}
-    for path in sources:
+    for path in sources + qr_sources:
         # Favicon remains PNG for broad browser compatibility (already only 9KB).
         if path.name.endswith('favicon.png'):
             continue
         key = url(path) if path.is_relative_to(ROOT / 'public') else str(path.relative_to(ROOT))
-        assets[key] = make_variants(path)
+        assets[key] = make_variants(path, preserve_pixels=path in qr_sources)
     routes = json.loads((ROOT / 'reference-manifest.json').read_text())['routes']
     for route in routes:
         path = ROOT / route['source']

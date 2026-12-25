@@ -64,6 +64,13 @@
       if (image.complete) loaded();
     }
     images.forEach(watch);
+    const previewImages = images.filter(image =>
+      'caseImage' in image.dataset ||
+      ('projectCoverImage' in image.dataset && image.closest('.project-detail-cover'))
+    );
+    if (previewImages.length && typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+      import('./image-preview.js').then(({ installImagePreview }) => installImagePreview(previewImages));
+    }
     new MutationObserver(records => {
       const changed = new Set();
       records.forEach(record => {

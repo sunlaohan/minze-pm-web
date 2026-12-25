@@ -115,6 +115,48 @@ test('all listed routes ship without the former template router', () => {
   }
 });
 
+test('project lists and adjacent project links follow the portfolio order', () => {
+  const { routes } = JSON.parse(readFileSync(new URL('../reference-manifest.json', import.meta.url), 'utf8'));
+  const order = [
+    '/projects/coral-spiral-abstract',
+    '/projects/summer-vibes-festival-campaign',
+    '/projects/shopease-redesign-sprint',
+    '/projects/meos-ai-risk-disposal',
+    '/projects/pantone-very-peri-poster-design',
+    '/projects/black-geometric-prisms',
+    '/projects/vistahaven-stunning-real-estate-template',
+    '/projects/innovatetech-identity-rollout',
+  ];
+  const detailRoutes = routes.filter(({ path }) => path.startsWith('/projects/'));
+  assert.deepEqual(new Set(detailRoutes.map(({ path }) => path)), new Set(order));
+
+  // Each outer layout contains three viewport variants per featured card.
+  const featured = order.slice(0, 4).flatMap(path => [path, path, path]);
+  for (const { path, source } of routes.filter(({ path }) => path === '/' || path.startsWith('/projects'))) {
+    const html = readFileSync(new URL('../' + source, import.meta.url), 'utf8');
+    const cards = [...html.matchAll(/<a\b[^>]*href="(\/projects\/[^"]+)"[^>]*data-project-card="(?:featured|compact)"/g)]
+      .map(([, target]) => target);
+    const expected = path === '/' ? featured : path === '/projects'
+      ? [...featured, ...order.slice(4)]
+      : order.filter(target => target !== path);
+    assert.deepEqual(cards, [...expected, ...expected, ...expected], path);
+
+    if (!path.startsWith('/projects/')) continue;
+    const index = order.indexOf(path);
+    const actionRows = [...html.matchAll(/<div class="local-project-actions">([\s\S]*?)<\/div>/g)];
+    assert.equal(actionRows.length, 3, path);
+    for (const [, actions] of actionRows) {
+      const links = [...actions.matchAll(/<a class="local-project-secondary" href="([^"]+)" rel="(next|prev)">/g)]
+        .map(([, target, direction]) => [direction, target]);
+      assert.deepEqual(links, [
+        ['prev', order[index - 1]],
+        ['next', order[index + 1]],
+      ].filter(([, target]) => target), path);
+      assert(!actions.split('</nav>')[0].includes('class="local-project-cta"'), path);
+    }
+  }
+});
+
 test('presentation code cannot replay pointer input or take over navigation', () => {
   const effects = readFileSync(new URL('../src/scripts/interactions.js', import.meta.url), 'utf8');
   assert(!/dispatchEvent|new PointerEvent|new MouseEvent|pushState|replaceState|location\.assign|\.intercept\(/.test(effects));

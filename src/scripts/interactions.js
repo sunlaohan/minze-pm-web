@@ -252,6 +252,148 @@
     });
   }
 
+  function socialEntries() {
+    const icons = [...document.querySelectorAll('span[role="img"][aria-label]')];
+    if (!icons.length) return;
+    const sources = {
+      WeChat: '/assets/images/wechat-qr.cf99489edc-694.webp',
+      Xiaohongshu: '/assets/images/xiaohongshu-qr.26982d0cdf-810.webp',
+      Douyin: '/assets/images/douyin-qr.fc3b3af791-826.webp',
+    };
+    const sourceByLabel = new Map(Object.entries(sources).flatMap(([label, source]) => [
+      [label, source], [window.PORTAVIA_TRANSLATIONS?.[label], source],
+    ]));
+    const bilibiliLabels = ['Bilibili', window.PORTAVIA_TRANSLATIONS?.Bilibili];
+    for (const icon of icons.filter(element => bilibiliLabels.includes(element.getAttribute('aria-label')))) {
+      const link = document.createElement('a');
+      link.className = icon.className;
+      link.setAttribute('data-framer-name', icon.getAttribute('data-framer-name'));
+      link.setAttribute('aria-label', 'Bilibili');
+      link.setAttribute('data-social-profile', '');
+      link.href = 'https://space.bilibili.com/285674862';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.append(...icon.childNodes);
+      icon.replaceWith(link);
+    }
+
+    const triggers = icons.filter(element => sourceByLabel.has(element.getAttribute('aria-label')));
+    if (!triggers.length) return;
+
+    const bubble = document.createElement('div');
+    bubble.id = 'social-qr-popup';
+    bubble.className = 'social-qr-popup';
+    bubble.hidden = true;
+    const imageFrame = document.createElement('div');
+    imageFrame.className = 'social-qr-image';
+    bubble.append(imageFrame);
+    document.body.append(bubble);
+
+    let activeTrigger = null;
+    let closeTimer;
+    function close() {
+      clearTimeout(closeTimer);
+      activeTrigger?.setAttribute('aria-expanded', 'false');
+      activeTrigger = null;
+      bubble.hidden = true;
+    }
+
+    function position() {
+      if (!activeTrigger) return;
+      const trigger = activeTrigger.getBoundingClientRect();
+      const { clientWidth, clientHeight } = document.documentElement;
+      if (!trigger.width || !trigger.height || trigger.bottom < 0 || trigger.top > clientHeight) {
+        close();
+        return;
+      }
+      const { offsetWidth: width, offsetHeight: height } = bubble;
+      const gap = 8;
+      const edge = 12;
+      const center = trigger.left + trigger.width / 2;
+      const left = Math.max(edge, Math.min(center - width / 2, clientWidth - width - edge));
+      const above = trigger.top >= height + gap + edge || trigger.top > clientHeight - trigger.bottom;
+      const top = above ? trigger.top - height - gap : trigger.bottom + gap;
+      bubble.style.left = `${left}px`;
+      bubble.style.top = `${Math.max(edge, Math.min(top, clientHeight - height - edge))}px`;
+      bubble.style.setProperty('--social-qr-arrow', `${Math.max(14, Math.min(center - left, width - 14))}px`);
+      bubble.dataset.placement = above ? 'above' : 'below';
+    }
+
+    function open(trigger, source) {
+      clearTimeout(closeTimer);
+      if (activeTrigger === trigger) return;
+      close();
+      activeTrigger = trigger;
+      const label = trigger.getAttribute('aria-label');
+      const image = new Image();
+      image.alt = document.documentElement.dataset.locale === 'en' ? `${label} QR code` : `${label}二维码`;
+      image.src = source;
+      imageFrame.replaceChildren(image);
+      trigger.setAttribute('aria-expanded', 'true');
+      bubble.hidden = false;
+      position();
+    }
+
+    function scheduleClose() {
+      clearTimeout(closeTimer);
+      closeTimer = setTimeout(() => {
+        if (!activeTrigger?.matches(':hover, :focus-visible') && !bubble.matches(':hover')) close();
+      }, 140);
+    }
+
+    let positionFrame;
+    function schedulePosition() {
+      if (!activeTrigger || positionFrame) return;
+      positionFrame = requestAnimationFrame(() => {
+        positionFrame = 0;
+        position();
+      });
+    }
+
+    for (const trigger of triggers) {
+      const source = sourceByLabel.get(trigger.getAttribute('aria-label'));
+      trigger.setAttribute('data-social-qr-trigger', '');
+      trigger.setAttribute('role', 'button');
+      trigger.tabIndex = 0;
+      trigger.setAttribute('aria-expanded', 'false');
+      trigger.setAttribute('aria-controls', bubble.id);
+      const toggle = () => activeTrigger === trigger ? close() : open(trigger, source);
+      trigger.addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'touch') open(trigger, source);
+      });
+      trigger.addEventListener('pointerleave', event => {
+        if (event.pointerType !== 'touch' && activeTrigger === trigger) scheduleClose();
+      });
+      trigger.addEventListener('focus', () => {
+        if (trigger.matches(':focus-visible')) open(trigger, source);
+      });
+      trigger.addEventListener('blur', () => {
+        if (activeTrigger === trigger) scheduleClose();
+      });
+      trigger.addEventListener('click', event => {
+        if (event.pointerType === 'mouse' && trigger.matches(':hover')) open(trigger, source);
+        else toggle();
+      });
+      trigger.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        if (!event.repeat) toggle();
+      });
+    }
+    bubble.addEventListener('pointerenter', () => clearTimeout(closeTimer));
+    bubble.addEventListener('pointerleave', event => {
+      if (event.pointerType !== 'touch') scheduleClose();
+    });
+    document.addEventListener('click', event => {
+      if (activeTrigger && !activeTrigger.contains(event.target) && !bubble.contains(event.target)) close();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && activeTrigger) close();
+    });
+    addEventListener('resize', schedulePosition);
+    addEventListener('scroll', schedulePosition, { passive: true, capture: true });
+  }
+
   function forms() {
     document.querySelectorAll('form').forEach(form => form.addEventListener('submit', event => {
       event.preventDefault();
@@ -262,7 +404,31 @@
     }));
   }
 
-  const init = () => { disclosures(); counters(); entrances(); scrollEffects(); cursor(); cardInteractions(); forms(); };
+  function videoPreviews() {
+    const previews = document.querySelectorAll('[data-video-preview]');
+    if (!previews.length) return;
+    // The project page has separate responsive copies of the player.
+    const visibility = new ResizeObserver(entries => {
+      for (const { target, contentRect } of entries) {
+        if (!contentRect.width && !target.paused) target.pause();
+      }
+    });
+    for (const preview of previews) {
+      const video = preview.querySelector('video');
+      const play = preview.querySelector('button');
+      play.addEventListener('click', () => {
+        video.controls = true;
+        play.hidden = true;
+        video.focus({ preventScroll: true });
+        video.play().catch(() => { /* The native controls handle playback errors. */ });
+      }, { once: true });
+      video.controls = false;
+      play.hidden = false;
+      visibility.observe(video);
+    }
+  }
+
+  const init = () => { disclosures(); counters(); entrances(); scrollEffects(); cursor(); socialEntries(); cardInteractions(); forms(); videoPreviews(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
   else init();
 })();

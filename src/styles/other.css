@@ -45,21 +45,6 @@
 .other-projects .project-card-summary { font-size: clamp(12px, 1.05vw, 13px); }
 /* These covers already contain both translations in the HTML. */
 html[data-content-state="loading"] :is(.other-main, .other-home) .project-cover-copy { visibility: visible; }
-@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .other-projects .project-card-cover {
-    box-shadow: 0 2px 6px rgb(20 24 57 / 0);
-    transition: transform 360ms cubic-bezier(.22, .75, .25, 1), box-shadow 420ms ease;
-  }
-  .other-projects .project-cover-art {
-    transform-origin: 65% center;
-    transition: transform 620ms cubic-bezier(.22, .75, .25, 1);
-  }
-  .other-projects a:hover .project-card-cover {
-    transform: translateY(-4px);
-    box-shadow: 0 14px 28px -12px rgb(20 24 57 / .34);
-  }
-  .other-projects a:hover .project-cover-art { transform: scale(1.05); }
-}
 .other-back {
   display: inline-flex;
   align-items: center;

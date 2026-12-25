@@ -60,9 +60,15 @@ for (const asset of manifest.assets) {
     }
   }
 }
-for (const name of ['local.js', 'translations.js', 'profile-copy.js', 'interactions.js', 'media.js']) {
-  const result = spawnSync(process.execPath, ['--check', resolve(root, 'src/scripts', name)], { encoding: 'utf8' });
+for (const name of ['local.js', 'translations.js', 'profile-copy.js', 'interactions.js', 'media.js', 'image-preview.js']) {
+  const file = resolve(root, 'src/scripts', name);
+  const result = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
   assert.equal(result.status, 0, `Invalid local script ${name}: ${result.stderr}`);
+  const source = await readFile(file, 'utf8');
+  for (const [url] of source.matchAll(/\/assets\/images\/[^\s"'`]+\.webp/g)) {
+    await exists(resolve(root, 'public', '.' + url));
+    refs++;
+  }
 }
 for (const path of ['/', '/about', '/projects', '/other']) {
   assert(routes.has(path), `Main route missing: ${path}`);

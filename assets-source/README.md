@@ -16,7 +16,8 @@ Product visuals used within the project case studies are stored in `projects/`.
 | --- | --- |
 | `compose-editor.jpg` | Compose local preview, visual editor showcase dialog |
 | `meri-library.jpg` | Meri Mobile local documentation, live FormPanel example |
-| `report-*.png` | AI reporting mini program demo screens in `user-report-web`. The confirmation and receipt have project, contact, and reference details redacted. |
+| `report-confirm.png`, `report-submitted.png`, `report-review.png` | AI reporting mini program demo screens in `user-report-web`. The confirmation and receipt have project, contact, and reference details redacted. |
+| `report-field-*.png`, `report-legacy-*.png` | Field photos and legacy reporting screens from the supplied AI reporting case PDF. The form excerpt excludes the contact fields. |
 | `risk-guidance.png` | Risk response test example in `meos-bot-web/docs/tasks/evidence` |
 | `meos-field-*.png` | Mobile work detail and feedback test examples in `meos-apptodo-server/docs/vibe/changes` |
 | `housely-home.png`, `housely-editor.png` | WeChat Developer Tools simulator, guest introduction and new record editor |

@@ -34,11 +34,11 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "我能为你做什么",
       "en": "What I Bring to the Team"
     },
-    "As a digital designer, I am a visual storyteller, crafting experiences that connect deeply and spark creativity.": {
-      "zh": "从复杂业务出发，结合产品设计与 AI 开发，让智能能力进入真实工作流程。",
-      "en": "I combine product thinking, interaction design, and AI development to make complex business workflows work better."
+    "I use product planning and AI development to solve problems in real workflows.": {
+      "zh": "从业务调研和产品规划出发，把 AI 能力落实到真实工作流程。",
+      "en": "I use product planning and AI development to solve problems in real workflows."
     },
-    "1. ui/ux design": {
+    "1. AI Product Strategy": {
       "zh": "1. AI 产品规划",
       "en": "1. AI Product Strategy"
     },
@@ -55,8 +55,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Roadmaps, priorities, and acceptance criteria"
     },
     "Interaction design and micro-animations": {
-      "zh": "从 0 到 1 的方案与体验设计",
-      "en": "Product and experience design from zero to one"
+      "zh": "从 0 到 1 的产品方案与交付规划",
+      "en": "Product scope and delivery planning from zero to one"
     },
     "2. Graphic Design": {
       "zh": "2. Agent 工作流",
@@ -98,29 +98,29 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "真实数据验证、上线与持续迭代",
       "en": "Real-data validation, launch, and iteration"
     },
-    "4. Branding": {
-      "zh": "4. 企业体验设计",
-      "en": "4. Enterprise UX"
+    "4. Enterprise Product Management": {
+      "zh": "4. 企业产品管理",
+      "en": "4. Enterprise Product Management"
     },
     "Brand strategy and identity development": {
-      "zh": "多角色、多终端的复杂流程设计",
-      "en": "Complex workflows across roles and devices"
+      "zh": "多角色、多终端的业务流程梳理",
+      "en": "Map business workflows across roles and devices"
     },
     "Visual style guide creation": {
-      "zh": "设计系统与组件规范建设",
-      "en": "Design systems and component standards"
+      "zh": "跨端功能规划与验收标准建设",
+      "en": "Cross-platform planning and acceptance standards"
     },
     "Typography and color scheme selection": {
-      "zh": "弱网、离线与工业现场体验适配",
-      "en": "Weak-network, offline, and field usability"
+      "zh": "工业现场、弱网与离线场景的需求验证",
+      "en": "Validate requirements for industrial, weak-network, and offline scenarios"
     },
     "Brand storytelling and messaging": {
       "zh": "组件库与 Skill 协同提效",
       "en": "Component libraries and Skills for delivery"
     },
-    "Hi, I'm Duncan — a digital designer and Framer developer passionate about crafting meaningful and impactful digital experiences.": {
-      "zh": "你好，我是孙铭泽，一名企业级 AI 产品经理。融合 8 年以上产品设计经验与 AI 开发实践，把复杂业务转化为真正落地的产品。",
-      "en": "I’m Sun Mingze, an enterprise AI product manager. With 8+ years in product design and hands-on AI development, I turn complex workflows into working products."
+    "I’m Sun Mingze, an enterprise AI product manager with 10+ years of product experience and hands-on AI development work.": {
+      "zh": "你好，我是孙铭泽，一名企业级 AI 产品经理。结合 10 年以上产品经验与 AI 开发实践，把复杂业务转化为可落地的产品。",
+      "en": "I’m Sun Mingze, an enterprise AI product manager with 10+ years of product experience and hands-on AI development work."
     },
     "Years of Experience": {
       "zh": "工作经验",
@@ -167,8 +167,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Selected Projects"
     },
     "These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful storytelling.": {
-      "zh": "从多渠道 AI 报事到计划配置服务，再到 AI 页面设计平台，围绕真实业务完成产品规划、开发验证与上线交付。",
-      "en": "Selected work across AI service reporting, plan configuration, and AI-assisted UI authoring, from product definition to implementation and delivery."
+      "zh": "从多渠道 AI 报事、AI 页面设计到设备计划配置和风险处置，围绕真实业务推进产品规划、开发验证与上线交付。",
+      "en": "Selected AI products for service reporting, UI authoring, equipment planning, and risk response, from product definition through development and delivery."
     },
     "Graphic Design": {
       "zh": "AI 产品",
@@ -278,7 +278,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "关于我的工作",
       "en": "About My Work"
     },
-    "Here are answers to some of the most common questions I receive as a freelance designer. If you don’t see your question here, feel free to reach out—I’m happy to help!": {
+    "A few answers about how I approach AI products, collaboration, and delivery.": {
       "zh": "关于 AI 产品落地、协作方式与交付能力，这里整理了几个常见问题。",
       "en": "A few answers about how I approach AI products, collaboration, and delivery."
     },
@@ -298,9 +298,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "你如何让 Agent 执行可控？",
       "en": "How do you keep Agents controllable?"
     },
-    "Do you offer revisions?": {
-      "zh": "你的设计背景带来什么优势？",
-      "en": "What does your design background add?"
+    "How does your product management experience inform your AI work?": {
+      "zh": "过往的产品经理经历如何帮助你做 AI 产品？",
+      "en": "How does your product management experience inform your AI work?"
     },
     "How do I get started?": {
       "zh": "如何与你交流？",
@@ -323,8 +323,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Practical Methods"
     },
     "Resources": {
-      "zh": "体验方法",
-      "en": "UX Methods"
+      "zh": "交付方法",
+      "en": "Delivery Methods"
     },
     "Browse All Insights": {
       "zh": "查看全部笔记",
@@ -386,25 +386,21 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "更多项目",
       "en": "More Projects"
     },
-    "I’m a digital designer and Framer developer passionate about crafting meaningful, user-centered experiences.": {
-      "zh": "我是一名面向企业场景的 AI 产品经理，拥有 8 年以上产品设计经验，专注将复杂业务转化为可落地的大模型应用与 Agent。",
-      "en": "I’m an enterprise AI product manager with 8+ years in product design, turning complex business needs into practical LLM applications and Agents."
+    "I’m an enterprise AI product manager with 10+ years of product experience, turning complex business needs into practical LLM applications and agents.": {
+      "zh": "我是一名面向企业场景的 AI 产品经理，拥有 10 年以上产品经验，专注将复杂业务转化为可落地的大模型应用与 Agent。",
+      "en": "I’m an enterprise AI product manager with 10+ years of product experience, turning complex business needs into practical LLM applications and agents."
     },
-    "With a strong foundation in visual design and a deep understanding of interactive systems, I bring ideas to life through thoughtful design, smooth animations, and responsive layouts.": {
-      "zh": "从用户洞察、流程梳理与交互设计，到使用 Codex 完成开发、接口联调与上线验收，我持续探索人机协同，让产品在真实业务中产生价值。",
-      "en": "From user discovery and workflow design to development with Codex, API integration, and launch acceptance, I connect product intent with working systems."
+    "I work from business discovery, product planning, and requirements through Codex development, API integration, and release acceptance.": {
+      "zh": "我负责从业务调研、产品规划和需求管理到版本交付，也用 Codex 完成开发、接口联调和上线验收。",
+      "en": "I work from business discovery, product planning, and requirements through Codex development, API integration, and release acceptance."
     },
-    "Discover My Journey in Design": {
-      "zh": "从交互设计到 AI 产品",
-      "en": "From UX to AI Products"
+    "From Enterprise Product Planning to AI Delivery": {
+      "zh": "从企业产品规划到 AI 产品交付",
+      "en": "From Enterprise Product Planning to AI Delivery"
     },
-    "From curious creator to full-time designer, my path has been shaped by a passion for crafting purposeful, user-centered digital experiences—blending storytelling, structure, and design into every project.": {
-      "zh": "在协同办公、设备运维与商业物业场景中积累产品经验，从交互设计走向 AI 产品规划与开发交付，持续把业务理解转化为可执行的产品方案。",
-      "en": "My work spans collaboration software, equipment maintenance, and commercial property operations, growing from interaction design into AI product strategy and delivery."
-    },
-    "Creative Art Director": {
-      "zh": "AI 产品经理",
-      "en": "AI Product Manager"
+    "I’ve planned and delivered products for panorama viewing, enterprise collaboration, and property operations. I now apply that experience to AI products for real business workflows.": {
+      "zh": "我负责过全景应用、协同办公和物业运维产品的需求规划、版本交付与持续迭代。现在，我把这些经验用于企业 AI 产品，从业务场景验证到实际交付。",
+      "en": "I’ve planned and delivered products for panorama viewing, enterprise collaboration, and property operations. I now apply that experience to AI products for real business workflows."
     },
     "NovaWorks Agency": {
       "zh": "博锐尚格科技股份有限公司",
@@ -414,9 +410,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "2022.11—至今",
       "en": "Nov 2022–Present"
     },
-    "Senior UI/UX Designer": {
-      "zh": "UX 设计师",
-      "en": "UX / Interaction Designer"
+    "I’m responsible for AI reporting, equipment planning, and risk response. I lead Compose-AI and independently build reusable mobile components and Skills.": {
+      "zh": "负责 AI 报事、设备计划与风险处置 Agent 的产品落地，主导建设 Compose-AI，并独立搭建移动端组件库＋Skill。",
+      "en": "I’m responsible for AI reporting, equipment planning, and risk response. I lead Compose-AI and independently build reusable mobile components and Skills."
     },
     "BrightLabs Digital": {
       "zh": "北京致远互联软件股份有限公司",
@@ -426,9 +422,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "2019.09—2022.10",
       "en": "Sep 2019–Oct 2022"
     },
-    "UI Designer": {
-      "zh": "UX 设计师",
-      "en": "UX / Interaction Designer"
+    "Owned product planning, requirements, and releases for M5 on mobile and desktop. Led the creation of SeeyonDesign Mobile and coordinated delivery across 20+ core modules and 10+ releases.": {
+      "zh": "负责 M5 桌面端与移动端产品规划，主责消息、工作台和应用中心。梳理通知与待办的跳转路径，规划常用应用入口和应用目录。确定需求优先级与验收标准，协调设计、研发和测试推进上线。统筹双端 20+ 个核心模块，交付 10+ 个版本，按期上线率达 95% 以上。",
+      "en": "Owned product planning for M5 on desktop and mobile, with primary responsibility for messaging, the workbench, and the app center. Mapped how users open notifications and to-dos, and planned shortcuts to frequently used apps and the app directory. Set requirements priorities and acceptance criteria, and coordinated design, engineering, and testing. Oversaw 20+ core modules across both platforms and delivered 10+ releases, with at least 95% on time."
     },
     "PixelForge Interactive": {
       "zh": "成都易瞳科技有限公司",
@@ -438,7 +434,11 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "2015.06—2019.07",
       "en": "Jun 2015–Jul 2019"
     },
-    "Graphic Designer": {
+    "Planned the panorama player, iterated Camtells features, and managed requirements for production tools and the company website. The production tools helped raise factory capacity by over 50%.": {
+      "zh": "负责全景播放器双端规划与 Camtells 平台功能迭代，统筹产线工具和官网需求。产线工具助力工厂产能提升 50% 以上。",
+      "en": "Planned the panorama player, iterated Camtells features, and managed requirements for production tools and the company website. The production tools helped raise factory capacity by over 50%."
+    },
+    "BA · Art & Design": {
       "zh": "艺术设计 · 本科",
       "en": "BA · Art & Design"
     },
@@ -490,7 +490,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "场景与目标",
       "en": "Discovery & Goals"
     },
-    "In this phase, I dive deep into understanding your business, target audience, and project goals. Through research and strategic planning, I create a clear roadmap to guide the entire design process.": {
+    "Map users, tasks, constraints, and recurring problems in property operations and maintenance, then define measurable goals and acceptance criteria.": {
       "zh": "走进商业物业和设备运维现场，识别角色、任务、业务约束与高频问题，将需求转化为可衡量的目标与验收标准。",
       "en": "Map users, tasks, constraints, and recurring problems in property operations and maintenance, then define measurable goals and acceptance criteria."
     },
@@ -498,7 +498,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "任务与工作流",
       "en": "Tasks & Workflows"
     },
-    "Here, I brainstorm and develop creative concepts that align with your vision. Initial sketches and ideas are refined into tangible wireframes, setting the direction for design and functionality.": {
+    "Break work into intent recognition, extraction, clarification, tool execution, and feedback, with explicit points for human confirmation.": {
       "zh": "拆解意图识别、信息提取、补参澄清、工具执行与结果反馈，明确何时由 AI 推进、何时交给人确认。",
       "en": "Break work into intent recognition, extraction, clarification, tool execution, and feedback, with explicit points for human confirmation."
     },
@@ -506,7 +506,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "原型与实现",
       "en": "Prototype & Build"
     },
-    "Collaboration is key. I review the design with you, gather feedback, and refine the work to align with your expectations and goals. This ensures the design reflects your vision.": {
+    "Validate critical paths with prototypes, then use component libraries, Skills, and Codex to implement and integrate the application.": {
       "zh": "以交互原型验证关键路径，结合组件库、Skill 与 Codex 完成应用实现和接口联调，缩短方案到可用产品的距离。",
       "en": "Validate critical paths with prototypes, then use component libraries, Skills, and Codex to implement and integrate the application."
     },
@@ -516,7 +516,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     },
     "I conduct thorough testing to identify and resolve any performance or usability issues. This phase ensures the design works seamlessly across devices and meets user experience standards.": {
       "zh": "用真实业务数据检验多轮对话、批量操作与异常路径，加入规则和一致性校验，通过 Prompt 迭代与体验调整持续收敛问题。",
-      "en": "Test conversations, batch operations, and exceptions with real data. Use rule checks, prompt iteration, and UX refinements to resolve failures."
+      "en": "Test conversations, batch operations, and exceptions with real data. Use rule checks and iterate on prompts and workflows to resolve failures."
     },
     "Launch & Delivery": {
       "zh": "上线与复盘",
@@ -526,25 +526,25 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "完成上线验收，跟踪任务耗时、计划覆盖与规范通过率，并结合现场反馈持续迭代，让产品在真实使用中证明价值。",
       "en": "Launch against agreed criteria, track task time, coverage, and acceptance rates, and iterate from field feedback."
     },
-    "I specialize in UI/UX design, branding, web design, and development. Whether you need a complete website, a visual identity, or design consultation, I’m here to help bring your ideas to life.": {
-      "zh": "我主要面向商业物业、设备运维等企业场景，负责 AI 产品规划、Agent 工作流与端到端交付。重点是把复杂需求转化为可用、可验证的业务能力。",
-      "en": "I focus on enterprise AI products for property operations and equipment maintenance, covering product strategy, Agent workflows, and end-to-end delivery."
+    "I focus on enterprise AI products for property operations and equipment maintenance, covering product strategy, Agent workflows, and end-to-end delivery.": {
+      "zh": "我会先找用户经常卡住、操作代价高、业务价值高的环节或部分，比如反复录入、跨系统查资料和批量配置。判断是否值得用 AI 时，我会看任务频次、结果能否验收，以及出错后的影响。以智能报事为例，模型从日常语言里提炼工单信息，系统再用项目数据核对分类和位置。",
+      "en": "I look for steps where users often get stuck, the work takes significant effort, and improving it would deliver clear business value. Examples include repeated data entry, looking up information across systems, and configuring items in bulk. To decide where AI is worthwhile, I consider how often the task occurs, how we can verify the result, and what happens if it goes wrong. In AI reporting, the model extracts ticket details from plain language, and the system checks the category and location against project data."
     },
     "My process begins with discovery and planning, where I understand your goals and audience. Then, I move on to concept creation, revisions based on your feedback, and finalize with testing and delivery. It’s a collaborative process, and I keep you updated every step of the way.": {
-      "zh": "先梳理角色、任务与业务约束，再定义人机协作流程和验收标准。用原型与 Codex 验证方案，结合真实数据迭代 Prompt、业务规则和交互，完成联调、上线与复盘。",
-      "en": "I start with users, tasks, and constraints, define the workflow and acceptance criteria, validate through prototypes and Codex, then iterate with real data through integration and launch."
+      "zh": "我先和业务方定好验收标准、数据来源和操作权限，再选一条代表性任务做出端到端原型。用真实样本验证常见请求、信息缺失和异常情况，小范围试用后根据失败案例迭代，优化产品流程和体验。在 MEOS.AI 风险处置服务中，我把处置咨询和现场登记分开设计，并在开发环境验证了从现场描述、确认风险和对象到风险登记及后台回查的流程。",
+      "en": "I agree on acceptance criteria, data sources, and permissions with the business team, then prototype one representative task end to end. I test common requests, missing information, and exceptions with real examples, then use failures from a limited rollout to improve the workflow and user experience. In the MEOS.AI Risk Response Service, I designed separate paths for asking for guidance and recording an incident. In the development environment, I verified the flow from describing an incident and confirming the risk and affected asset to filing the record and finding it in the back office."
     },
-    "The timeline depends on the scope of the project. Smaller projects, like logo design, may take 1-2 weeks, while larger projects, such as website design, can take 4-6 weeks. I’ll provide a detailed timeline once we’ve discussed your needs.": {
-      "zh": "我会把目标落到具体指标：报事建单从约 90 秒到 10 秒，典型批次计划配置从 60 分钟到 12 分钟；也关注设备计划覆盖、页面验收通过率和真实商业交付。",
-      "en": "I use concrete measures: reporting time fell from about 90 to 10 seconds, and typical plan configuration from 60 to 12 minutes. Coverage, acceptance rates, and commercial delivery also matter."
+    "I use concrete measures: reporting time fell from about 90 to 10 seconds, and typical plan configuration from 60 to 12 minutes. Coverage, acceptance rates, and commercial delivery also matter.": {
+      "zh": "我通过产品落地数据进行验证，先记录现有流程的耗时和质量基线，再看任务完成率、人工返工和每次成功完成任务的成本。如报事从原表单平均填写约 90 秒缩短到对话建单约 10 秒，计划配置的典型批次从 60 分钟降到 12 分钟。",
+      "en": "I use data from the rollout to validate the product’s impact. I first record how long the existing workflow takes and how well it performs, then track task completion, manual rework, and cost per successful task. For example, the old reporting form took about 90 seconds to fill out on average, while creating a ticket through chat took about 10 seconds. A typical plan configuration batch went from 60 minutes to 12."
     },
-    "Typically, I’ll need information about your business, your goals, and any branding assets you already have, like a logo or color palette. For web projects, content like text and images will also be required. Don’t worry—I’ll guide you through this step.": {
-      "zh": "通过多轮补参、上下文复用和结构化信息提取减少歧义；结合策略版本、设备范围与频次一致性校验，并在关键操作前提供人工确认。",
-      "en": "I reduce ambiguity through clarification, context reuse, and structured extraction, then validate strategy versions, device scope, and frequency consistency before critical human-confirmed actions."
+    "I reduce ambiguity through clarification, context reuse, and structured extraction, then validate strategy versions, device scope, and frequency consistency before critical human-confirmed actions.": {
+      "zh": "我会根据操作的影响，明确哪些步骤由大模型自行处理，哪些需要人工复核。Agent 可以在授权范围内查询信息、拟定方案。涉及写入系统或批量变更时，先按业务规则校验，再请用户核对变更内容和影响范围，确认后才执行。信息不足时追问，校验失败就停下来说明原因。在设备计划项目里，批量变更前会核对策略版本、设备范围和执行频次，再交给管理员确认。",
+      "en": "I use the impact of each action to decide what the model can handle on its own and what needs human review. Within its permissions, the agent can look up information and draft a proposal. Before writing to a system or making bulk changes, it checks business rules, shows the user what will change and what will be affected, and proceeds only after confirmation. It asks for missing details and explains any failed checks before stopping. In the equipment planning project, administrators confirm batch changes after the strategy version, equipment scope, and frequency are checked."
     },
-    "Yes, revisions are part of my process to ensure the final design meets your expectations. I usually include 2-3 rounds of revisions depending on the project. Additional revisions can be arranged if needed.": {
-      "zh": "8 年以上产品设计经验让我更重视用户目标、复杂流程和结果反馈，也能兼顾多角色、多终端、弱网与离线场景。AI 能力最终要进入清晰、可靠、易理解的产品体验。",
-      "en": "Over 8 years in product design help me connect user goals, complex workflows, and feedback across roles, devices, weak networks, and offline use. AI still needs a clear, dependable experience."
+    "Working on collaboration and property operations products taught me to define user tasks, permissions, and exceptions before planning delivery. I use the same approach to decide where an agent can act, where a person needs to confirm, and how to verify the outcome.": {
+      "zh": "协同办公和物业运维的产品经历，让我习惯先厘清用户任务、角色权限和异常场景，再把需求拆成可交付、可验证的流程。做 Agent 时，我也用这套方法确定自动化范围、人工确认和结果回查。",
+      "en": "Working on collaboration and property operations products taught me to define user tasks, permissions, and exceptions before planning delivery. I use the same approach to decide where an agent can act, where a person needs to confirm, and how to verify the outcome."
     },
     "Simply reach out through my contact page or email me directly. We’ll schedule a consultation to discuss your project, goals, and timeline. From there, I’ll provide a proposal to get things moving.": {
       "zh": "可以通过邮箱 1291362786@qq.com 或微信 UXMinze 联系我，交流企业级 AI 产品、Agent 工作流或产品交付实践。",
@@ -584,7 +584,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Open Compose-AI"
     },
     "Try the product via the project link. Enter an email address that can receive the activation link, then use any one of these activation codes to complete registration: MEOS-AFD11649-5E0CB70F, MEOS-EB6390D3-593A9C31, or MEOS-84F89A5B-2569F039.": {
-      "zh": "可通过项目链接体验产品，填入可接受激活链接的邮箱，任选一个激活码：MEOS-AFD11649-5E0CB70F、MEOS-EB6390D3-593A9C31、MEOS-84F89A5B-2569F039，即可完成注册～",
+      "zh": "可通过项目链接体验产品，填入可接收激活链接的邮箱，任选一个激活码：MEOS-AFD11649-5E0CB70F、MEOS-EB6390D3-593A9C31、MEOS-84F89A5B-2569F039，即可完成注册～",
       "en": "Try the product via the project link. Enter an email address that can receive the activation link, then use any one of these activation codes to complete registration: MEOS-AFD11649-5E0CB70F, MEOS-EB6390D3-593A9C31, or MEOS-84F89A5B-2569F039."
     },
     "Promoting summer festivals in a saturated market is a significant challenge, as audiences are constantly bombarded with event advertisements across multiple channels. Many festival campaigns struggle to capture attention or convey a unique, memorable atmosphere, resulting in low engagement and ticket sales.": {
@@ -624,9 +624,13 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Multi-Channel AI Reporting",
       "headingZh": "多渠道 AI\n智能报事"
     },
-    "Open the link below to try the product. Tell the bot about a problem you encountered at the mall, such as “The toilet in the men’s restroom on the fifth floor is clogged.”": {
-      "zh": "可通过下方链接体验产品，告诉机器人你在商场遇到的问题，如“5 楼男卫生间马桶堵塞了”",
-      "en": "Open the link below to try the product. Tell the bot about a problem you encountered at the mall, such as “The toilet in the men’s restroom on the fifth floor is clogged.”"
+    "AI Service Reporting Agent": {
+      "zh": "AI 用户报事 Agent",
+      "en": "AI Service Reporting Agent"
+    },
+    "Cleaning, security, shop, and reception staff can report issues from the WeChat Mini Program, Feishu, or DingTalk, then confirm and submit them to the same property work-order system.": {
+      "zh": "保洁、安保、商铺店员和总台客服可从微信小程序、飞书或钉钉发起报事，确认后提交到同一物业工单系统。",
+      "en": "Cleaning, security, shop, and reception staff can report issues from the WeChat Mini Program, Feishu, or DingTalk, then confirm and submit them to the same property work-order system."
     },
     "Try AI Reporting": {
       "zh": "体验智能报事",
@@ -744,16 +748,16 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "headingZh": "MEOS\n工程事务平台"
     },
     "A collection of sharp, angular black prisms floating against a gradient dark background, showcasing a modern and sophisticated approach to digital 3D geometric composition.": {
-      "zh": "围绕巡检、工单流转与设备运维，优化多角色、多终端及弱网场景中的企业产品体验。",
-      "en": "Product design for inspections, work orders, and maintenance across roles, devices, and weak-network conditions."
+      "zh": "负责工程事务平台的双端产品规划与交付，覆盖巡检、工单流转、设备运维和数据跟踪。",
+      "en": "Product planning and delivery for MEOS inspections, work orders, maintenance, and data tracking across mobile and PC."
     },
     "In the realm of digital 3D art, it is often challenging to create compositions that convey both modern sophistication and visual intrigue without overwhelming the viewer. Many geometric designs either lack depth and subtlety or become too visually complex, losing their elegance.": {
       "zh": "一线巡检与工单流程复杂，角色权限、工业终端和网络条件又各不相同，操作效率与现场可靠性需要同时保障。",
       "en": "Field inspection and work-order flows were complex, with differing permissions, devices, and network conditions."
     },
     "This project proposes a collection of sharp, angular black prisms, artfully arranged to float against a gradient dark background. By leveraging the interplay of light, shadow, and reflective surfaces, the composition achieves a sense of depth and refinement.": {
-      "zh": "主导移动端与 PC 端全链路产品设计，梳理巡检、工单、设备运维和数据跟踪的任务路径。",
-      "en": "I led product design across mobile and desktop, mapping inspections, work orders, maintenance, and data tracking."
+      "zh": "负责移动端和 PC 端的需求调研与产品规划，推进巡检、工单、设备运维和数据跟踪模块的方案评审、开发和验收。",
+      "en": "I owned discovery and planning for the mobile and PC products and coordinated requirements review, development, and acceptance for the core operations modules."
     },
     "The use of monochromatic black tones ensures a minimalist yet powerful aesthetic, while the geometric forms provide structure and visual interest. This approach allows for versatility, making the visuals suitable for a wide range of modern digital applications.": {
       "zh": "围绕现场痛点优化流程闭环，同时兼顾多角色权限、工业多尺寸屏及弱网和离线作业。",
@@ -768,7 +772,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "More than 12 core workflows were improved, reducing field inspection and work-order handling time by 45%."
     },
     "By focusing on clean geometric forms and nuanced lighting, the project delivers a modern visual language that is both elegant and versatile.": {
-      "zh": "参与设计的平台获 2024 德国红点设计奖与 2026 德国 iF 设计奖。",
+      "zh": "MEOS 工程事务管理平台获得 2024 年德国红点设计奖与 2026 年德国 iF 设计奖。",
       "en": "The platform I contributed to received a 2024 Red Dot Design Award and a 2026 iF Design Award."
     },
     "Pantone Very Peri Poster Design": {
@@ -825,27 +829,27 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "headingZh": "M5\n协同办公产品"
     },
     "VistaHaven is a sleek and modern real estate template designed to showcase luxury properties with elegance and sophistication.": {
-      "zh": "负责 M5 移动端与桌面端交互体验，将协同办公场景、设计系统与产品交付衔接起来。",
-      "en": "Interaction design across M5 mobile and desktop collaboration software, supported by a shared design system."
+      "zh": "负责 M5 协同办公移动端与桌面端的产品规划、需求管理和版本交付。",
+      "en": "Product planning, requirements management, and release delivery for M5 collaboration on mobile and desktop."
     },
     "Luxury real estate agencies often struggle to find digital templates that truly reflect the elegance and exclusivity of their properties. Many existing templates are either too generic, cluttered, or lack the visual sophistication needed to appeal to high-end clientele. This results in missed opportunities to impress potential buyers and differentiate premium listings in a competitive market.": {
       "zh": "协同办公需要在移动端与桌面端保持清晰的任务路径，同时满足企业场景中的流程与协作需求。",
       "en": "Collaboration software needs clear task paths across mobile and desktop while supporting enterprise workflows."
     },
     "VistaHaven was designed as a sleek and modern real estate template, purpose-built to elevate the presentation of luxury properties. The template features a clean layout, large high-resolution image galleries, and refined typography to create an immediate sense of sophistication.": {
-      "zh": "负责 M5 产品全流程交互体验设计，结合设计系统和动效规范提升体验一致性。",
-      "en": "I owned end-to-end interaction design for M5, using design-system and motion standards to improve consistency."
+      "zh": "负责 M5 双端产品规划与需求管理，主导搭建 SeeyonDesign Mobile 组件体系，统一多端标准。",
+      "en": "I owned M5 product planning and requirements across both platforms and led the SeeyonDesign Mobile component system to align cross-platform standards."
     },
     "Interactive elements, such as virtual tours and property comparison tools, are seamlessly integrated to enhance user engagement. The color palette and design accents are carefully chosen to evoke a feeling of exclusivity and trust, ensuring that every property is showcased at its absolute best.": {
-      "zh": "跟进开发落地，完成设计走查、问题提报及迭代跟进，将体验方案推进到可用产品。",
-      "en": "I followed implementation through design reviews, issue reporting, and iteration to bring the intended experience into use."
+      "zh": "协调设计、研发和测试推进实现，跟进版本验收、问题修复与上线后的迭代。",
+      "en": "I coordinated design, engineering, and QA through implementation, release acceptance, issue resolution, and post-release iteration."
     },
     "The main challenge was to balance visual richness with usability. It was essential to create a template that looked luxurious without sacrificing loading speed or ease of navigation.": {
       "zh": "在复杂办公流程中平衡任务效率、界面清晰度与跨端体验，减少用户理解和操作成本。",
       "en": "The challenge was to balance task efficiency, clarity, and cross-device experience in complex office workflows."
     },
     "Ensuring that the design remained responsive and visually compelling across all devices required meticulous attention to detail. Additionally, integrating advanced features like virtual tours and interactive maps while maintaining a minimalist aesthetic posed both design and technical hurdles.": {
-      "zh": "以标准化交互与动效支持核心路径，让不同终端的使用体验保持连贯。",
+      "zh": "明确双端核心任务的操作规则和验收要求，让用户切换终端后能继续处理任务。",
       "en": "Standardized interaction and motion supported core tasks and continuity across devices."
     },
     "VistaHaven stands out as a stunning real estate template that perfectly blends elegance with modern functionality. By focusing on high-impact visuals, intuitive navigation, and premium interactive features, the template empowers real estate professionals to present luxury properties with the sophistication they deserve. This project demonstrates how thoughtful design can transform the digital real estate experience, making a lasting impression on discerning buyers.": {
@@ -858,8 +862,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "headingZh": "易瞳全景与\nCamtells 平台"
     },
     "Developed a brand identity for \"InnovateTech,\" including logo design, color palette, and visual style guide. Focused on conveying innovation and reliability across all branding elements.": {
-      "zh": "围绕全景应用、开放平台与产线工具，完成移动端、PC 端产品交互设计及持续迭代。",
-      "en": "Interaction design across panorama applications, the Camtells developer platform, and production-line tools."
+      "zh": "负责易瞳全景播放器的产品规划与 Camtells 平台迭代，统筹产线工具和官网的需求与交付。",
+      "en": "Product planning for the Eapil panorama player, feature releases for Camtells, and requirements and delivery for production tools and the company website."
     },
     "InnovateTech, as a forward-thinking technology company, faced the challenge of establishing a cohesive and memorable brand identity that would set it apart in a highly competitive industry.": {
       "zh": "面向普通用户、开发者和产线人员的产品有不同任务目标，需要将技术能力转化为清晰可用的操作体验。",
@@ -870,15 +874,15 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Panorama apps, developer platforms, and production tools needed usable paths shaped around their distinct tasks and environments."
     },
     "The project centered on developing a comprehensive brand identity system for InnovateTech. This included designing a modern, versatile logo that visually represents both technological advancement and stability. A distinctive color palette was crafted to evoke a sense of innovation while maintaining a professional tone.": {
-      "zh": "负责易瞳全景播放器、Camtells 开放平台及产线工具的交互设计，覆盖移动端与 PC 端。",
-      "en": "I designed interactions for the panorama player, Camtells platform, and production tools across mobile and desktop."
+      "zh": "负责全景播放器双端规划、Camtells 核心功能迭代，以及产线工具的需求管理。",
+      "en": "I planned the panorama player for mobile and PC, iterated core Camtells features, and managed requirements for production tools."
     },
     "The visual style guide detailed the use of typography, iconography, imagery, and layout principles to ensure brand consistency across all touchpoints. Each element was carefully chosen to reinforce the brand’s positioning as both cutting-edge and dependable.": {
-      "zh": "跟进产品全周期迭代与开发落地，同时完成官网设计及日常维护。",
-      "en": "I followed products through iteration and implementation, alongside website design and maintenance."
+      "zh": "协调研发排期、版本验收与上线，统筹公司官网和配套项目的持续维护。",
+      "en": "I coordinated engineering schedules, release acceptance, and launches, and managed ongoing maintenance for the company website and related projects."
     },
     "One of the main challenges was striking the right balance between a futuristic look and a trustworthy, approachable feel. The identity needed to appeal to both innovative startups and established enterprise clients. Ensuring that the visual elements worked harmoniously across a wide range of applications—from digital interfaces to printed collateral—required extensive testing and refinement.": {
-      "zh": "结合不同用户的专业程度与使用环境，梳理操作路径，降低技术工具的理解和使用门槛。把面向用户的体验设计与产线效率、开发者使用效率联系起来，让改进有明确的业务目标。",
+      "zh": "按消费者、开发者和产线人员的任务拆解需求，用浏览便利性、API 调用效率和产线指标衡量改进。",
       "en": "Workflows were adapted to users’ expertise and environments to make technical tools easier to understand and use. Experience improvements were tied to user needs, production efficiency, and developer effectiveness."
     },
     "The \"InnovateTech Identity Rollout\" successfully established a bold and cohesive brand presence that communicates both innovation and reliability. Through a modern logo, a carefully curated color palette, and a detailed visual style guide, the new identity empowers InnovateTech to stand out in the technology sector.": {
@@ -1000,8 +1004,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "4. Enable Self-Service Refinement"
     },
     "Explain how defining roles and responsibilities prevents bottlenecks and ensures accountability.": {
-      "zh": "页面细节应尽可能由产品经理自主完成，而不是持续依赖设计师逐项审核。",
-      "en": "Product managers should be able to refine page details themselves rather than depend on repeated item-by-item review."
+      "zh": "产品经理可以自行调整常见页面细节，再按组件规范与验收要求确认交付结果。",
+      "en": "Product managers can make common page edits directly and verify the result against component standards and acceptance criteria."
     },
     "Suggest using project management tools to track assignments and deadlines.": {
       "zh": "实践中，自助校准率达到 80%，个人页面审核与微调投入减少约 60%。",
@@ -1125,14 +1129,14 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "效率与可控性需要共同设计。典型批次从 60 分钟到 12 分钟的改进，建立在自动补参、批量编排与人工确认的协同之上。",
       "en": "Efficiency and control belong in the same design. Reducing typical batch setup from 60 to 12 minutes depended on parameter completion, orchestration, and human confirmation together."
     },
-    "Mastering UI/UX Design: Key Principles for Success": {
-      "zh": "面向一线人员的产品体验",
-      "en": "Product UX for Frontline Teams",
-      "headingZh": "面向一线人员\n产品体验"
+    "Building Products for Field Operations": {
+      "zh": "如何规划一线运维产品",
+      "en": "Building Products for Field Operations",
+      "headingZh": "如何规划\n一线运维产品"
     },
     "Explore the foundational principles of UI/UX design that create seamless and enjoyable experiences for users.": {
-      "zh": "来自 MEOS 平台的实践：围绕现场任务、角色权限、终端与网络条件设计体验。",
-      "en": "Lessons from MEOS on designing around field tasks, permissions, devices, and network conditions."
+      "zh": "从 MEOS 平台实践出发，讨论如何把现场任务、角色权限、终端与网络条件转成产品需求。",
+      "en": "Lessons from MEOS on turning field tasks, permissions, devices, and network conditions into product requirements."
     },
     "Mar 30, 2025": {
       "zh": "实践笔记",
@@ -1143,8 +1147,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Understand Field Tasks and Roles"
     },
     "At the heart of successful UI/UX design is a deep understanding of the user. User-centricity means placing the needs, preferences, and behaviors of actual users at the center of every design decision.": {
-      "zh": "一线人员关心的是能否顺利完成巡检、处理工单和维护设备。体验设计应从实际任务出发，理解不同角色的目标与约束。",
-      "en": "Field staff need to inspect, handle work orders, and maintain equipment. Design starts with those tasks and the goals and constraints of each role."
+      "zh": "先梳理一线人员怎样巡检、处理工单和维护设备，再明确各角色的操作权限、交接方式和验收要求。",
+      "en": "Start by mapping inspections, work orders, and maintenance, then define permissions, handoffs, and acceptance criteria for each role."
     },
     "This approach begins with thorough research to uncover user pain points and motivations, followed by continuous testing and iteration to refine solutions. By focusing on the user’s journey and expectations, designers create experiences that feel relevant, personal, and satisfying.": {
       "zh": "将用户路径与业务流程一起梳理，才能看清重复操作、等待和信息缺口。",
@@ -1171,8 +1175,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Industrial settings involve varied screen sizes, weak networks, and offline work. Usability, adaptation, and continuity must be considered together."
     },
     "Clarity ensures that every interface component communicates its purpose effectively, minimizing ambiguity and helping users make decisions confidently. This combination of hierarchy and clarity leads to interfaces that are both attractive and functional.": {
-      "zh": "把网络、终端和权限作为设计输入，而不是到交付末期再补充的兼容问题。",
-      "en": "Treat networks, devices, and permissions as design inputs rather than late delivery fixes."
+      "zh": "规划时就明确网络、终端和权限要求，并把相应场景纳入版本验收。",
+      "en": "Define network, device, and permission requirements during planning and verify them at release acceptance."
     },
     "Embracing Innovation and Micro-Interactions": {
       "zh": "用流程效率检验体验",
@@ -1183,7 +1187,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "MEOS improved more than 12 core workflows and reduced field inspection and work-order handling time by 45%."
     },
     "Micro-interactions—those subtle animations and feedback cues—add delight and clarity, making interfaces feel more dynamic and engaging. Staying current with these innovations allows designers to craft experiences that feel both modern and meaningful.": {
-      "zh": "参与设计的平台获得 2024 红点设计奖与 2026 iF 设计奖；对我而言，真实使用中的效率改善同样重要。",
+      "zh": "MEOS 平台获得 2024 红点设计奖与 2026 iF 设计奖。现场巡检与工单办理时长是衡量产品改进的业务指标。",
       "en": "The platform received a 2024 Red Dot Design Award and a 2026 iF Design Award. Improvements in everyday work remain an equally important measure."
     },
     "Balancing Creativity and Functionality in Design": {
@@ -1208,8 +1212,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "A design system turns components, interactions, and implementation patterns into shared agreements. AI-assisted development needs those explicit constraints too."
     },
     "Creative elements—such as bold color choices, innovative layouts, or unexpected interactions—can make a design stand out in a crowded marketplace and foster a strong emotional connection with users.": {
-      "zh": "在 SeeyonDesign Mobile 的实践中，我参与从 0 到 1 建设设计系统和动效规范，提升设计与开发的一致性。",
-      "en": "At Seeyon, I led the design system and motion standards from zero to one to improve consistency between design and development."
+      "zh": "负责 M5 产品期间，我主导从零搭建 SeeyonDesign Mobile 组件体系，将共用标准纳入双端版本交付。",
+      "en": "While managing M5, I led the creation of SeeyonDesign Mobile and introduced shared component standards into releases across both platforms."
     },
     "However, when creativity is pursued without regard for usability, it can lead to overcomplicated interfaces or confusing experiences that alienate rather than engage.": {
       "zh": "当 AI 参与实现时，需要进一步把这些约定转化为可使用的组件和工作指引。",
@@ -1252,8 +1256,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "The goal of tooling is less repetitive work and more attention for business decisions and product quality."
     },
     "Portavia is a clean Framer template for showcasing creative work. Perfect for designers and creatives.": {
-      "zh": "孙铭泽，企业级 AI 产品经理。专注 Agent 工作流、企业产品体验与端到端交付，记录真实项目与产品实践。",
-      "en": "Sun Mingze, an enterprise AI product manager focused on Agent workflows, enterprise UX, and end-to-end delivery. Selected projects and practical notes."
+      "zh": "孙铭泽，企业级 AI 产品经理。专注企业产品规划、Agent 工作流和端到端交付，分享项目案例与实践笔记。",
+      "en": "Sun Mingze, an enterprise AI product manager. Projects and notes on product planning, agent workflows, and end-to-end delivery."
     },
     "Reviewer Avatar": {
       "zh": "项目实践配图",
@@ -1262,11 +1266,25 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
   },
   "scopes": [
     {
+      "selector": "[data-career-entry]",
+      "entries": {
+        "AI Product Manager": {
+          "zh": "AI 产品经理",
+          "en": "AI Product Manager"
+        },
+        "Product Manager": {
+          "zh": "产品经理",
+          "en": "Product Manager"
+        }
+      },
+      "route": "/about"
+    },
+    {
       "selector": "[data-framer-name=\"Project Meta Grid\"]",
       "entries": {
-        "Nov 2026–Dec 2026": {
-          "zh": "2026.11—2026.12",
-          "en": "Nov 2026–Dec 2026"
+        "Oct 2026–Present": {
+          "zh": "2026.10—至今",
+          "en": "Oct 2026–Present"
         },
         "Facilities Risk Response": {
           "zh": "设施运维与风险处置",
@@ -1411,9 +1429,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Year\"]",
       "entries": {
-        "2025": {
-          "zh": "2025.10—2026.02",
-          "en": "Oct 2025–Feb 2026"
+        "Oct 2025–Apr 2026": {
+          "zh": "2025.10—至今",
+          "en": "Oct 2025–Present"
         }
       },
       "route": "/projects/shopease-redesign-sprint"
@@ -1491,9 +1509,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Project Duration\"]",
       "entries": {
-        "4 weeks": {
-          "zh": "产品经理 / UX",
-          "en": "Product Manager / UX"
+        "Product Manager": {
+          "zh": "产品经理",
+          "en": "Product Manager"
         }
       },
       "route": "/projects/black-geometric-prisms"
@@ -1571,9 +1589,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Project Duration\"]",
       "entries": {
-        "2 weeks": {
-          "zh": "UX / 交互设计师",
-          "en": "UX / Interaction Designer"
+        "Product Manager": {
+          "zh": "产品经理",
+          "en": "Product Manager"
         }
       },
       "route": "/projects/vistahaven-stunning-real-estate-template"
@@ -1611,9 +1629,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Project Duration\"]",
       "entries": {
-        "5 weeks": {
-          "zh": "UX / 交互设计师",
-          "en": "UX / Interaction Designer"
+        "Product Manager": {
+          "zh": "产品经理",
+          "en": "Product Manager"
         }
       },
       "route": "/projects/innovatetech-identity-rollout"

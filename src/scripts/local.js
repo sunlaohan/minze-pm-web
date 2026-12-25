@@ -9,6 +9,9 @@
   const html = document.documentElement;
   const profile = window.PORTAVIA_PROFILE_COPY || { entries: {}, scopes: [], contact: {}, projects: {} };
   const profileEntries = new Map(Object.entries(profile.entries).map(([key, value]) => [normalize(key), value]));
+  // Page metadata carries publishable copy in the HTML for link previews.
+  const metadataEntries = new Map([...Object.values(profile.entries), ...Object.values(profile.projects)]
+    .flatMap(entry => [[normalize(entry.zh), entry], [normalize(entry.en), entry]]));
   const profileScopes = profile.scopes.map(scope => ({ ...scope, entries: new Map(Object.entries(scope.entries).map(([key, value]) => [normalize(key), value])) }));
   const dictionary = new Map(Object.entries(window.PORTAVIA_TRANSLATIONS || {}).map(([key, value]) => [normalize(key), value]));
   const phrases = [...dictionary].filter(([key]) => key.length > 35).sort((a, b) => b[0].length - a[0].length);
@@ -19,7 +22,6 @@
     ['how to streamline your design workflow', '如何优化你的\n设计工作流'],
     ['the power of typography in web design', '字体排版如何塑造\n网页设计'],
     ['the role of color psychology in branding', '色彩心理学\n在品牌中的作用'],
-    ['mastering ui/ux design: key principles for success', '掌握 UI/UX：\n优秀设计的关键原则'],
     ['balancing creativity and functionality in design', '在设计中平衡\n创意与功能'],
     ['innovatetech identity rollout', 'InnovateTech\n品牌形象焕新'],
   ]);
@@ -53,7 +55,7 @@
         if ((!scope.route || scope.route === location.pathname) && scope.entries.has(key) && element.closest(scope.selector)) return scope.entries.get(key);
       }
     }
-    return profileEntries.get(key);
+    return profileEntries.get(key) || (element?.closest('head') ? metadataEntries.get(key) : undefined);
   }
   function withSpacing(source, value) {
     return (source.match(/^\s*/)?.[0] || '') + value + (source.match(/\s*$/)?.[0] || '');
@@ -61,9 +63,9 @@
   function translate(value, element) {
     const personal = profileEntry(value, element);
     if (personal) return withSpacing(value, personal[locale]);
-    const title = value.match(/^(.*?)\s+-\s+DigiPorto$/i);
+    const title = value.match(/^(.*?)\s+(?:-\s+DigiPorto|\|\s+Sun Mingze|·\s+孙铭泽)$/i);
     if (title) {
-      const page = profileEntry(title[1]);
+      const page = profileEntry(title[1], element);
       if (page) return `${page[locale]}${locale === 'zh' ? ' · 孙铭泽' : ' | Sun Mingze'}`;
     }
     if (locale === 'en') return englishCorrection.get(value) || value;

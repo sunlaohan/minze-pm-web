@@ -3959,6 +3959,87 @@
         }
       ]
     },
+    "assets-source/projects/compose-mobile-dispatch.png": {
+      "source": "assets-source/projects/compose-mobile-dispatch.png",
+      "originalBytes": 56962,
+      "width": 417,
+      "height": 813,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-mobile-dispatch.bb25d39711-96.webp",
+          "width": 96,
+          "height": 187,
+          "bytes": 1016
+        },
+        {
+          "src": "/assets/images/compose-mobile-dispatch.bb25d39711-320.webp",
+          "width": 320,
+          "height": 624,
+          "bytes": 6756
+        },
+        {
+          "src": "/assets/images/compose-mobile-dispatch.bb25d39711-417.webp",
+          "width": 417,
+          "height": 813,
+          "bytes": 10114
+        }
+      ]
+    },
+    "assets-source/projects/compose-mobile-quality-inspection.png": {
+      "source": "assets-source/projects/compose-mobile-quality-inspection.png",
+      "originalBytes": 102747,
+      "width": 392,
+      "height": 819,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-mobile-quality-inspection.b110c1a583-96.webp",
+          "width": 96,
+          "height": 201,
+          "bytes": 2008
+        },
+        {
+          "src": "/assets/images/compose-mobile-quality-inspection.b110c1a583-320.webp",
+          "width": 320,
+          "height": 669,
+          "bytes": 11970
+        },
+        {
+          "src": "/assets/images/compose-mobile-quality-inspection.b110c1a583-392.webp",
+          "width": 392,
+          "height": 819,
+          "bytes": 16084
+        }
+      ]
+    },
+    "assets-source/projects/compose-mobile-repair-orders.png": {
+      "source": "assets-source/projects/compose-mobile-repair-orders.png",
+      "originalBytes": 100842,
+      "width": 420,
+      "height": 815,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-mobile-repair-orders.8297b5b22a-96.webp",
+          "width": 96,
+          "height": 186,
+          "bytes": 1514
+        },
+        {
+          "src": "/assets/images/compose-mobile-repair-orders.8297b5b22a-320.webp",
+          "width": 320,
+          "height": 621,
+          "bytes": 10742
+        },
+        {
+          "src": "/assets/images/compose-mobile-repair-orders.8297b5b22a-420.webp",
+          "width": 420,
+          "height": 815,
+          "bytes": 15580
+        }
+      ]
+    },
     "assets-source/projects/housely-editor.png": {
       "source": "assets-source/projects/housely-editor.png",
       "originalBytes": 54229,
@@ -4214,6 +4295,99 @@
         }
       ]
     },
+    "assets-source/projects/report-channel-attachments.png": {
+      "source": "assets-source/projects/report-channel-attachments.png",
+      "originalBytes": 201092,
+      "width": 906,
+      "height": 1061,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-channel-attachments.f85fa3fe41-96.webp",
+          "width": 96,
+          "height": 112,
+          "bytes": 1154
+        },
+        {
+          "src": "/assets/images/report-channel-attachments.f85fa3fe41-320.webp",
+          "width": 320,
+          "height": 375,
+          "bytes": 7432
+        },
+        {
+          "src": "/assets/images/report-channel-attachments.f85fa3fe41-640.webp",
+          "width": 640,
+          "height": 749,
+          "bytes": 23674
+        },
+        {
+          "src": "/assets/images/report-channel-attachments.f85fa3fe41-906.webp",
+          "width": 906,
+          "height": 1061,
+          "bytes": 41282
+        }
+      ]
+    },
+    "assets-source/projects/report-channel-miniprogram.png": {
+      "source": "assets-source/projects/report-channel-miniprogram.png",
+      "originalBytes": 158872,
+      "width": 549,
+      "height": 1209,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-channel-miniprogram.3abad06ce2-96.webp",
+          "width": 96,
+          "height": 211,
+          "bytes": 2504
+        },
+        {
+          "src": "/assets/images/report-channel-miniprogram.3abad06ce2-320.webp",
+          "width": 320,
+          "height": 705,
+          "bytes": 14086
+        },
+        {
+          "src": "/assets/images/report-channel-miniprogram.3abad06ce2-549.webp",
+          "width": 549,
+          "height": 1209,
+          "bytes": 28332
+        }
+      ]
+    },
+    "assets-source/projects/report-channel-ticket-created.png": {
+      "source": "assets-source/projects/report-channel-ticket-created.png",
+      "originalBytes": 123522,
+      "width": 645,
+      "height": 907,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-channel-ticket-created.f833ede7fa-96.webp",
+          "width": 96,
+          "height": 135,
+          "bytes": 1434
+        },
+        {
+          "src": "/assets/images/report-channel-ticket-created.f833ede7fa-320.webp",
+          "width": 320,
+          "height": 450,
+          "bytes": 9450
+        },
+        {
+          "src": "/assets/images/report-channel-ticket-created.f833ede7fa-640.webp",
+          "width": 640,
+          "height": 900,
+          "bytes": 28244
+        },
+        {
+          "src": "/assets/images/report-channel-ticket-created.f833ede7fa-645.webp",
+          "width": 645,
+          "height": 907,
+          "bytes": 29354
+        }
+      ]
+    },
     "assets-source/projects/report-confirm.png": {
       "source": "assets-source/projects/report-confirm.png",
       "originalBytes": 134639,
@@ -4244,6 +4418,537 @@
           "width": 890,
           "height": 1926,
           "bytes": 42230
+        }
+      ]
+    },
+    "assets-source/projects/report-feedback-form.jpg": {
+      "source": "assets-source/projects/report-feedback-form.jpg",
+      "originalBytes": 137822,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-feedback-form.d77b83e2b6-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 1622
+        },
+        {
+          "src": "/assets/images/report-feedback-form.d77b83e2b6-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 9050
+        },
+        {
+          "src": "/assets/images/report-feedback-form.d77b83e2b6-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 23766
+        },
+        {
+          "src": "/assets/images/report-feedback-form.d77b83e2b6-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 38276
+        },
+        {
+          "src": "/assets/images/report-feedback-form.d77b83e2b6-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 45988
+        }
+      ]
+    },
+    "assets-source/projects/report-feedback-notification.jpg": {
+      "source": "assets-source/projects/report-feedback-notification.jpg",
+      "originalBytes": 117839,
+      "width": 1206,
+      "height": 1964,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-feedback-notification.924c66e7be-96.webp",
+          "width": 96,
+          "height": 156,
+          "bytes": 1434
+        },
+        {
+          "src": "/assets/images/report-feedback-notification.924c66e7be-320.webp",
+          "width": 320,
+          "height": 521,
+          "bytes": 8960
+        },
+        {
+          "src": "/assets/images/report-feedback-notification.924c66e7be-640.webp",
+          "width": 640,
+          "height": 1042,
+          "bytes": 22376
+        },
+        {
+          "src": "/assets/images/report-feedback-notification.924c66e7be-960.webp",
+          "width": 960,
+          "height": 1563,
+          "bytes": 34536
+        },
+        {
+          "src": "/assets/images/report-feedback-notification.924c66e7be-1206.webp",
+          "width": 1206,
+          "height": 1964,
+          "bytes": 45408
+        }
+      ]
+    },
+    "assets-source/projects/report-feedback-record.jpg": {
+      "source": "assets-source/projects/report-feedback-record.jpg",
+      "originalBytes": 164087,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-feedback-record.fab93bd783-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 2008
+        },
+        {
+          "src": "/assets/images/report-feedback-record.fab93bd783-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 12298
+        },
+        {
+          "src": "/assets/images/report-feedback-record.fab93bd783-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 31346
+        },
+        {
+          "src": "/assets/images/report-feedback-record.fab93bd783-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 49590
+        },
+        {
+          "src": "/assets/images/report-feedback-record.fab93bd783-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 59760
+        }
+      ]
+    },
+    "assets-source/projects/report-field-form-observation.png": {
+      "source": "assets-source/projects/report-field-form-observation.png",
+      "originalBytes": 990415,
+      "width": 1280,
+      "height": 1061,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-field-form-observation.1c60686f43-96.webp",
+          "width": 96,
+          "height": 80,
+          "bytes": 1784
+        },
+        {
+          "src": "/assets/images/report-field-form-observation.1c60686f43-320.webp",
+          "width": 320,
+          "height": 265,
+          "bytes": 10210
+        },
+        {
+          "src": "/assets/images/report-field-form-observation.1c60686f43-640.webp",
+          "width": 640,
+          "height": 530,
+          "bytes": 24604
+        },
+        {
+          "src": "/assets/images/report-field-form-observation.1c60686f43-960.webp",
+          "width": 960,
+          "height": 796,
+          "bytes": 40270
+        },
+        {
+          "src": "/assets/images/report-field-form-observation.1c60686f43-1280.webp",
+          "width": 1280,
+          "height": 1061,
+          "bytes": 54976
+        }
+      ]
+    },
+    "assets-source/projects/report-field-oa.png": {
+      "source": "assets-source/projects/report-field-oa.png",
+      "originalBytes": 881857,
+      "width": 1280,
+      "height": 814,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-field-oa.3de0512309-96.webp",
+          "width": 96,
+          "height": 61,
+          "bytes": 1790
+        },
+        {
+          "src": "/assets/images/report-field-oa.3de0512309-320.webp",
+          "width": 320,
+          "height": 204,
+          "bytes": 9612
+        },
+        {
+          "src": "/assets/images/report-field-oa.3de0512309-640.webp",
+          "width": 640,
+          "height": 407,
+          "bytes": 21876
+        },
+        {
+          "src": "/assets/images/report-field-oa.3de0512309-960.webp",
+          "width": 960,
+          "height": 610,
+          "bytes": 34268
+        },
+        {
+          "src": "/assets/images/report-field-oa.3de0512309-1280.webp",
+          "width": 1280,
+          "height": 814,
+          "bytes": 48132
+        }
+      ]
+    },
+    "assets-source/projects/report-legacy-categories.png": {
+      "source": "assets-source/projects/report-legacy-categories.png",
+      "originalBytes": 80747,
+      "width": 600,
+      "height": 1234,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-legacy-categories.23b56de736-96.webp",
+          "width": 96,
+          "height": 197,
+          "bytes": 1150
+        },
+        {
+          "src": "/assets/images/report-legacy-categories.23b56de736-320.webp",
+          "width": 320,
+          "height": 658,
+          "bytes": 8306
+        },
+        {
+          "src": "/assets/images/report-legacy-categories.23b56de736-600.webp",
+          "width": 600,
+          "height": 1234,
+          "bytes": 19440
+        }
+      ]
+    },
+    "assets-source/projects/report-legacy-floors.png": {
+      "source": "assets-source/projects/report-legacy-floors.png",
+      "originalBytes": 32832,
+      "width": 626,
+      "height": 790,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-legacy-floors.a8b0a783de-96.webp",
+          "width": 96,
+          "height": 121,
+          "bytes": 668
+        },
+        {
+          "src": "/assets/images/report-legacy-floors.a8b0a783de-320.webp",
+          "width": 320,
+          "height": 404,
+          "bytes": 3410
+        },
+        {
+          "src": "/assets/images/report-legacy-floors.a8b0a783de-626.webp",
+          "width": 626,
+          "height": 790,
+          "bytes": 7970
+        }
+      ]
+    },
+    "assets-source/projects/report-legacy-form.png": {
+      "source": "assets-source/projects/report-legacy-form.png",
+      "originalBytes": 84069,
+      "width": 806,
+      "height": 893,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-legacy-form.f55d523b4b-96.webp",
+          "width": 96,
+          "height": 106,
+          "bytes": 624
+        },
+        {
+          "src": "/assets/images/report-legacy-form.f55d523b4b-320.webp",
+          "width": 320,
+          "height": 355,
+          "bytes": 3982
+        },
+        {
+          "src": "/assets/images/report-legacy-form.f55d523b4b-640.webp",
+          "width": 640,
+          "height": 709,
+          "bytes": 9892
+        },
+        {
+          "src": "/assets/images/report-legacy-form.f55d523b4b-806.webp",
+          "width": 806,
+          "height": 893,
+          "bytes": 12538
+        }
+      ]
+    },
+    "assets-source/projects/report-legacy-spaces.png": {
+      "source": "assets-source/projects/report-legacy-spaces.png",
+      "originalBytes": 94717,
+      "width": 628,
+      "height": 1278,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-legacy-spaces.0f06ee9976-96.webp",
+          "width": 96,
+          "height": 195,
+          "bytes": 1290
+        },
+        {
+          "src": "/assets/images/report-legacy-spaces.0f06ee9976-320.webp",
+          "width": 320,
+          "height": 651,
+          "bytes": 9574
+        },
+        {
+          "src": "/assets/images/report-legacy-spaces.0f06ee9976-628.webp",
+          "width": 628,
+          "height": 1278,
+          "bytes": 23240
+        }
+      ]
+    },
+    "assets-source/projects/report-legacy-statistics.png": {
+      "source": "assets-source/projects/report-legacy-statistics.png",
+      "originalBytes": 314707,
+      "width": 1280,
+      "height": 554,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-legacy-statistics.3a0529d28d-96.webp",
+          "width": 96,
+          "height": 42,
+          "bytes": 760
+        },
+        {
+          "src": "/assets/images/report-legacy-statistics.3a0529d28d-320.webp",
+          "width": 320,
+          "height": 138,
+          "bytes": 5198
+        },
+        {
+          "src": "/assets/images/report-legacy-statistics.3a0529d28d-640.webp",
+          "width": 640,
+          "height": 277,
+          "bytes": 15008
+        },
+        {
+          "src": "/assets/images/report-legacy-statistics.3a0529d28d-960.webp",
+          "width": 960,
+          "height": 416,
+          "bytes": 28776
+        },
+        {
+          "src": "/assets/images/report-legacy-statistics.3a0529d28d-1280.webp",
+          "width": 1280,
+          "height": 554,
+          "bytes": 44616
+        }
+      ]
+    },
+    "assets-source/projects/report-lifecycle-chat-status.png": {
+      "source": "assets-source/projects/report-lifecycle-chat-status.png",
+      "originalBytes": 140626,
+      "width": 902,
+      "height": 1055,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-lifecycle-chat-status.851886dc37-96.webp",
+          "width": 96,
+          "height": 112,
+          "bytes": 990
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-status.851886dc37-320.webp",
+          "width": 320,
+          "height": 374,
+          "bytes": 5566
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-status.851886dc37-640.webp",
+          "width": 640,
+          "height": 749,
+          "bytes": 16808
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-status.851886dc37-902.webp",
+          "width": 902,
+          "height": 1055,
+          "bytes": 28282
+        }
+      ]
+    },
+    "assets-source/projects/report-lifecycle-chat-updates.png": {
+      "source": "assets-source/projects/report-lifecycle-chat-updates.png",
+      "originalBytes": 131707,
+      "width": 652,
+      "height": 914,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-lifecycle-chat-updates.891b8a9a7b-96.webp",
+          "width": 96,
+          "height": 135,
+          "bytes": 1400
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-updates.891b8a9a7b-320.webp",
+          "width": 320,
+          "height": 449,
+          "bytes": 9770
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-updates.891b8a9a7b-640.webp",
+          "width": 640,
+          "height": 897,
+          "bytes": 29708
+        },
+        {
+          "src": "/assets/images/report-lifecycle-chat-updates.891b8a9a7b-652.webp",
+          "width": 652,
+          "height": 914,
+          "bytes": 30904
+        }
+      ]
+    },
+    "assets-source/projects/report-lifecycle-overdue-sms.png": {
+      "source": "assets-source/projects/report-lifecycle-overdue-sms.png",
+      "originalBytes": 387349,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-lifecycle-overdue-sms.16e2f0800e-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 1346
+        },
+        {
+          "src": "/assets/images/report-lifecycle-overdue-sms.16e2f0800e-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 9422
+        },
+        {
+          "src": "/assets/images/report-lifecycle-overdue-sms.16e2f0800e-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 23296
+        },
+        {
+          "src": "/assets/images/report-lifecycle-overdue-sms.16e2f0800e-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 36218
+        },
+        {
+          "src": "/assets/images/report-lifecycle-overdue-sms.16e2f0800e-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 41802
+        }
+      ]
+    },
+    "assets-source/projects/report-lifecycle-query.jpg": {
+      "source": "assets-source/projects/report-lifecycle-query.jpg",
+      "originalBytes": 144427,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-lifecycle-query.22ecd693b3-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 1708
+        },
+        {
+          "src": "/assets/images/report-lifecycle-query.22ecd693b3-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 10558
+        },
+        {
+          "src": "/assets/images/report-lifecycle-query.22ecd693b3-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 26636
+        },
+        {
+          "src": "/assets/images/report-lifecycle-query.22ecd693b3-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 42522
+        },
+        {
+          "src": "/assets/images/report-lifecycle-query.22ecd693b3-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 50788
+        }
+      ]
+    },
+    "assets-source/projects/report-lifecycle-wechat-notices.png": {
+      "source": "assets-source/projects/report-lifecycle-wechat-notices.png",
+      "originalBytes": 259525,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-lifecycle-wechat-notices.8764668864-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 2050
+        },
+        {
+          "src": "/assets/images/report-lifecycle-wechat-notices.8764668864-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 13588
+        },
+        {
+          "src": "/assets/images/report-lifecycle-wechat-notices.8764668864-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 34156
+        },
+        {
+          "src": "/assets/images/report-lifecycle-wechat-notices.8764668864-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 51754
+        },
+        {
+          "src": "/assets/images/report-lifecycle-wechat-notices.8764668864-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 59120
         }
       ]
     },
@@ -4310,6 +5015,27 @@
           "width": 890,
           "height": 1926,
           "bytes": 51816
+        }
+      ]
+    },
+    "assets-source/projects/report-wechat-demo-poster.png": {
+      "source": "assets-source/projects/report-wechat-demo-poster.png",
+      "originalBytes": 106343,
+      "width": 314,
+      "height": 680,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/report-wechat-demo-poster.9d24270cf8-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 1548
+        },
+        {
+          "src": "/assets/images/report-wechat-demo-poster.9d24270cf8-314.webp",
+          "width": 314,
+          "height": 680,
+          "bytes": 7738
         }
       ]
     },
@@ -4834,11 +5560,56 @@
           "bytes": 28262
         }
       ]
+    },
+    "assets-source/social/douyin-qr.jpg": {
+      "source": "assets-source/social/douyin-qr.jpg",
+      "originalBytes": 99572,
+      "width": 826,
+      "height": 812,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/douyin-qr.fc3b3af791-826.webp",
+          "width": 826,
+          "height": 812,
+          "bytes": 115328
+        }
+      ]
+    },
+    "assets-source/social/wechat-qr.jpg": {
+      "source": "assets-source/social/wechat-qr.jpg",
+      "originalBytes": 165353,
+      "width": 694,
+      "height": 701,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/wechat-qr.cf99489edc-694.webp",
+          "width": 694,
+          "height": 701,
+          "bytes": 121562
+        }
+      ]
+    },
+    "assets-source/social/xiaohongshu-qr.jpg": {
+      "source": "assets-source/social/xiaohongshu-qr.jpg",
+      "originalBytes": 130100,
+      "width": 810,
+      "height": 860,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/xiaohongshu-qr.26982d0cdf-810.webp",
+          "width": 810,
+          "height": 860,
+          "bytes": 145726
+        }
+      ]
     }
   },
   "totals": {
-    "originalBytes": 40035233,
-    "optimizedLargestBytes": 8294346,
-    "reduction": 0.7928
+    "originalBytes": 45243364,
+    "optimizedLargestBytes": 9398410,
+    "reduction": 0.7923
   }
 }

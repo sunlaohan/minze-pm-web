@@ -37,7 +37,7 @@ await cp(resolve(root, 'public'), resolve(root, 'dist'), {
 });
 await cp(resolve(root, 'src/styles'), resolve(root, 'dist/styles'), { recursive: true });
 await cp(scripts, resolve(root, 'dist/scripts'), { recursive: true });
-for (const route of manifest.routes) {
+for (const route of [...manifest.routes, ...manifest.redirects]) {
   const directory = resolve(root, 'dist', '.' + route.path);
   await mkdir(directory, { recursive: true });
   await cp(resolve(root, route.source), resolve(directory, 'index.html'));

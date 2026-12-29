@@ -3932,6 +3932,51 @@
         }
       ]
     },
+    "assets-source/projects/compose-adjustment-demo-poster.png": {
+      "source": "assets-source/projects/compose-adjustment-demo-poster.png",
+      "originalBytes": 334396,
+      "width": 1600,
+      "height": 940,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-96.webp",
+          "width": 96,
+          "height": 56,
+          "bytes": 614
+        },
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-320.webp",
+          "width": 320,
+          "height": 188,
+          "bytes": 3614
+        },
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-640.webp",
+          "width": 640,
+          "height": 376,
+          "bytes": 8780
+        },
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-960.webp",
+          "width": 960,
+          "height": 564,
+          "bytes": 16404
+        },
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-1280.webp",
+          "width": 1280,
+          "height": 752,
+          "bytes": 26480
+        },
+        {
+          "src": "/assets/images/compose-adjustment-demo-poster.637f84dbf2-1600.webp",
+          "width": 1600,
+          "height": 940,
+          "bytes": 41566
+        }
+      ]
+    },
     "assets-source/projects/compose-editor.jpg": {
       "source": "assets-source/projects/compose-editor.jpg",
       "originalBytes": 33318,
@@ -3956,6 +4001,96 @@
           "width": 546,
           "height": 398,
           "bytes": 7428
+        }
+      ]
+    },
+    "assets-source/projects/compose-export-demo-poster.png": {
+      "source": "assets-source/projects/compose-export-demo-poster.png",
+      "originalBytes": 271503,
+      "width": 1600,
+      "height": 940,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-96.webp",
+          "width": 96,
+          "height": 56,
+          "bytes": 554
+        },
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-320.webp",
+          "width": 320,
+          "height": 188,
+          "bytes": 3068
+        },
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-640.webp",
+          "width": 640,
+          "height": 376,
+          "bytes": 8040
+        },
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-960.webp",
+          "width": 960,
+          "height": 564,
+          "bytes": 15684
+        },
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-1280.webp",
+          "width": 1280,
+          "height": 752,
+          "bytes": 23880
+        },
+        {
+          "src": "/assets/images/compose-export-demo-poster.cbcb379715-1600.webp",
+          "width": 1600,
+          "height": 940,
+          "bytes": 34482
+        }
+      ]
+    },
+    "assets-source/projects/compose-generation-demo-poster.png": {
+      "source": "assets-source/projects/compose-generation-demo-poster.png",
+      "originalBytes": 350265,
+      "width": 1600,
+      "height": 940,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-96.webp",
+          "width": 96,
+          "height": 56,
+          "bytes": 886
+        },
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-320.webp",
+          "width": 320,
+          "height": 188,
+          "bytes": 4456
+        },
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-640.webp",
+          "width": 640,
+          "height": 376,
+          "bytes": 10410
+        },
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-960.webp",
+          "width": 960,
+          "height": 564,
+          "bytes": 19400
+        },
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-1280.webp",
+          "width": 1280,
+          "height": 752,
+          "bytes": 29416
+        },
+        {
+          "src": "/assets/images/compose-generation-demo-poster.3becb74db3-1600.webp",
+          "width": 1600,
+          "height": 940,
+          "bytes": 46466
         }
       ]
     },
@@ -4094,6 +4229,150 @@
         }
       ]
     },
+    "assets-source/projects/meos-batch-plan-edit-poster.png": {
+      "source": "assets-source/projects/meos-batch-plan-edit-poster.png",
+      "originalBytes": 265777,
+      "width": 960,
+      "height": 564,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-batch-plan-edit-poster.1aa413ed3e-96.webp",
+          "width": 96,
+          "height": 56,
+          "bytes": 806
+        },
+        {
+          "src": "/assets/images/meos-batch-plan-edit-poster.1aa413ed3e-320.webp",
+          "width": 320,
+          "height": 188,
+          "bytes": 7202
+        },
+        {
+          "src": "/assets/images/meos-batch-plan-edit-poster.1aa413ed3e-640.webp",
+          "width": 640,
+          "height": 376,
+          "bytes": 23284
+        },
+        {
+          "src": "/assets/images/meos-batch-plan-edit-poster.1aa413ed3e-960.webp",
+          "width": 960,
+          "height": 564,
+          "bytes": 42658
+        }
+      ]
+    },
+    "assets-source/projects/meos-custom-plan-poster.png": {
+      "source": "assets-source/projects/meos-custom-plan-poster.png",
+      "originalBytes": 215541,
+      "width": 960,
+      "height": 564,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-custom-plan-poster.7de7740169-96.webp",
+          "width": 96,
+          "height": 56,
+          "bytes": 932
+        },
+        {
+          "src": "/assets/images/meos-custom-plan-poster.7de7740169-320.webp",
+          "width": 320,
+          "height": 188,
+          "bytes": 7676
+        },
+        {
+          "src": "/assets/images/meos-custom-plan-poster.7de7740169-640.webp",
+          "width": 640,
+          "height": 376,
+          "bytes": 23482
+        },
+        {
+          "src": "/assets/images/meos-custom-plan-poster.7de7740169-960.webp",
+          "width": 960,
+          "height": 564,
+          "bytes": 46924
+        }
+      ]
+    },
+    "assets-source/projects/meos-emergency-response-library-clean.png": {
+      "source": "assets-source/projects/meos-emergency-response-library-clean.png",
+      "originalBytes": 1573680,
+      "width": 1278,
+      "height": 1230,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-emergency-response-library-clean.0e75f683ab-96.webp",
+          "width": 96,
+          "height": 92,
+          "bytes": 1346
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library-clean.0e75f683ab-320.webp",
+          "width": 320,
+          "height": 308,
+          "bytes": 10008
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library-clean.0e75f683ab-640.webp",
+          "width": 640,
+          "height": 616,
+          "bytes": 35266
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library-clean.0e75f683ab-960.webp",
+          "width": 960,
+          "height": 924,
+          "bytes": 69396
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library-clean.0e75f683ab-1278.webp",
+          "width": 1278,
+          "height": 1230,
+          "bytes": 105536
+        }
+      ]
+    },
+    "assets-source/projects/meos-emergency-response-library.png": {
+      "source": "assets-source/projects/meos-emergency-response-library.png",
+      "originalBytes": 302423,
+      "width": 1106,
+      "height": 1064,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-emergency-response-library.04a1661331-96.webp",
+          "width": 96,
+          "height": 92,
+          "bytes": 1152
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library.04a1661331-320.webp",
+          "width": 320,
+          "height": 308,
+          "bytes": 7986
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library.04a1661331-640.webp",
+          "width": 640,
+          "height": 616,
+          "bytes": 29030
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library.04a1661331-960.webp",
+          "width": 960,
+          "height": 924,
+          "bytes": 58368
+        },
+        {
+          "src": "/assets/images/meos-emergency-response-library.04a1661331-1106.webp",
+          "width": 1106,
+          "height": 1064,
+          "bytes": 76768
+        }
+      ]
+    },
     "assets-source/projects/meos-field-feedback.png": {
       "source": "assets-source/projects/meos-field-feedback.png",
       "originalBytes": 145337,
@@ -4148,6 +4427,576 @@
         }
       ]
     },
+    "assets-source/projects/meos-inspection-plan-configuration-clean.png": {
+      "source": "assets-source/projects/meos-inspection-plan-configuration-clean.png",
+      "originalBytes": 841332,
+      "width": 1462,
+      "height": 1076,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-96.webp",
+          "width": 96,
+          "height": 71,
+          "bytes": 722
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-320.webp",
+          "width": 320,
+          "height": 236,
+          "bytes": 3602
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-640.webp",
+          "width": 640,
+          "height": 471,
+          "bytes": 11000
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-960.webp",
+          "width": 960,
+          "height": 707,
+          "bytes": 21272
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-1280.webp",
+          "width": 1280,
+          "height": 942,
+          "bytes": 33420
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration-clean.b2431f258e-1462.webp",
+          "width": 1462,
+          "height": 1076,
+          "bytes": 38970
+        }
+      ]
+    },
+    "assets-source/projects/meos-inspection-plan-configuration.png": {
+      "source": "assets-source/projects/meos-inspection-plan-configuration.png",
+      "originalBytes": 224649,
+      "width": 1493,
+      "height": 1098,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-96.webp",
+          "width": 96,
+          "height": 71,
+          "bytes": 668
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-320.webp",
+          "width": 320,
+          "height": 235,
+          "bytes": 4034
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-640.webp",
+          "width": 640,
+          "height": 471,
+          "bytes": 12274
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-960.webp",
+          "width": 960,
+          "height": 706,
+          "bytes": 25078
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-1280.webp",
+          "width": 1280,
+          "height": 941,
+          "bytes": 41100
+        },
+        {
+          "src": "/assets/images/meos-inspection-plan-configuration.8be52f6125-1493.webp",
+          "width": 1493,
+          "height": 1098,
+          "bytes": 54632
+        }
+      ]
+    },
+    "assets-source/projects/meos-maintenance-strategy-library-clean.png": {
+      "source": "assets-source/projects/meos-maintenance-strategy-library-clean.png",
+      "originalBytes": 1149631,
+      "width": 1850,
+      "height": 850,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-96.webp",
+          "width": 96,
+          "height": 44,
+          "bytes": 444
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-320.webp",
+          "width": 320,
+          "height": 147,
+          "bytes": 3328
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-640.webp",
+          "width": 640,
+          "height": 294,
+          "bytes": 9852
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-960.webp",
+          "width": 960,
+          "height": 441,
+          "bytes": 19450
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-1280.webp",
+          "width": 1280,
+          "height": 588,
+          "bytes": 31228
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library-clean.32a481772d-1600.webp",
+          "width": 1600,
+          "height": 735,
+          "bytes": 43856
+        }
+      ]
+    },
+    "assets-source/projects/meos-maintenance-strategy-library.png": {
+      "source": "assets-source/projects/meos-maintenance-strategy-library.png",
+      "originalBytes": 238029,
+      "width": 2064,
+      "height": 948,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-96.webp",
+          "width": 96,
+          "height": 44,
+          "bytes": 416
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-320.webp",
+          "width": 320,
+          "height": 147,
+          "bytes": 3218
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-640.webp",
+          "width": 640,
+          "height": 294,
+          "bytes": 9522
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-960.webp",
+          "width": 960,
+          "height": 441,
+          "bytes": 19624
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-1280.webp",
+          "width": 1280,
+          "height": 588,
+          "bytes": 33638
+        },
+        {
+          "src": "/assets/images/meos-maintenance-strategy-library.2dd546a40e-1600.webp",
+          "width": 1600,
+          "height": 735,
+          "bytes": 48826
+        }
+      ]
+    },
+    "assets-source/projects/meos-risk-query-poster.png": {
+      "source": "assets-source/projects/meos-risk-query-poster.png",
+      "originalBytes": 223911,
+      "width": 592,
+      "height": 1280,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-risk-query-poster.811acbcf06-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2194
+        },
+        {
+          "src": "/assets/images/meos-risk-query-poster.811acbcf06-320.webp",
+          "width": 320,
+          "height": 692,
+          "bytes": 13974
+        },
+        {
+          "src": "/assets/images/meos-risk-query-poster.811acbcf06-592.webp",
+          "width": 592,
+          "height": 1280,
+          "bytes": 31036
+        }
+      ]
+    },
+    "assets-source/projects/meos-strategy-basic-requirements-clean.png": {
+      "source": "assets-source/projects/meos-strategy-basic-requirements-clean.png",
+      "originalBytes": 866888,
+      "width": 1038,
+      "height": 1515,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements-clean.cd5207a3d0-96.webp",
+          "width": 96,
+          "height": 140,
+          "bytes": 1126
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements-clean.cd5207a3d0-320.webp",
+          "width": 320,
+          "height": 467,
+          "bytes": 6478
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements-clean.cd5207a3d0-640.webp",
+          "width": 640,
+          "height": 934,
+          "bytes": 18332
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements-clean.cd5207a3d0-960.webp",
+          "width": 960,
+          "height": 1401,
+          "bytes": 30662
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements-clean.cd5207a3d0-1038.webp",
+          "width": 1038,
+          "height": 1515,
+          "bytes": 33132
+        }
+      ]
+    },
+    "assets-source/projects/meos-strategy-basic-requirements.png": {
+      "source": "assets-source/projects/meos-strategy-basic-requirements.png",
+      "originalBytes": 79928,
+      "width": 505,
+      "height": 737,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements.68829976fc-96.webp",
+          "width": 96,
+          "height": 140,
+          "bytes": 1158
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements.68829976fc-320.webp",
+          "width": 320,
+          "height": 467,
+          "bytes": 7418
+        },
+        {
+          "src": "/assets/images/meos-strategy-basic-requirements.68829976fc-505.webp",
+          "width": 505,
+          "height": 737,
+          "bytes": 15360
+        }
+      ]
+    },
+    "assets-source/projects/meos-strategy-operation-guidance-clean.png": {
+      "source": "assets-source/projects/meos-strategy-operation-guidance-clean.png",
+      "originalBytes": 794415,
+      "width": 1124,
+      "height": 1399,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance-clean.633b226d23-96.webp",
+          "width": 96,
+          "height": 119,
+          "bytes": 742
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance-clean.633b226d23-320.webp",
+          "width": 320,
+          "height": 398,
+          "bytes": 4428
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance-clean.633b226d23-640.webp",
+          "width": 640,
+          "height": 797,
+          "bytes": 12414
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance-clean.633b226d23-960.webp",
+          "width": 960,
+          "height": 1195,
+          "bytes": 21456
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance-clean.633b226d23-1124.webp",
+          "width": 1124,
+          "height": 1399,
+          "bytes": 25562
+        }
+      ]
+    },
+    "assets-source/projects/meos-strategy-operation-guidance.png": {
+      "source": "assets-source/projects/meos-strategy-operation-guidance.png",
+      "originalBytes": 66774,
+      "width": 534,
+      "height": 664,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance.0e54aa5c39-96.webp",
+          "width": 96,
+          "height": 119,
+          "bytes": 804
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance.0e54aa5c39-320.webp",
+          "width": 320,
+          "height": 398,
+          "bytes": 5196
+        },
+        {
+          "src": "/assets/images/meos-strategy-operation-guidance.0e54aa5c39-534.webp",
+          "width": 534,
+          "height": 664,
+          "bytes": 12080
+        }
+      ]
+    },
+    "assets-source/projects/meri-docs-overview.png": {
+      "source": "assets-source/projects/meri-docs-overview.png",
+      "originalBytes": 302568,
+      "width": 1753,
+      "height": 1269,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-96.webp",
+          "width": 96,
+          "height": 69,
+          "bytes": 652
+        },
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-320.webp",
+          "width": 320,
+          "height": 232,
+          "bytes": 5044
+        },
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-640.webp",
+          "width": 640,
+          "height": 463,
+          "bytes": 14850
+        },
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-960.webp",
+          "width": 960,
+          "height": 695,
+          "bytes": 30428
+        },
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-1280.webp",
+          "width": 1280,
+          "height": 927,
+          "bytes": 48330
+        },
+        {
+          "src": "/assets/images/meri-docs-overview.4575b6a486-1600.webp",
+          "width": 1600,
+          "height": 1158,
+          "bytes": 67742
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-contact-picker-groups.png": {
+      "source": "assets-source/projects/meri-legacy-contact-picker-groups.png",
+      "originalBytes": 234861,
+      "width": 658,
+      "height": 1448,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-groups.be08f450a9-96.webp",
+          "width": 96,
+          "height": 211,
+          "bytes": 2296
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-groups.be08f450a9-320.webp",
+          "width": 320,
+          "height": 704,
+          "bytes": 13682
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-groups.be08f450a9-640.webp",
+          "width": 640,
+          "height": 1408,
+          "bytes": 31618
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-groups.be08f450a9-658.webp",
+          "width": 658,
+          "height": 1448,
+          "bytes": 32568
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-contact-picker-index.png": {
+      "source": "assets-source/projects/meri-legacy-contact-picker-index.png",
+      "originalBytes": 325467,
+      "width": 658,
+      "height": 1425,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-index.f96cd81ff6-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2516
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-index.f96cd81ff6-320.webp",
+          "width": 320,
+          "height": 693,
+          "bytes": 13256
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-index.f96cd81ff6-640.webp",
+          "width": 640,
+          "height": 1386,
+          "bytes": 30170
+        },
+        {
+          "src": "/assets/images/meri-legacy-contact-picker-index.f96cd81ff6-658.webp",
+          "width": 658,
+          "height": 1425,
+          "bytes": 31046
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-inbound-order.png": {
+      "source": "assets-source/projects/meri-legacy-inbound-order.png",
+      "originalBytes": 116754,
+      "width": 365,
+      "height": 759,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-inbound-order.c45136f53b-96.webp",
+          "width": 96,
+          "height": 200,
+          "bytes": 2186
+        },
+        {
+          "src": "/assets/images/meri-legacy-inbound-order.c45136f53b-320.webp",
+          "width": 320,
+          "height": 665,
+          "bytes": 12624
+        },
+        {
+          "src": "/assets/images/meri-legacy-inbound-order.c45136f53b-365.webp",
+          "width": 365,
+          "height": 759,
+          "bytes": 15220
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-member-picker-departments.png": {
+      "source": "assets-source/projects/meri-legacy-member-picker-departments.png",
+      "originalBytes": 292402,
+      "width": 658,
+      "height": 1426,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-member-picker-departments.0472a8312f-96.webp",
+          "width": 96,
+          "height": 208,
+          "bytes": 2328
+        },
+        {
+          "src": "/assets/images/meri-legacy-member-picker-departments.0472a8312f-320.webp",
+          "width": 320,
+          "height": 693,
+          "bytes": 13960
+        },
+        {
+          "src": "/assets/images/meri-legacy-member-picker-departments.0472a8312f-640.webp",
+          "width": 640,
+          "height": 1387,
+          "bytes": 33304
+        },
+        {
+          "src": "/assets/images/meri-legacy-member-picker-departments.0472a8312f-658.webp",
+          "width": 658,
+          "height": 1426,
+          "bytes": 34286
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-task-dashboard.png": {
+      "source": "assets-source/projects/meri-legacy-task-dashboard.png",
+      "originalBytes": 353031,
+      "width": 412,
+      "height": 848,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-task-dashboard.b525961e2d-96.webp",
+          "width": 96,
+          "height": 198,
+          "bytes": 2510
+        },
+        {
+          "src": "/assets/images/meri-legacy-task-dashboard.b525961e2d-320.webp",
+          "width": 320,
+          "height": 659,
+          "bytes": 14698
+        },
+        {
+          "src": "/assets/images/meri-legacy-task-dashboard.b525961e2d-412.webp",
+          "width": 412,
+          "height": 848,
+          "bytes": 22504
+        }
+      ]
+    },
+    "assets-source/projects/meri-legacy-work-order.png": {
+      "source": "assets-source/projects/meri-legacy-work-order.png",
+      "originalBytes": 346810,
+      "width": 658,
+      "height": 1557,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-legacy-work-order.9ddd0c6eb5-96.webp",
+          "width": 96,
+          "height": 227,
+          "bytes": 2642
+        },
+        {
+          "src": "/assets/images/meri-legacy-work-order.9ddd0c6eb5-320.webp",
+          "width": 320,
+          "height": 757,
+          "bytes": 17442
+        },
+        {
+          "src": "/assets/images/meri-legacy-work-order.9ddd0c6eb5-640.webp",
+          "width": 640,
+          "height": 1514,
+          "bytes": 43016
+        },
+        {
+          "src": "/assets/images/meri-legacy-work-order.9ddd0c6eb5-658.webp",
+          "width": 658,
+          "height": 1557,
+          "bytes": 44508
+        }
+      ]
+    },
     "assets-source/projects/meri-library.jpg": {
       "source": "assets-source/projects/meri-library.jpg",
       "originalBytes": 87170,
@@ -4184,6 +5033,168 @@
           "width": 1280,
           "height": 720,
           "bytes": 34878
+        }
+      ]
+    },
+    "assets-source/projects/meri-material-add-demo.png": {
+      "source": "assets-source/projects/meri-material-add-demo.png",
+      "originalBytes": 312368,
+      "width": 1748,
+      "height": 1266,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-96.webp",
+          "width": 96,
+          "height": 70,
+          "bytes": 784
+        },
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-320.webp",
+          "width": 320,
+          "height": 232,
+          "bytes": 5108
+        },
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-640.webp",
+          "width": 640,
+          "height": 464,
+          "bytes": 16898
+        },
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-960.webp",
+          "width": 960,
+          "height": 695,
+          "bytes": 33264
+        },
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-1280.webp",
+          "width": 1280,
+          "height": 927,
+          "bytes": 51628
+        },
+        {
+          "src": "/assets/images/meri-material-add-demo.4bbde150f5-1600.webp",
+          "width": 1600,
+          "height": 1159,
+          "bytes": 75114
+        }
+      ]
+    },
+    "assets-source/projects/meri-skill-inbound-verification.png": {
+      "source": "assets-source/projects/meri-skill-inbound-verification.png",
+      "originalBytes": 639563,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-skill-inbound-verification.50f4742e3e-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 2348
+        },
+        {
+          "src": "/assets/images/meri-skill-inbound-verification.50f4742e3e-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 16904
+        },
+        {
+          "src": "/assets/images/meri-skill-inbound-verification.50f4742e3e-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 42158
+        },
+        {
+          "src": "/assets/images/meri-skill-inbound-verification.50f4742e3e-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 65986
+        },
+        {
+          "src": "/assets/images/meri-skill-inbound-verification.50f4742e3e-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 77466
+        }
+      ]
+    },
+    "assets-source/projects/meri-skill-maintenance-plan.png": {
+      "source": "assets-source/projects/meri-skill-maintenance-plan.png",
+      "originalBytes": 676338,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-skill-maintenance-plan.163eb90b15-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 2582
+        },
+        {
+          "src": "/assets/images/meri-skill-maintenance-plan.163eb90b15-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 16816
+        },
+        {
+          "src": "/assets/images/meri-skill-maintenance-plan.163eb90b15-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 42474
+        },
+        {
+          "src": "/assets/images/meri-skill-maintenance-plan.163eb90b15-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 65724
+        },
+        {
+          "src": "/assets/images/meri-skill-maintenance-plan.163eb90b15-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 77012
+        }
+      ]
+    },
+    "assets-source/projects/meri-skill-repair-order.png": {
+      "source": "assets-source/projects/meri-skill-repair-order.png",
+      "originalBytes": 903483,
+      "width": 1206,
+      "height": 2622,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/meri-skill-repair-order.779441a88b-96.webp",
+          "width": 96,
+          "height": 209,
+          "bytes": 2698
+        },
+        {
+          "src": "/assets/images/meri-skill-repair-order.779441a88b-320.webp",
+          "width": 320,
+          "height": 696,
+          "bytes": 19862
+        },
+        {
+          "src": "/assets/images/meri-skill-repair-order.779441a88b-640.webp",
+          "width": 640,
+          "height": 1391,
+          "bytes": 52124
+        },
+        {
+          "src": "/assets/images/meri-skill-repair-order.779441a88b-960.webp",
+          "width": 960,
+          "height": 2087,
+          "bytes": 80982
+        },
+        {
+          "src": "/assets/images/meri-skill-repair-order.779441a88b-1104.webp",
+          "width": 1104,
+          "height": 2400,
+          "bytes": 94610
         }
       ]
     },
@@ -5605,11 +6616,65 @@
           "bytes": 145726
         }
       ]
+    },
+    "assets-source/profile/minze-portrait-navy.png": {
+      "source": "assets-source/profile/minze-portrait-navy.png",
+      "originalBytes": 1831985,
+      "width": 1122,
+      "height": 1402,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/minze-portrait-navy.b1fc59b1dc-96.webp",
+          "width": 96,
+          "height": 120,
+          "bytes": 1866
+        },
+        {
+          "src": "/assets/images/minze-portrait-navy.b1fc59b1dc-320.webp",
+          "width": 320,
+          "height": 400,
+          "bytes": 9996
+        },
+        {
+          "src": "/assets/images/minze-portrait-navy.b1fc59b1dc-640.webp",
+          "width": 640,
+          "height": 800,
+          "bytes": 37410
+        },
+        {
+          "src": "/assets/images/minze-portrait-navy.b1fc59b1dc-960.webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 77076
+        },
+        {
+          "src": "/assets/images/minze-portrait-navy.b1fc59b1dc-1122.webp",
+          "width": 1122,
+          "height": 1402,
+          "bytes": 99104
+        }
+      ]
+    },
+    "/assets/media/minze-navy-avatar-favicon.png": {
+      "source": "public/assets/media/minze-navy-avatar-favicon.png",
+      "originalBytes": 15805,
+      "width": 96,
+      "height": 96,
+      "frames": 1,
+      "variants": [
+        {
+          "src": "/assets/images/minze-navy-avatar-favicon.0cc0d4cd14-96.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 10036
+        }
+      ]
     }
   },
   "totals": {
-    "originalBytes": 45243364,
-    "optimizedLargestBytes": 9398410,
-    "reduction": 0.7923
+    "originalBytes": 59393941,
+    "optimizedLargestBytes": 10777480,
+    "reduction": 0.8185
   }
 }

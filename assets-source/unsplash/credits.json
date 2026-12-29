@@ -66,7 +66,7 @@
     },
     {
       "key": "maintenance-agent",
-      "route": "/projects/shopease-redesign-sprint",
+      "route": "/projects/meos-asset-operations-agent",
       "title": "MEOS.AI 设备计划 Agent",
       "photoId": "41X6FwTwPh4",
       "photoPage": "https://unsplash.com/photos/industrial-metal-pipes-and-valves-41X6FwTwPh4",
@@ -443,7 +443,6 @@
     },
     {
       "key": "risk-disposal",
-      "route": "/projects/meos-ai-risk-disposal",
       "title": "MEOS.AI 风险处置服务",
       "photoId": "cdSKgXv2Vz4",
       "photoPage": "https://unsplash.com/photos/man-in-white-cap-and-yellow-vest-cdSKgXv2Vz4",

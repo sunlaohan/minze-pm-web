@@ -225,12 +225,18 @@ html[data-locale="zh"] [data-project-card="compact"] .project-card-cover {
     --project-cover-title-size: clamp(24px, 6.2vw, 38px);
   }
 }
+@media (max-width: 400px) {
+  [data-project-card][href="/projects/meos-asset-operations-agent"] .project-card-cover {
+    aspect-ratio: auto;
+  }
+}
 .case-study {
   --case-ink: var(--token-a9f688eb-778b-4a71-929e-ebf8a014b4cf, #303030);
   --case-rule: color-mix(in srgb, var(--case-ink) 18%, transparent);
   --case-muted: color-mix(in srgb, var(--case-ink) 78%, var(--token-4795dafb-4261-43d3-aa0c-b3831681376e, #fff));
   --case-accent: #444dc5;
   --case-surface: #f3f4fb;
+  --case-image-max-height: 320px;
   width: 100%;
   max-width: 1120px;
   color: var(--case-ink);
@@ -328,6 +334,7 @@ html:not([data-locale="en"]) .case-scenarios { list-style-type: case-decimal-zh;
   overflow: hidden;
   border-radius: 15px;
 }
+.case-video-preview.case-video-portrait { max-width: 210px; }
 .case-video-preview video { display: block; width: 100%; height: auto; }
 .case-video-play {
   position: absolute;
@@ -359,14 +366,54 @@ html:not([data-locale="en"]) .case-scenarios { list-style-type: case-decimal-zh;
 .case-video-play:focus-visible { outline: 2px solid #8b94ff; outline-offset: -3px; }
 
 .case-gallery {
+  --case-gallery-gap: 16px;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 16px;
+  gap: var(--case-gallery-gap);
   margin: 28px 0 0;
 }
-.case-gallery-phone { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 760px; }
-.case-gallery-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 575px; }
-.case-gallery.case-reporting-evidence { gap: clamp(6px, 2vw, 16px); margin-block: 12px; }
+.case-gallery-phone {
+  --case-gallery-column-ratio: .525;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: calc(var(--case-image-max-height) * var(--case-gallery-column-ratio) * 3 + var(--case-gallery-gap) * 2);
+}
+.case-gallery-pair {
+  --case-gallery-column-ratio: .463;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: calc(var(--case-image-max-height) * var(--case-gallery-column-ratio) * 2 + var(--case-gallery-gap));
+}
+.case-gallery.case-strategy-screens {
+  grid-template-columns: minmax(0, .685fr) minmax(0, .804fr);
+  max-width: 494px;
+  gap: clamp(6px, 2vw, 16px);
+  margin-block: 12px;
+}
+.case-strategy-screens > figure { display: grid; }
+.case-gallery.case-reporting-evidence {
+  --case-gallery-gap: clamp(6px, 2vw, 16px);
+  margin-block: 12px;
+}
+.case-meri-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-meri-screens-phone {
+  --case-meri-screen-ratio: 1206 / 2622;
+  grid-template-columns: var(--case-meri-screen-columns, repeat(3, minmax(0, 1fr)));
+  max-width: calc(var(--case-image-max-height) * var(--case-meri-gallery-ratio, 1.38) + var(--case-gallery-gap) * 2);
+}
+.case-meri-screens-comparison {
+  --case-meri-gallery-ratio: 1.39;
+  grid-template-columns: minmax(0, .481fr) minmax(0, .486fr) minmax(0, .423fr);
+}
+.case-meri-screens > figure { display: grid; }
+.case-meri-screens .case-image-frame {
+  align-self: stretch;
+  aspect-ratio: var(--case-meri-screen-ratio, 1753 / 1269);
+}
+.case-meri-screens .case-image-frame img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: contain;
+}
 .case-reporting-single { max-width: 352px; }
 .case-reporting-form {
   /* Match the cropped photo and form aspect ratios. */
@@ -381,33 +428,49 @@ html:not([data-locale="en"]) .case-scenarios { list-style-type: case-decimal-zh;
 .case-reporting-channels {
   /* Share the row in proportion to each screenshot's width at the same height. */
   grid-template-columns: minmax(0, .711fr) minmax(0, .854fr);
-  max-width: 560px;
+  max-width: calc(var(--case-image-max-height) * 1.565 + var(--case-gallery-gap));
 }
 .case-reporting-demo {
   grid-template-columns: minmax(0, .463fr) minmax(0, .454fr);
-  max-width: 428px;
+  max-width: calc(var(--case-image-max-height) * .917 + var(--case-gallery-gap));
 }
 .case-reporting-lifecycle {
   grid-template-columns: minmax(0, .713fr) minmax(0, .855fr) repeat(3, minmax(0, .460fr));
 }
 .case-reporting-review {
   grid-template-columns: minmax(0, .614fr) repeat(2, minmax(0, .460fr));
-  max-width: 560px;
+  max-width: calc(var(--case-image-max-height) * 1.534 + var(--case-gallery-gap) * 2);
 }
 .case-gallery figure { min-width: 0; margin: 0; }
 .case-image-frame {
   position: relative;
+  box-sizing: border-box;
+  max-height: var(--case-image-max-height);
   overflow: hidden;
   border: 1px solid var(--case-rule);
   border-radius: 15px;
   background: var(--case-surface);
 }
-.case-gallery-single .case-image-frame { max-width: 640px; }
-.case-image-frame img { display: block; width: 100%; height: auto; }
+.case-image-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Leave room for the frame border. */
+  max-height: calc(var(--case-image-max-height) - 2px);
+  object-fit: contain;
+}
 .case-gallery-phone .case-image-frame { aspect-ratio: 21 / 40; }
-.case-gallery-phone .case-image-frame img { height: 100%; object-fit: contain; }
+.case-gallery-phone .case-image-frame img { height: 100%; }
+.case-strategy-screens .case-image-frame { display: flex; }
+.case-gallery-single .case-image-frame {
+  width: fit-content;
+  max-width: min(100%, 640px);
+}
+.case-gallery-single .case-image-frame img {
+  width: auto;
+  max-width: 100%;
+}
 :is(.case-reporting-channels, .case-reporting-demo, .case-reporting-lifecycle, .case-reporting-review) .case-image-frame { display: flex; }
-:is(.case-reporting-channels, .case-reporting-demo, .case-reporting-lifecycle, .case-reporting-review) img { object-fit: contain; }
 .case-reporting-form > figure:first-child .case-image-frame { aspect-ratio: 1280 / 926; }
 .case-reporting-form > figure:first-child img { position: absolute; inset-inline: 0; bottom: 0; }
 .case-reporting-pickers .case-image-frame { aspect-ratio: 626 / 790; }
@@ -482,6 +545,7 @@ html:not([data-locale="en"]) .case-scenarios { list-style-type: case-decimal-zh;
   pointer-events: none;
 }
 .case-reporting-flow small { color: var(--case-muted); font-size: 12px; font-weight: 400; }
+.case-reporting-flow + p { margin-top: 12px; }
 .case-metrics {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
@@ -524,8 +588,12 @@ html:not([data-locale="en"]) .case-scenarios { list-style-type: case-decimal-zh;
   }
 }
 @media (max-width: 520px) {
-  .case-gallery-phone, .case-gallery-pair { grid-template-columns: minmax(0, 1fr); max-width: 305px; margin-inline: auto; }
-  .case-gallery { gap: 22px; }
+  .case-gallery-phone, .case-gallery-pair {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: calc(var(--case-image-max-height) * var(--case-gallery-column-ratio));
+    margin-inline: auto;
+  }
+  .case-gallery { --case-gallery-gap: 22px; }
   .case-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-metrics > div:first-child:nth-last-child(3) { grid-column: 1 / -1; }
 }
@@ -668,9 +736,9 @@ html[data-locale="en"] .local-links [data-navigation-label="en"] { display: inli
   }
 }
 
-/* A 4:5 card keeps the square photograph's face, paws, and desk in view. */
+/* Match the About portrait's frame at each breakpoint. */
 .framer-OzlK9 [data-framer-name="Avatar Card Flip"] {
-  aspect-ratio: 4 / 5 !important;
+  aspect-ratio: 5 / 7 !important;
   height: auto !important;
   -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
@@ -689,10 +757,12 @@ html[data-locale="en"] .local-links [data-navigation-label="en"] { display: inli
 .framer-OzlK9 [data-framer-name="Avatar Card / Back"] {
   transform: rotateY(180deg) translateZ(1px) !important;
 }
-.framer-OzlK9 [data-framer-name="Avatar Card / Front"] img,
-.framer-jDuwQ [data-framer-name="About Card - 1"] img {
+/* Clip the profile photo to its card. */
+[data-native-page] [data-framer-background-image-wrapper]:has(> img[data-image-original^="assets-source/profile/"]) {
+  overflow: hidden;
+}
+[data-native-page] img[data-image-original^="assets-source/profile/"] {
   object-fit: cover !important;
-  object-position: 45% center !important;
 }
 
 /* The contact section and old fixed controls are removed from the render tree. */

@@ -167,8 +167,8 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "Selected Projects"
     },
     "These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful storytelling.": {
-      "zh": "从多渠道 AI 报事、AI 页面设计到设备计划配置和风险处置，围绕真实业务推进产品规划、开发验证与上线交付。",
-      "en": "Selected AI products for service reporting, UI authoring, equipment planning, and risk response, from product definition through development and delivery."
+      "zh": "多渠道 AI 报事、MEOS.AI 企业设备管理Agent、Compose-AI 与组件库＋Skill，覆盖从产品规划到开发验证和交付。",
+      "en": "Selected work includes AI service reporting, MEOS.AI Enterprise Equipment Management Agent, Compose-AI, and a component and Skill toolkit."
     },
     "Graphic Design": {
       "zh": "AI 产品",
@@ -210,69 +210,61 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "用业务结果检验产品价值：既关注任务是否完成，也关注执行效率、交付质量与真实使用中的可控性。",
       "en": "I evaluate product value through real outcomes: task completion, operational efficiency, delivery quality, and control in everyday use."
     },
-    "Duncan truly understood my vision and turned it into impactful designs. The results went beyond my expectations!": {
-      "zh": "微信小程序、飞书、钉钉三渠道上线，累计支撑 60 万元以上采购合同，报事建单由约 90 秒缩短至 10 秒。",
-      "en": "Launched on WeChat Mini Program, Feishu, and DingTalk; supported over RMB 600,000 in procurement contracts and cut reporting from about 90 to 10 seconds."
+    "WeChat Mini Program, Feishu, and DingTalk share one reporting workflow. WeChat ticket creation fell from about 90 seconds to about 3 seconds, and the project helped secure over RMB 600,000 in procurement contracts.": {
+      "zh": "微信小程序、飞书和钉钉共用同一报事流程。微信建单耗时由约 90 秒缩短至约 3 秒，项目累计促成 60 万元以上采购合同。",
+      "en": "WeChat Mini Program, Feishu, and DingTalk share one reporting workflow. WeChat ticket creation fell from about 90 seconds to about 3 seconds, and the project helped secure over RMB 600,000 in procurement contracts."
     },
-    "John Harris": {
-      "zh": "多渠道 AI 报事",
-      "en": "AI Service Reporting"
+    "WeChat ticket creation in about 3 seconds": {
+      "zh": "微信建单约 3 秒",
+      "en": "WeChat ticket creation in about 3 seconds"
     },
-    "Marketing Director": {
-      "zh": "90 秒 → 10 秒",
-      "en": "90s → 10s"
+    "Teams use MEOS Bot to configure equipment plans, create maintenance strategies, and look up emergency guidance. On mobile, they can record an incident in the same workflow.": {
+      "zh": "通过与 MEOS Bot 对话配置设备计划、创建运维策略，移动端还可查询应急处置指引并登记风险。",
+      "en": "Teams use MEOS Bot to configure equipment plans, create maintenance strategies, and look up emergency guidance. On mobile, they can record an incident in the same workflow."
     },
-    "He took the time to understand our goals and delivered a design that resonated perfectly with our audience.": {
-      "zh": "计划配置服务已覆盖 500+ 台设备，累计辅助创建及调整 300+ 条计划，让批量配置更高效、更可控。",
-      "en": "The plan configuration service covers 500+ devices and has assisted with 300+ maintenance plans, making batch configuration faster and more controllable."
+    "Routine plan setup within 5 minutes": {
+      "zh": "常规计划配置 5 分钟以内",
+      "en": "Routine plan setup within 5 minutes"
     },
-    "Michael Lee": {
-      "zh": "计划配置服务",
-      "en": "Plan Configuration Service"
+    "Per asset, routine plan setup fell from about 60 min to 5 min or less.": {
+      "zh": "单台设备常规计划配置从约 60 分钟缩短至 5 分钟以内。",
+      "en": "Per asset, routine plan setup fell from about 60 min to 5 min or less."
     },
-    "Product Manager": {
-      "zh": "500+ 台设备",
-      "en": "500+ Devices"
+    "Time saved on plan setup": {
+      "zh": "设备计划配置耗时降幅",
+      "en": "Time saved on plan setup"
     },
-    "I’ve worked with 50+ happy clients": {
-      "zh": "典型批次计划配置：60 分钟 → 12 分钟",
-      "en": "Typical batch configuration: 60 min → 12 min"
+    "Compose-AI generates editable screens from natural language using standard components.": {
+      "zh": "Compose-AI 用自然语言生成符合组件规范的可编辑界面。",
+      "en": "Compose-AI generates editable screens from natural language using standard components."
     },
-    "Satisfaction Rate": {
-      "zh": "配置耗时降低",
-      "en": "Less Configuration Time"
+    "Screen generation accuracy": {
+      "zh": "规范组件界面生成准确率",
+      "en": "Screen generation accuracy"
     },
-    "My work helped clients grow their revenue by 200%": {
-      "zh": "页面设计规范首次验收通过率达到 90%",
-      "en": "First-pass design acceptance reached 90%"
+    "Generate, refine, and preview mobile screens, then export Vue code for handoff. Standard component coverage in production rose from 30% to 90% or higher.": {
+      "zh": "用 AI 生成、校准和预览移动端页面，导出 Vue 代码交给研发。产线规范组件覆盖率从 30% 提升至 90% 以上。",
+      "en": "Generate, refine, and preview mobile screens, then export Vue code for handoff. Standard component coverage in production rose from 30% to 90% or higher."
     },
-    "Growth": {
-      "zh": "首次验收通过率",
-      "en": "First-Pass Acceptance"
+    "Compose-AI UI Design Platform": {
+      "zh": "Compose-AI 移动端设计平台",
+      "en": "Compose-AI UI Design Platform"
     },
-    "His design skills are unmatched. He transformed my ideas into a high-performing, visually striking website.": {
-      "zh": "通过 AI 生成、可视化校准、交互预览与代码导出，让产品经理自主校准页面，单页调整由 30 分钟降至 10 分钟。",
-      "en": "AI generation, visual calibration, interaction preview, and code export let product managers refine pages themselves, cutting adjustments from 30 to 10 minutes."
+    "Page refinement from 3 days to 1 hour or less": {
+      "zh": "单页校准 3 天 → 1 小时以内",
+      "en": "Page refinement from 3 days to 1 hour or less"
     },
-    "Sarah Johnson": {
-      "zh": "Compose-AI",
-      "en": "Compose-AI"
+    "Reusing Meri Mobile brought interface and interaction consistency to at least 90%. The Skill can align one page or all pages and reaches at least 80% accuracy.": {
+      "zh": "复用 Meri Mobile 后，移动端界面与交互一致性达到 90% 以上。Skill 可一键校准单页或全部页面，准确率达到 80% 以上。",
+      "en": "Reusing Meri Mobile brought interface and interaction consistency to at least 90%. The Skill can align one page or all pages and reaches at least 80% accuracy."
     },
-    "CEO": {
-      "zh": "80% 自助校准",
-      "en": "80% Self-Service Calibration"
+    "Components + Skills Toolkit": {
+      "zh": "组件库＋Skill 工具体系",
+      "en": "Components + Skills Toolkit"
     },
-    "As a small business owner, I appreciated how stress-free Duncan made the process.": {
-      "zh": "沉淀 27 类业务与交互组件、12 份配套规范，典型页面交付由 3 天缩短至半天，减少重复实现与规范返工。",
-      "en": "Built 27 component categories and 12 supporting standards, reducing typical page delivery from three days to half a day."
-    },
-    "Laura Bennett": {
-      "zh": "组件库＋Skill",
-      "en": "Components + Skills"
-    },
-    "Small Business Owner": {
-      "zh": "27 类组件 · 12 份规范",
-      "en": "27 Categories · 12 Standards"
+    "Over 90% component coverage in delivered products": {
+      "zh": "已交付产品组件覆盖率超过 90%",
+      "en": "Over 90% component coverage in delivered products"
     },
     "Frequently Asked Questions": {
       "zh": "关于我的工作",
@@ -531,16 +523,16 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "I look for steps where users often get stuck, the work takes significant effort, and improving it would deliver clear business value. Examples include repeated data entry, looking up information across systems, and configuring items in bulk. To decide where AI is worthwhile, I consider how often the task occurs, how we can verify the result, and what happens if it goes wrong. In AI reporting, the model extracts ticket details from plain language, and the system checks the category and location against project data."
     },
     "My process begins with discovery and planning, where I understand your goals and audience. Then, I move on to concept creation, revisions based on your feedback, and finalize with testing and delivery. It’s a collaborative process, and I keep you updated every step of the way.": {
-      "zh": "我先和业务方定好验收标准、数据来源和操作权限，再选一条代表性任务做出端到端原型。用真实样本验证常见请求、信息缺失和异常情况，小范围试用后根据失败案例迭代，优化产品流程和体验。在 MEOS.AI 风险处置服务中，我把处置咨询和现场登记分开设计，并在开发环境验证了从现场描述、确认风险和对象到风险登记及后台回查的流程。",
-      "en": "I agree on acceptance criteria, data sources, and permissions with the business team, then prototype one representative task end to end. I test common requests, missing information, and exceptions with real examples, then use failures from a limited rollout to improve the workflow and user experience. In the MEOS.AI Risk Response Service, I designed separate paths for asking for guidance and recording an incident. In the development environment, I verified the flow from describing an incident and confirming the risk and affected asset to filing the record and finding it in the back office."
+      "zh": "我先和业务方定好验收标准、数据来源和操作权限，再选一条代表性任务做出端到端原型。用真实样本验证常见请求、信息缺失和异常情况，小范围试用后根据失败案例迭代，优化产品流程和体验。在 MEOS.AI 企业设备管理Agent 中，我把处置咨询和现场登记分开设计，并在开发环境验证了从现场描述、确认风险和对象到风险登记及后台回查的流程。",
+      "en": "I agree on acceptance criteria, data sources, and permissions with the business team, then prototype one representative task end to end. I test common requests, missing information, and exceptions with real examples, then use failures from a limited rollout to improve the workflow and user experience. In the MEOS.AI Enterprise Equipment Management Agent, I designed separate paths for asking for guidance and recording an incident. In the development environment, I verified the flow from describing an incident and confirming the risk and affected asset to filing the record and finding it in the back office."
     },
     "I use concrete measures: reporting time fell from about 90 to 10 seconds, and typical plan configuration from 60 to 12 minutes. Coverage, acceptance rates, and commercial delivery also matter.": {
       "zh": "我通过产品落地数据进行验证，先记录现有流程的耗时和质量基线，再看任务完成率、人工返工和每次成功完成任务的成本。如报事从原表单平均填写约 90 秒缩短到对话建单约 10 秒，计划配置的典型批次从 60 分钟降到 12 分钟。",
       "en": "I use data from the rollout to validate the product’s impact. I first record how long the existing workflow takes and how well it performs, then track task completion, manual rework, and cost per successful task. For example, the old reporting form took about 90 seconds to fill out on average, while creating a ticket through chat took about 10 seconds. A typical plan configuration batch went from 60 minutes to 12."
     },
     "I reduce ambiguity through clarification, context reuse, and structured extraction, then validate strategy versions, device scope, and frequency consistency before critical human-confirmed actions.": {
-      "zh": "我会根据操作的影响，明确哪些步骤由大模型自行处理，哪些需要人工复核。Agent 可以在授权范围内查询信息、拟定方案。涉及写入系统或批量变更时，先按业务规则校验，再请用户核对变更内容和影响范围，确认后才执行。信息不足时追问，校验失败就停下来说明原因。在设备计划项目里，批量变更前会核对策略版本、设备范围和执行频次，再交给管理员确认。",
-      "en": "I use the impact of each action to decide what the model can handle on its own and what needs human review. Within its permissions, the agent can look up information and draft a proposal. Before writing to a system or making bulk changes, it checks business rules, shows the user what will change and what will be affected, and proceeds only after confirmation. It asks for missing details and explains any failed checks before stopping. In the equipment planning project, administrators confirm batch changes after the strategy version, equipment scope, and frequency are checked."
+      "zh": "我会根据操作的影响，明确哪些步骤由大模型自行处理，哪些需要人工复核。Agent 可以在授权范围内查询信息、拟定方案。涉及写入系统或批量变更时，先按业务规则校验，再请用户核对变更内容和影响范围，确认后才执行。信息不足时追问，校验失败就停下来说明原因。在 MEOS 的设备计划配置流程中，批量变更前会核对策略版本、设备范围和执行频次，再交给管理员确认。",
+      "en": "I use the impact of each action to decide what the model can handle on its own and what needs human review. Within its permissions, the agent can look up information and draft a proposal. Before writing to a system or making bulk changes, it checks business rules, shows the user what will change and what will be affected, and proceeds only after confirmation. It asks for missing details and explains any failed checks before stopping. In the MEOS equipment planning workflow, administrators confirm batch changes after the strategy version, equipment scope, and frequency are checked."
     },
     "Working on collaboration and property operations products taught me to define user tasks, permissions, and exceptions before planning delivery. I use the same approach to decide where an agent can act, where a person needs to confirm, and how to verify the outcome.": {
       "zh": "协同办公和物业运维的产品经历，让我习惯先厘清用户任务、角色权限和异常场景，再把需求拆成可交付、可验证的流程。做 Agent 时，我也用这套方法确定自动化范围、人工确认和结果回查。",
@@ -620,9 +612,9 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "en": "First-pass design-standard acceptance increased from 75% to 90%, reducing rework."
     },
     "Coral Spiral Abstract": {
-      "zh": "多渠道 AI 智能报事",
-      "en": "Multi-Channel AI Reporting",
-      "headingZh": "多渠道 AI\n智能报事"
+      "zh": "AI 智能报事Agent",
+      "en": "AI Service Reporting Agent",
+      "headingZh": "AI 智能报事\nAgent"
     },
     "AI Service Reporting Agent": {
       "zh": "AI 用户报事 Agent",
@@ -668,79 +660,18 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "累计支撑 60 万元以上采购合同：北京通州万达广场已交付，福州正祥集团多项目采购交付中。",
       "en": "The product supported over RMB 600,000 in procurement contracts: Tongzhou Wanda Plaza was delivered, with Zhengxiang Group projects in delivery."
     },
-    "ShopEase Redesign Sprint": {
-      "zh": "MEOS.AI 计划配置服务",
-      "en": "MEOS.AI Plan Configuration Service",
-      "headingZh": "MEOS.AI\n计划配置服务"
+    "MEOS.AI Enterprise Equipment Management Agent": {
+      "zh": "MEOS.AI 企业设备管理Agent",
+      "en": "MEOS.AI Enterprise Equipment Management Agent",
+      "headingZh": "MEOS.AI\n企业设备管理Agent"
     },
-    "Redesigned the \"ShopEase\" e-commerce app to enhance user experience. Focused on simplifying navigation, optimizing the checkout process, and incorporating a sleek.": {
-      "zh": "结合企业策略知识库与业务接口，通过 AI Bot 对话完成计划创建、批量调整、发布与启停。",
-      "en": "An AI Bot and planning Skill connecting enterprise strategy knowledge with APIs for plan creation, batch changes, publishing, and activation."
+    "Chat with the Bot to set equipment plans, create maintenance strategies, and get emergency guidance.": {
+      "zh": "通过与Bot 的对话完成设备的计划配置、维护策略创建、紧急事故处置方式等",
+      "en": "Chat with the Bot to set equipment plans, create maintenance strategies, and get emergency guidance."
     },
-    "The original ShopEase e-commerce app faced several usability issues that hindered user satisfaction and conversion rates. Users found the navigation confusing, the checkout process cumbersome, and the overall interface outdated compared to modern e-commerce standards.": {
-      "zh": "新增设备需要及时纳入运维计划，但策略匹配、设备关联、频次与时间配置存在较多规则和重复操作。",
-      "en": "New equipment needed timely maintenance coverage, but strategy matching, device association, frequency, and scheduling involved many rules and repeated steps."
-    },
-    "These pain points resulted in higher bounce rates, abandoned carts, and a lack of customer loyalty, highlighting the urgent need for a comprehensive redesign.": {
-      "zh": "策略、设备与频次分散在不同配置步骤中，需要降低重复操作，让新设备更快进入规范化运维。",
-      "en": "Strategies, devices, and frequencies were spread across configuration steps, creating repeated work and delaying maintenance coverage."
-    },
-    "The redesign sprint focused on creating a more intuitive and visually appealing user experience. Navigation was simplified with a clear, consistent menu structure and prominent search functionality, allowing users to find products quickly and easily. The checkout process was streamlined by reducing unnecessary steps, providing clear progress indicators, and integrating popular payment options for convenience.": {
-      "zh": "梳理设备计划规则，使用 Codex 独立开发计划 Skill，打通企业策略知识库和业务接口。",
-      "en": "I mapped planning rules and independently developed a planning Skill with Codex, connecting strategy knowledge and business APIs."
-    },
-    "The new interface adopted a sleek, modern aesthetic with ample white space, clean typography, and cohesive color schemes, making the app feel both fresh and trustworthy.": {
-      "zh": "通过 AI Bot 对话完成创建、批量调整、发布与启停，并提供多轮补参和上下文复用。",
-      "en": "The AI Bot supports creation, batch changes, publishing, and activation, with clarification and context reuse."
-    },
-    "One of the main challenges was balancing the need for a modern, minimalist look with the requirement to display a large amount of product information and features. Ensuring that the app remained easy to use for both new and returning customers required extensive user testing and iteration.": {
-      "zh": "批量操作必须先明确策略版本、设备范围与频次，再通过一致性校验和人工确认控制执行。把自动补参与批量编排放进同一任务链路，同时为下游工单按期执行提供准确的计划依据。",
-      "en": "Batch operations require explicit strategy versions, device scope, and frequency, followed by consistency checks and human confirmation. Automatic parameter completion and batch orchestration share one task flow, providing dependable plans for downstream work orders."
-    },
-    "The \"ShopEase Redesign Sprint\" transformed the e-commerce app into a user-friendly and visually engaging platform. By simplifying navigation, optimizing the checkout flow, and introducing a sleek new interface, the project significantly improved user satisfaction and reduced friction throughout the shopping journey.": {
-      "zh": "已覆盖 500+ 台设备，累计辅助创建及调整 300+ 条计划；典型批次配置由 60 分钟降至 12 分钟。",
-      "en": "The Agent covers 500+ devices and has assisted with 300+ plans; typical batch configuration fell from 60 to 12 minutes."
-    },
-    "This redesign demonstrates the power of thoughtful UX/UI improvements in driving business success and enhancing the overall customer experience.": {
-      "zh": "新增设备入库后 7 日内有效计划覆盖率由 0% 提升至 95%，更快进入规范化运维。",
-      "en": "Valid plan coverage within seven days of equipment entry rose from 0% to 95%."
-    },
-    "MEOS.AI Risk Response Service": {
-      "zh": "MEOS.AI 风险处置服务",
-      "en": "MEOS.AI Risk Response Service",
-      "headingZh": "MEOS.AI\n风险处置服务"
-    },
-    "The AI Bot helps field teams match reported risks to registered assets, create risk records, and find risk control and service restoration guidance.": {
-      "zh": "面向现场运维，通过 AI Bot 对话匹配风险事件与台账对象、创建风险记录，并提供风险控制和供给恢复指引。",
-      "en": "The AI Bot helps field teams match reported risks to registered assets, create risk records, and find risk control and service restoration guidance."
-    },
-    "Field staff report equipment or site problems in everyday language. The Bot needs to distinguish routine repair requests, incidents that have already occurred, and questions about how to respond.": {
-      "zh": "现场人员通常用口语描述设备或空间异常，Bot 需要区分普通报修、已经发生的风险和处置办法咨询。",
-      "en": "Field staff report equipment or site problems in everyday language. The Bot needs to distinguish routine repair requests, incidents that have already occurred, and questions about how to respond."
-    },
-    "A risk can affect several assets across different floors. Recording it requires checking the actual asset register and finding emergency guidance that applies to both the incident and the asset.": {
-      "zh": "同类风险可能对应多个楼层和对象。登记前需要核对项目台账，准备处置时需要找到与事件和对象都匹配的应急知识。",
-      "en": "A risk can affect several assets across different floors. Recording it requires checking the actual asset register and finding emergency guidance that applies to both the incident and the asset."
-    },
-    "I designed and developed the risk response service, connecting the emergency knowledge base, project asset register, and core risk record API.": {
-      "zh": "我负责风险处置服务的设计与开发，将企业应急知识库、项目对象台账和风险记录接口接入 Bot 对话。",
-      "en": "I designed and developed the risk response service, connecting the emergency knowledge base, project asset register, and core risk record API."
-    },
-    "Staff can request guidance before responding or record an incident after handling it. Both paths create a risk record, and the guidance path also shows the applicable risk control and service restoration plans.": {
-      "zh": "现场人员可选择「获取处置方法」或「已处置完成，记录风险」。两条路径都可创建风险记录，准备处置时还会展示适用的风险控制与供给恢复方案。",
-      "en": "Staff can request guidance before responding or record an incident after handling it. Both paths create a risk record, and the guidance path also shows the applicable risk control and service restoration plans."
-    },
-    "The Bot checks both the reported problem and the asset before matching a risk. Questions use read-only knowledge, while reporting supports floor filtering and asset selection. Record status follows the business API response. When the result is uncertain, the session can resume without submitting again.": {
-      "zh": "风险匹配同时核对对象与问题语义。纯咨询只查知识，现场记录支持按楼层筛选并选择对象。提交状态以业务接口回执为准，结果未确认时保留会话并提示核对，避免重复创建。",
-      "en": "The Bot checks both the reported problem and the asset before matching a risk. Questions use read-only knowledge, while reporting supports floor filtering and asset selection. Record status follows the business API response. When the result is uncertain, the session can resume without submitting again."
-    },
-    "Integration testing in Dev verified the workflow from a field description to risk and asset confirmation, record creation, and verification in the risk register. It also checked that the Bot displayed guidance for the matching event.": {
-      "zh": "在 Dev 环境完成联调，验证了从现场描述、风险与对象确认，到风险记录创建及后台清单回查的流程，并核对了对应事件的处置指引。",
-      "en": "Integration testing in Dev verified the workflow from a field description to risk and asset confirmation, record creation, and verification in the risk register. It also checked that the Bot displayed guidance for the matching event."
-    },
-    "December development verification passed 127 functional cases, including seven Dev PC browser checks and back-office verifications.": {
-      "zh": "12 月研发自测通过 127 项功能用例，其中 7 项为 Dev PC 浏览器实测及后台回查。",
-      "en": "December development verification passed 127 functional cases, including seven Dev PC browser checks and back-office verifications."
+    "Agent Product": {
+      "zh": "Agent 产品",
+      "en": "Agent Product"
     },
     "Black Geometric Prisms": {
       "zh": "MEOS 工程事务管理平台",
@@ -1282,13 +1213,13 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"]",
       "entries": {
-        "Oct 2026–Present": {
-          "zh": "2026.10—至今",
-          "en": "Oct 2026–Present"
+        "Oct 2025–Present": {
+          "zh": "2025.10—至今",
+          "en": "Oct 2025–Present"
         },
-        "Facilities Risk Response": {
-          "zh": "设施运维与风险处置",
-          "en": "Facilities Risk Response"
+        "Building and Equipment Operations": {
+          "zh": "建筑与设备资产运维",
+          "en": "Building and Equipment Operations"
         },
         "Persagy": {
           "zh": "博锐尚格-人工智能V组",
@@ -1299,7 +1230,7 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
           "en": "AI Product Manager"
         }
       },
-      "route": "/projects/meos-ai-risk-disposal"
+      "route": "/projects/meos-asset-operations-agent"
     },
     {
       "selector": "[data-framer-name=\"Tech Stack Card\"]",
@@ -1425,46 +1356,6 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
         }
       },
       "route": "/projects/coral-spiral-abstract"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Year\"]",
-      "entries": {
-        "Oct 2025–Apr 2026": {
-          "zh": "2025.10—至今",
-          "en": "Oct 2025–Present"
-        }
-      },
-      "route": "/projects/shopease-redesign-sprint"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Industry\"]",
-      "entries": {
-        "E-commerce": {
-          "zh": "设备巡检维保",
-          "en": "Equipment Maintenance"
-        }
-      },
-      "route": "/projects/shopease-redesign-sprint"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Client\"]",
-      "entries": {
-        "ShopEase": {
-          "zh": "博锐尚格-人工智能V组",
-          "en": "Persagy – AI Group V"
-        }
-      },
-      "route": "/projects/shopease-redesign-sprint"
-    },
-    {
-      "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Project Duration\"]",
-      "entries": {
-        "3 weeks": {
-          "zh": "AI 产品经理",
-          "en": "AI Product Manager"
-        }
-      },
-      "route": "/projects/shopease-redesign-sprint"
     },
     {
       "selector": "[data-framer-name=\"Project Meta Grid\"] [data-framer-name=\"Year\"]",
@@ -1651,17 +1542,13 @@ window.PORTAVIA_PROFILE_COPY = Object.freeze({
       "zh": "三渠道对话报事，约 10 秒建单。",
       "en": "Report across three channels and create a ticket in about 10 seconds."
     },
-    "shopease-redesign-sprint": {
-      "zh": "用对话创建和批量调整设备计划。",
-      "en": "Create and update maintenance plans in chat."
+    "meos-asset-operations-agent": {
+      "zh": "与Bot的对话完成设备的策略和计划制定",
+      "en": "Create equipment strategies and plans by chatting with the Bot."
     },
     "black-geometric-prisms": {
       "zh": "让巡检、工单与设备运维协同。",
       "en": "Connect inspections, work orders, and maintenance."
-    },
-    "meos-ai-risk-disposal": {
-      "zh": "识别现场风险，提供处置指引。",
-      "en": "Identify field risks and surface response guidance."
     },
     "pantone-very-peri-poster-design": {
       "zh": "用组件和 Skill 加快移动端交付。",

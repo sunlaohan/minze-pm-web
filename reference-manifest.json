@@ -74,16 +74,12 @@
       "source": "src/pages/projects/innovatetech-identity-rollout.html"
     },
     {
-      "path": "/projects/meos-ai-risk-disposal",
-      "source": "src/pages/projects/meos-ai-risk-disposal.html"
+      "path": "/projects/meos-asset-operations-agent",
+      "source": "src/pages/projects/meos-asset-operations-agent.html"
     },
     {
       "path": "/projects/pantone-very-peri-poster-design",
       "source": "src/pages/projects/pantone-very-peri-poster-design.html"
-    },
-    {
-      "path": "/projects/shopease-redesign-sprint",
-      "source": "src/pages/projects/shopease-redesign-sprint.html"
     },
     {
       "path": "/projects/summer-vibes-festival-campaign",
@@ -1672,6 +1668,25 @@
       "note": "128px WebP face crop (20%, 13.5%, 70%, 63.5%) matching the favicon.",
       "bytes": 3426,
       "sha256": "7ba28dfc6aed77ca661235624c83fe1bfd454ce24c79c2d9513aa9b6caf2955f"
+    },
+    {
+      "reference": "derived:assets-source/profile/minze-portrait-navy.png",
+      "local": "/assets/media/minze-navy-avatar-favicon.png",
+      "note": "Centered circular profile photograph shared by navigation and browser tabs.",
+      "bytes": 15805,
+      "sha256": "4954554c026b21f3164667635db816b1f9f611b8003c1528b87bb7c384a87654"
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/projects/meos-ai-risk-disposal",
+      "source": "src/pages/projects/meos-ai-risk-disposal.html",
+      "target": "/projects/meos-asset-operations-agent"
+    },
+    {
+      "path": "/projects/shopease-redesign-sprint",
+      "source": "src/pages/projects/shopease-redesign-sprint.html",
+      "target": "/projects/meos-asset-operations-agent"
     }
   ]
 }

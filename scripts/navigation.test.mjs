@@ -119,9 +119,8 @@ test('project lists and adjacent project links follow the portfolio order', () =
   const { routes } = JSON.parse(readFileSync(new URL('../reference-manifest.json', import.meta.url), 'utf8'));
   const order = [
     '/projects/coral-spiral-abstract',
+    '/projects/meos-asset-operations-agent',
     '/projects/summer-vibes-festival-campaign',
-    '/projects/shopease-redesign-sprint',
-    '/projects/meos-ai-risk-disposal',
     '/projects/pantone-very-peri-poster-design',
     '/projects/black-geometric-prisms',
     '/projects/vistahaven-stunning-real-estate-template',

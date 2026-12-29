@@ -9,16 +9,11 @@ from bs4 import BeautifulSoup
 from social_icons import customize_social_icons
 
 ROOT = Path(__file__).resolve().parents[1]
-PORTRAIT_SOURCE = '/assets/media/office-shiba.png'
-AVATAR_IMAGE = '/assets/media/office-shiba-800.webp'
-NAV_AVATAR_IMAGE = '/assets/media/office-shiba-avatar.webp'
-FAVICON_IMAGE = '/assets/media/office-shiba-favicon.png'
-AVATAR_ALT = 'Shiba Inu working at a laptop'
-HERO_FACES = {
-    'Front': {'src': AVATAR_IMAGE, 'srcset': AVATAR_IMAGE + ' 800w', 'alt': AVATAR_ALT, 'width': 800, 'height': 800},
-    'Back': {'src': '/assets/media/VRQgkdWsjawSg1qpCm45HfSY1I.jpeg', 'srcset': '/assets/media/VRQgkdWsjawSg1qpCm45HfSY1I.jpeg 819w,/assets/media/VRQgkdWsjawSg1qpCm45HfSY1I.jpeg 960w', 'alt': 'Designer workspace with a computer', 'width': 960, 'height': 1200},
-}
-HERO_IMAGES = ('/assets/media/qrxY8NagVO40NBrdhFEGgFR3PYY.jpg', '/assets/media/VRQgkdWsjawSg1qpCm45HfSY1I.jpeg', PORTRAIT_SOURCE, AVATAR_IMAGE)
+PORTRAIT_SOURCE = 'assets-source/profile/minze-portrait-navy.png'
+FAVICON_IMAGE = '/assets/media/minze-navy-avatar-favicon.png'
+WORKSPACE_IMAGE = '/assets/media/VRQgkdWsjawSg1qpCm45HfSY1I.jpeg'
+LEGACY_PORTRAITS = ('/assets/media/qrxY8NagVO40NBrdhFEGgFR3PYY.jpg',
+                    '/assets/media/office-shiba.png', '/assets/media/office-shiba-800.webp')
 HOME_METRICS = {
     'Years of Experience': (10, '+'),
     'Completed Projects': (50, '+'),
@@ -39,9 +34,8 @@ TOOLKIT_ICONS = {
 }
 
 
-def replace_hero_background(match, face='Front'):
+def replace_hero_background(match, image):
     background = match[0]
-    image = HERO_FACES[face]
     background = re.sub(r'alt:`[^`]*`', 'alt:`' + image['alt'] + '`', background)
     background = re.sub(r'pixelHeight:\d+', 'pixelHeight:' + str(image['height']), background)
     background = re.sub(r'pixelWidth:\d+', 'pixelWidth:' + str(image['width']), background)
@@ -81,8 +75,23 @@ def remove_call(source, pattern):
             raise ValueError('Unbalanced render call: ' + match.group())
 
 
+def portrait_attributes(assets, source):
+    profile = assets[source]
+    variants = profile['variants']
+    attributes = dict(src=next(item['src'] for item in variants if item['width'] == 960),
+                      srcset=', '.join(f"{item['src']} {item['width']}w" for item in variants),
+                      alt='孙铭泽的个人照片', width=profile['width'], height=profile['height'])
+    attributes.update({'data-image-original': source, 'data-alt-zh': attributes['alt'],
+                       'data-alt-en': 'Portrait of Sun Mingze'})
+    return attributes
+
+
 def main():
     partial = (ROOT / 'src/partials/navigation.html').read_text()
+    assets = json.loads((ROOT / 'image-manifest.json').read_text())['assets']
+    portrait = portrait_attributes(assets, PORTRAIT_SOURCE)
+    back = dict(src=WORKSPACE_IMAGE, srcset=f'{WORKSPACE_IMAGE} 960w',
+                alt='Designer workspace with a computer', width=960, height=1200)
     for path in (ROOT / 'src/pages').rglob('*.html'):
         soup = BeautifulSoup(path.read_text(), 'html.parser')
         for icon in soup.select('link[rel~="icon"]'):
@@ -93,13 +102,18 @@ def main():
         for link in soup.select('footer.framer-d1zaK a[href]'):
             if link['href'] in SOCIAL_LABELS:
                 link['aria-label'] = SOCIAL_LABELS[link['href']]
-        for face, attributes in HERO_FACES.items():
+        for face, attributes in [('Front', portrait), ('Back', back)]:
             for image in soup.select(f'[data-framer-name="Avatar Card / {face}"] img'):
                 for name, value in attributes.items():
                     image[name] = str(value)
         for image in soup.select('[data-framer-name="About Card - 1"] img'):
-            for name, value in HERO_FACES['Front'].items():
+            for name, value in portrait.items():
                 image[name] = str(value)
+        for card in soup.select('[data-framer-name="About Card - 2"], [data-framer-name="About Card - 3"]'):
+            card.decompose()
+        for image in soup.select('[data-framer-name="About Card - 4"] img'):
+            image.attrs.update({'alt': '工作台与电脑', 'data-alt-zh': '工作台与电脑',
+                                'data-alt-en': 'Desk and computer workspace'})
         for image in soup.select('[data-framer-name="Tech Stack Card"] img'):
             icon = TOOLKIT_ICONS.get(image.get('src'))
             if icon:
@@ -135,18 +149,19 @@ def main():
             output = output.replace('D=`https://framer.com/m/phosphor-icons/`', 'D=`/assets/runtime/icons/`')
             output = output.replace('import(`${D}${C}.js@0.0.57`)', 'import(`${D}${C}.mjs`)')
         if '"data-framer-name":`Avatar Card / Front`' in output:
-            images = '|'.join(re.escape(image) for image in HERO_IMAGES)
+            images = '|'.join(re.escape(image) for image in (*LEGACY_PORTRAITS, WORKSPACE_IMAGE, portrait['src']))
             pattern = r'background:\{[^{}]*src:`(?:' + images + r')`[^{}]*\}'
             # Back-face breakpoint overrides precede its render marker; the
             # front-face overrides follow it. Keep their image sources distinct.
-            back, marker, front = output.partition('"data-framer-name":`Avatar Card / Back`')
+            before, marker, after = output.partition('"data-framer-name":`Avatar Card / Back`')
             if not marker:
                 raise ValueError('Home avatar back face was not found')
-            output = re.sub(pattern, lambda match: replace_hero_background(match, 'Back'), back) + marker + re.sub(pattern, replace_hero_background, front)
+            output = (re.sub(pattern, lambda match: replace_hero_background(match, back), before)
+                      + marker + re.sub(pattern, lambda match: replace_hero_background(match, portrait), after))
         if '"data-framer-name":`About Card - 1`' in output:
-            images = '|'.join(re.escape(image) for image in (HERO_IMAGES[0], PORTRAIT_SOURCE, AVATAR_IMAGE))
+            images = '|'.join(re.escape(image) for image in (*LEGACY_PORTRAITS, portrait['src']))
             # Replace only the portrait slide; keep the other About photographs.
-            output = re.sub(r'\{alt:`[^`]*`,pixelHeight:\d+,pixelWidth:\d+,src:`(?:' + images + r')`,srcSet:`[^`]*`\}', replace_hero_background, output)
+            output = re.sub(r'\{alt:`[^`]*`,pixelHeight:\d+,pixelWidth:\d+,src:`(?:' + images + r')`,srcSet:`[^`]*`\}', lambda match: replace_hero_background(match, portrait), output)
         # Match toolkit images to the resume-based capability names.
         for old_source, icon in TOOLKIT_ICONS.items():
             output = output.replace(old_source, icon['src'])
@@ -167,11 +182,8 @@ def main():
     customize_social_icons(ROOT)
     manifest_path = ROOT / 'reference-manifest.json'
     manifest = json.loads(manifest_path.read_text())
-    for image, note in [(AVATAR_IMAGE, '800px WebP portfolio portrait.'), (NAV_AVATAR_IMAGE, '128px WebP face crop for the navigation avatar.')]:
-        if not any(asset['local'] == image for asset in manifest['assets']):
-            manifest['assets'].append({'reference': 'derived:' + PORTRAIT_SOURCE, 'local': image, 'note': note})
     if not any(asset['local'] == FAVICON_IMAGE for asset in manifest['assets']):
-        manifest['assets'].append({'reference': 'derived:' + PORTRAIT_SOURCE, 'local': FAVICON_IMAGE, 'note': 'Circular favicon matching the homepage navigation avatar.'})
+        manifest['assets'].append({'reference': 'derived:' + PORTRAIT_SOURCE, 'local': FAVICON_IMAGE, 'note': 'Centered circular profile photograph shared by navigation and browser tabs.'})
     for icon in TOOLKIT_ICONS.values():
         if not any(asset['local'] == icon['src'] for asset in manifest['assets']):
             manifest['assets'].append({'reference': icon['reference'], 'local': icon['src'], 'note': 'Resume toolkit icon; provenance and licenses in assets/media/toolkit/.'})

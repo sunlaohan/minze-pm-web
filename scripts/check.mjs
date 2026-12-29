@@ -39,6 +39,15 @@ for (const route of manifest.routes) {
     assert(routes.has(match[1]), `Uncaptured route ${match[1]} on ${route.path}`);
   }
 }
+const redirects = new Set();
+for (const { path, source, target } of manifest.redirects) {
+  assert(!routes.has(path) && !redirects.has(path), `Duplicate redirect ${path}`);
+  assert(routes.has(target), `Missing redirect target ${target} for ${path}`);
+  const html = await readFile(resolve(root, source), 'utf8');
+  assert(html.includes(`http-equiv="refresh" content="0; url=${target}"`), `Invalid redirect on ${path}`);
+  assert(html.includes(`rel="canonical" href="${target}"`) && html.includes(`<a href="${target}">`), `Missing redirect fallback on ${path}`);
+  redirects.add(path);
+}
 for (const asset of manifest.assets) {
   const file = resolve(root, 'public', '.' + asset.local);
   await exists(file);
@@ -73,4 +82,4 @@ for (const name of ['local.js', 'translations.js', 'profile-copy.js', 'interacti
 for (const path of ['/', '/about', '/projects', '/other']) {
   assert(routes.has(path), `Main route missing: ${path}`);
 }
-console.log(`Verified ${routes.size} routes, ${manifest.assets.length} assets, ${refs} local references, and all runtime module syntax.`);
+console.log(`Verified ${routes.size} routes, ${redirects.size} redirects, ${manifest.assets.length} assets, ${refs} local references, and all runtime module syntax.`);

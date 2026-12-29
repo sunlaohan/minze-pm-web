@@ -24,8 +24,11 @@ html[data-media-enabled] [data-media-frame][data-media-state="pending"]::after {
 }
 html[data-media-enabled] [data-media-frame] img[data-media-image] { transition: opacity .32s ease; }
 html[data-media-enabled] [data-media-frame] img[data-media-state="pending"],
-html[data-media-enabled] [data-media-frame] img[data-media-state="error"] { opacity: 0; }
+html[data-media-enabled] [data-media-frame] img[data-media-state="error"],
+html[data-media-enabled] [data-media-frame][data-media-state="pending"] img[data-media-image]:not([data-media-state]),
+html[data-media-enabled] [data-video-preview]:is([data-media-state="pending"], [data-media-state="error"]) video { opacity: 0; }
 html[data-media-enabled] [data-media-frame] img[data-media-state="ready"] { opacity: 1; }
+html[data-media-enabled] [data-video-preview] .case-video-play { z-index: 1; }
 .media-retry {
   position: absolute;
   inset: 0;
@@ -55,7 +58,8 @@ html[data-content-state="loading"] [data-content-placeholder] * { color: transpa
 @keyframes content-shimmer { to { background-position: -220% 0; } }
 @media (prefers-reduced-motion: reduce) {
   html[data-media-enabled] [data-media-frame]::after,
-  html[data-content-state="loading"] [data-content-placeholder] { animation: none !important; }
+  html[data-content-state="loading"] [data-content-placeholder],
+  .image-preview-view::before { animation: none !important; }
   html[data-media-enabled] [data-media-frame] img[data-media-image] { transition: none; }
 }
 
@@ -159,7 +163,18 @@ html:has(.image-preview[open]) { overflow: hidden; scrollbar-gutter: stable; }
   object-fit: contain;
 }
 .image-preview-view[data-zoomed] img { max-width: none; max-height: none; }
-.image-preview-view:not([data-state="ready"]) img { visibility: hidden; }
+.image-preview-view:not([data-state="ready"]) img { display: none; }
+.image-preview-view[data-state="loading"]::before {
+  content: "";
+  flex: none;
+  width: min(84%, 720px);
+  height: min(72%, 460px);
+  margin: auto;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #272836 20%, #363847 48%, #272836 75%);
+  background-size: 220% 100%;
+  animation: content-shimmer 1.6s ease-in-out infinite;
+}
 .image-preview-status {
   position: absolute;
   inset: 0;

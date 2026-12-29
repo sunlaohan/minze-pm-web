@@ -286,6 +286,7 @@
     bubble.hidden = true;
     const imageFrame = document.createElement('div');
     imageFrame.className = 'social-qr-image';
+    imageFrame.dataset.mediaFrame = '';
     bubble.append(imageFrame);
     document.body.append(bubble);
 
@@ -326,8 +327,10 @@
       activeTrigger = trigger;
       const label = trigger.getAttribute('aria-label');
       const image = new Image();
+      image.dataset.mediaImage = '';
       image.alt = document.documentElement.dataset.locale === 'en' ? `${label} QR code` : `${label}二维码`;
       image.src = source;
+      imageFrame.dataset.mediaState = 'pending';
       imageFrame.replaceChildren(image);
       trigger.setAttribute('aria-expanded', 'true');
       bubble.hidden = false;
@@ -404,31 +407,7 @@
     }));
   }
 
-  function videoPreviews() {
-    const previews = document.querySelectorAll('[data-video-preview]');
-    if (!previews.length) return;
-    // The project page has separate responsive copies of the player.
-    const visibility = new ResizeObserver(entries => {
-      for (const { target, contentRect } of entries) {
-        if (!contentRect.width && !target.paused) target.pause();
-      }
-    });
-    for (const preview of previews) {
-      const video = preview.querySelector('video');
-      const play = preview.querySelector('button');
-      play.addEventListener('click', () => {
-        video.controls = true;
-        play.hidden = true;
-        video.focus({ preventScroll: true });
-        video.play().catch(() => { /* The native controls handle playback errors. */ });
-      }, { once: true });
-      video.controls = false;
-      play.hidden = false;
-      visibility.observe(video);
-    }
-  }
-
-  const init = () => { disclosures(); counters(); entrances(); scrollEffects(); cursor(); socialEntries(); cardInteractions(); forms(); videoPreviews(); };
+  const init = () => { disclosures(); counters(); entrances(); scrollEffects(); cursor(); socialEntries(); cardInteractions(); forms(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
   else init();
 })();

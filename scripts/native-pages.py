@@ -99,7 +99,9 @@ def migrate():
         gallery = []
         for image in soup.select('[data-framer-name="About Cards Wrap"] img'):
             if not any(item['src'] == image['src'] for item in gallery):
-                gallery.append({name: image[name] for name in ['src', 'srcset', 'alt'] if name in image.attrs})
+                gallery.append({name: image[name] for name in
+                                ['src', 'srcset', 'alt', 'data-image-original', 'data-alt-zh', 'data-alt-en']
+                                if name in image.attrs})
         for wrap in soup.select('[data-framer-name="About Cards Wrap"]'):
             wrap['data-gallery'] = json.dumps(gallery, separators=(',', ':'))
         for index, card in enumerate(soup.select('.framer-2k6sY')):

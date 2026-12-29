@@ -11,15 +11,18 @@ from hashlib import sha256
 import json
 import re
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public/assets/images'
+PROFILE_SOURCE = 'assets-source/profile/minze-portrait-navy.png'
+PROFILE_QUALITY = 92
+PROFILE_ICON = '/assets/media/minze-navy-avatar-favicon.png'
 RASTER = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.avif'}
 WIDTHS = (96, 320, 640, 960, 1280, 1600)
 # Processing settings participate in the URL hash, so a future quality/codec
 # change cannot reuse an immutable browser cache entry from an older build.
-ENCODING_SIGNATURE = b'webp-q78-method6-small-lossless-native-webp-v2'
+ENCODING_SIGNATURE = 'webp-q{quality}-method6-small-lossless-native-webp-v2'
 CREDITS = json.loads((ROOT / 'assets-source/unsplash/credits.json').read_text())
 PHOTOS = {entry['key']: entry for entry in CREDITS['entries']}
 ROUTES = {entry['route']: entry for entry in CREDITS['entries'] if 'route' in entry}
@@ -36,9 +39,10 @@ def url(path):
     return '/' + str(path.relative_to(ROOT / 'public'))
 
 
-def make_variants(path, *, preserve_pixels=False):
+def make_variants(path, *, preserve_pixels=False, quality=78):
     raw = path.read_bytes()
-    signature = b'webp-lossless-original-size-v1' if preserve_pixels else ENCODING_SIGNATURE
+    signature = (b'webp-lossless-original-size-v1' if preserve_pixels
+                 else ENCODING_SIGNATURE.format(quality=quality).encode())
     digest = sha256(raw + signature).hexdigest()[:10]
     with Image.open(path) as image:
         animated = getattr(image, 'n_frames', 1) > 1
@@ -56,7 +60,7 @@ def make_variants(path, *, preserve_pixels=False):
                 frame = base if preserve_pixels else base.resize(size, Image.Resampling.LANCZOS)
                 if frame.mode not in ('RGB', 'RGBA'):
                     frame = frame.convert('RGBA' if 'transparency' in image.info else 'RGB')
-                options = dict(format='WEBP', quality=78, method=6)
+                options = dict(format='WEBP', quality=quality, method=6)
                 if (width <= 256 or preserve_pixels) and not animated:
                     options = dict(format='WEBP', lossless=True, method=6)
                 if animated:
@@ -84,6 +88,27 @@ def image_attrs(asset, sizes, default_width=960):
     default = min(variants, key=lambda v: abs(v['width'] - default_width))
     return dict(src=default['src'], srcset=', '.join(f"{v['src']} {v['width']}w" for v in variants),
                 sizes=sizes, width=str(asset['width']), height=str(asset['height']))
+
+
+def prepare_profile():
+    path = ROOT / PROFILE_SOURCE
+    icon_path = ROOT / 'public' / PROFILE_ICON.lstrip('/')
+    # Frame the face at the center of the small circular icon. The portrait
+    # variants below keep the original framing for the larger page slots.
+    with Image.open(path) as original:
+        portrait = ImageOps.exif_transpose(original).convert('RGB')
+        width, height = portrait.size
+        side = width * .68
+        left, top = width * .49 - side / 2, height * .36 - side / 2
+        size = 96
+        oversampled = size * 3
+        icon = portrait.resize((size, size), Image.Resampling.LANCZOS,
+                               box=(left, top, left + side, top + side))
+        alpha = Image.new('L', (oversampled, oversampled))
+        ImageDraw.Draw(alpha).ellipse((0, 0, oversampled - 1, oversampled - 1), fill=255)
+        icon.putalpha(alpha.resize((size, size), Image.Resampling.LANCZOS))
+        icon.save(icon_path, optimize=True)
+    return make_variants(path, quality=PROFILE_QUALITY), make_variants(icon_path)
 
 
 def updated_tag(raw, attrs, remove=()):
@@ -149,10 +174,6 @@ class PageImages(HTMLParser):
                 style = attributes.get('style', '')
                 style = re.sub(r'object-position\s*:[^;]*', 'object-position:' + photo['recommendedObjectPosition'], style)
                 changes['style'] = style
-            # Use the original high quality Shiba for responsive variants; keep
-            # the separately cropped navigation avatar exactly as supplied.
-            if original == '/assets/media/office-shiba-800.webp':
-                source = '/assets/media/office-shiba.png'
             asset = self.assets.get(source)
             if asset:
                 nav = 'site-navigation' in ids
@@ -178,15 +199,14 @@ class PageImages(HTMLParser):
         if 'data-gallery' in attributes:
             gallery = json.loads(attributes['data-gallery'])
             for item in gallery:
-                original = item.get('data-image-original', item.get('src'))
-                source = '/assets/media/office-shiba.png' if original == '/assets/media/office-shiba-800.webp' else original
+                source = item.get('data-image-original', item.get('src'))
                 if source in self.assets:
                     item.update(image_attrs(self.assets[source], '(max-width: 809px) 80vw, 34vw'))
-                    item['data-image-original'] = original
+                    item['data-image-original'] = source
             changes['data-gallery'] = json.dumps(gallery, ensure_ascii=False, separators=(',', ':'))
         if tag == 'meta' and (attributes.get('property') == 'og:image' or attributes.get('name') == 'twitter:image'):
-            fallback = ROUTES[self.route]['source'] if self.route in ROUTES else '/assets/media/office-shiba.png'
-            source = attributes.get('data-image-original', fallback)
+            route_fallback = ROUTES.get(self.route, {}).get('source', PROFILE_SOURCE)
+            source = attributes.get('data-image-original', route_fallback)
             changes['content'] = self.assets[source]['variants'][-1]['src']
         # Mark text blocks only within page content, excluding navigation/footer.
         # This prevents a flash of untranslated copy while localization initializes.
@@ -235,11 +255,12 @@ def main():
     qr_sources = sorted((ROOT / 'assets-source/social').glob('*.jpg'))
     assets = {}
     for path in sources + qr_sources:
-        # Favicon remains PNG for broad browser compatibility (already only 9KB).
+        # Favicons stay PNG for broad browser compatibility.
         if path.name.endswith('favicon.png'):
             continue
         key = url(path) if path.is_relative_to(ROOT / 'public') else str(path.relative_to(ROOT))
         assets[key] = make_variants(path, preserve_pixels=path in qr_sources)
+    assets[PROFILE_SOURCE], assets[PROFILE_ICON] = prepare_profile()
     routes = json.loads((ROOT / 'reference-manifest.json').read_text())['routes']
     for route in routes:
         path = ROOT / route['source']
